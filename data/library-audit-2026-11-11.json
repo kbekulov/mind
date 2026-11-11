@@ -1,0 +1,497 @@
+{
+  "date": "2026-11-11",
+  "scope": "Public source availability only; HTTP success does not establish factual validity.",
+  "checks": [
+    {
+      "url": "https://accesstoinsight.org/",
+      "checkedAt": "2026-11-11T19:57:04.265Z",
+      "http": 200,
+      "finalUrl": "https://accesstoinsight.org/",
+      "title": "Access to Insight"
+    },
+    {
+      "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/",
+      "checkedAt": "2026-11-11T19:57:04.264Z",
+      "http": 403,
+      "finalUrl": "https://www.vatican.va/content/catechism/en/part_one/section_two/",
+      "title": "403 Forbidden"
+    },
+    {
+      "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/",
+      "checkedAt": "2026-11-11T19:57:04.253Z",
+      "http": 200,
+      "finalUrl": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/",
+      "title": "The Orthodox Faith - Volume I - Doctrine and Scripture - Orthodox Church in America"
+    },
+    {
+      "url": "https://www.oca.org/questions/teaching/the-trinity",
+      "checkedAt": "2026-11-11T19:57:04.266Z",
+      "http": 200,
+      "finalUrl": "https://www.oca.org/questions/teaching/the-trinity",
+      "title": "The Trinity - Questions &amp; Answers - Orthodox Church in America"
+    },
+    {
+      "url": "https://quran.com/4/1",
+      "checkedAt": "2026-11-11T19:57:04.478Z",
+      "http": 200,
+      "finalUrl": "https://quran.com/an-nisa/1",
+      "title": "Surah An-Nisa Ayah 1 - Read, Listen, Translation, Tafsir - Quran.com"
+    },
+    {
+      "url": "https://quran.com/112",
+      "checkedAt": "2026-11-11T19:57:04.267Z",
+      "http": 200,
+      "finalUrl": "https://quran.com/al-ikhlas",
+      "title": "Surah Al-Ikhlas — Full Surah, Read, Listen and Study - Quran.com"
+    },
+    {
+      "url": "https://quran.com/33/35",
+      "checkedAt": "2026-11-11T19:57:04.520Z",
+      "http": 200,
+      "finalUrl": "https://quran.com/al-ahzab/35",
+      "title": "Surah Al-Ahzab Ayah 35 - Read, Listen, Translation, Tafsir - Quran.com"
+    },
+    {
+      "url": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "checkedAt": "2026-11-11T19:57:04.940Z",
+      "http": 200,
+      "finalUrl": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html",
+      "title": "Compendium of the Catechism of the Catholic Church"
+    },
+    {
+      "url": "https://quran.com/51/56",
+      "checkedAt": "2026-11-11T19:57:04.751Z",
+      "http": 200,
+      "finalUrl": "https://quran.com/adh-dhariyat/56",
+      "title": "Surah Adh-Dhariyat Ayah 56 - Read, Listen, Translation, Tafsir - Quran.com"
+    },
+    {
+      "url": "https://www.oca.org/questions/romancatholicism/anti-catholic",
+      "checkedAt": "2026-11-11T19:57:04.975Z",
+      "http": 200,
+      "finalUrl": "https://www.oca.org/questions/romancatholicism/anti-catholic",
+      "title": "Anti-Catholic - Questions &amp; Answers - Orthodox Church in America"
+    },
+    {
+      "url": "https://quran.com/67/2",
+      "checkedAt": "2026-11-11T19:57:04.789Z",
+      "http": 200,
+      "finalUrl": "https://quran.com/al-mulk/2",
+      "title": "Surah Al-Mulk Ayah 2 - Read, Listen, Translation, Tafsir - Quran.com"
+    },
+    {
+      "url": "https://www.jinjahoncho.or.jp/en/",
+      "checkedAt": "2026-11-11T19:57:04.266Z",
+      "http": 200,
+      "finalUrl": "https://www.jinjahoncho.or.jp/en/",
+      "title": "Jinja Honcho"
+    },
+    {
+      "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html",
+      "checkedAt": "2026-11-11T19:57:05.109Z",
+      "http": 200,
+      "finalUrl": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html",
+      "title": "Paragraph 2. The Father"
+    },
+    {
+      "url": "https://www.oca.org/questions/teaching/st.-augustine-original-sin",
+      "checkedAt": "2026-11-11T19:57:05.240Z",
+      "http": 200,
+      "finalUrl": "https://www.oca.org/questions/teaching/st.-augustine-original-sin",
+      "title": "St. Augustine &amp; Original Sin - Questions &amp; Answers - Orthodox Church in America"
+    },
+    {
+      "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese1.html",
+      "checkedAt": "2026-11-11T19:57:05.101Z",
+      "http": 200,
+      "finalUrl": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese1.html",
+      "title": "Chieti Document | Synodality and Primacy During the First Millennium. Towards a Common Understanding in Service to the Unity of the Church"
+    },
+    {
+      "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html",
+      "checkedAt": "2026-11-11T19:57:05.251Z",
+      "http": 200,
+      "finalUrl": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html",
+      "title": "Paragraph 7. The Fall"
+    },
+    {
+      "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification,_or_purgatory.html",
+      "checkedAt": "2026-11-11T19:57:05.455Z",
+      "http": 200,
+      "finalUrl": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification,_or_purgatory.html",
+      "title": "III. The Final Purification, Or Purgatory"
+    },
+    {
+      "url": "https://www.oca.org/news/archived/agreed-statement-on-filioque-adopted-by-north-american-orthodox-catholic-co",
+      "checkedAt": "2026-11-11T19:57:05.226Z",
+      "http": 200,
+      "finalUrl": "https://www.oca.org/news/archived/agreed-statement-on-filioque-adopted-by-north-american-orthodox-catholic-co",
+      "title": "Agreed Statement on Filioque Adopted by North American Orthodox-Catholic Consultation - Orthodox Church in America"
+    },
+    {
+      "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/eleventh-century/the-great-schism",
+      "checkedAt": "2026-11-11T19:57:05.473Z",
+      "http": 200,
+      "finalUrl": "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/eleventh-century/the-great-schism",
+      "title": "The Orthodox Faith - Volume III - Church History - Eleventh Century - The Great Schism - Orthodox Church in America"
+    },
+    {
+      "url": "https://www.oca.org/questions/teaching/mary-prayer-death",
+      "checkedAt": "2026-11-11T19:57:05.419Z",
+      "http": 200,
+      "finalUrl": "https://www.oca.org/questions/teaching/mary-prayer-death",
+      "title": "Mary / Prayer / Death - Questions &amp; Answers - Orthodox Church in America"
+    },
+    {
+      "url": "https://ukraine.ohchr.org/en/node/582",
+      "checkedAt": "2026-11-11T19:57:05.496Z",
+      "http": 200,
+      "finalUrl": "https://ukraine.ohchr.org/en/node/582",
+      "title": "Russian Attacks Against Ukraine Have Reached a New Level of Intensity, Sowing More Death, Fear and Devastation Across the Country – UN Human Rights Monitors Say | UN Human Rights Monitoring Mission in Ukraine"
+    },
+    {
+      "url": "https://ukraine.ohchr.org/sites/default/files/2026-09/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20(August)_ENG.pdf",
+      "checkedAt": "2026-11-11T19:57:05.637Z",
+      "http": 200,
+      "finalUrl": "https://ukraine.ohchr.org/sites/default/files/2026-09/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20(August)_ENG.pdf"
+    },
+    {
+      "url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-August-2026",
+      "checkedAt": "2026-11-11T19:57:05.550Z",
+      "http": 200,
+      "finalUrl": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-August-2026",
+      "title": "Protection of Civilians in Armed Conflict — August 2026 | UN Human Rights Monitoring Mission in Ukraine"
+    },
+    {
+      "url": "https://nato.int/en/about-us/official-texts-and-resources/strategic-concepts",
+      "checkedAt": "2026-11-11T19:57:05.887Z",
+      "http": 403,
+      "finalUrl": "https://nato.int/en/about-us/official-texts-and-resources/strategic-concepts",
+      "title": "403 Forbidden"
+    },
+    {
+      "url": "https://www.iraqbodycount.org/",
+      "checkedAt": "2026-11-11T19:57:06.048Z",
+      "http": 200,
+      "finalUrl": "https://www.iraqbodycount.org/",
+      "title": "Iraq Body Count"
+    },
+    {
+      "url": "https://www.unognewsroom.org/story/en/1199/un-human-rights-office-estimates-more-than-306-000-civilians-were-killed-over-10-years-in-syria-conflict",
+      "checkedAt": "2026-11-11T19:57:05.937Z",
+      "http": 200,
+      "finalUrl": "https://www.unognewsroom.org/story/en/1199/un-human-rights-office-estimates-more-than-306-000-civilians-were-killed-over-10-years-in-syria-conflict",
+      "title": "UN Geneva - Multimedia Newsroom : UN Human Rights Office estimates more than 306,000 civilians were killed over 10 years in Syria conflict"
+    },
+    {
+      "url": "https://history.state.gov/milestones/1914-1920/fourteen-points",
+      "checkedAt": "2026-11-11T19:57:05.919Z",
+      "http": 200,
+      "finalUrl": "https://history.state.gov/milestones/1914-1920/fourteen-points",
+      "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
+    },
+    {
+      "url": "https://www.iraqbodycount.org/about/",
+      "checkedAt": "2026-11-11T19:57:06.228Z",
+      "http": 200,
+      "finalUrl": "https://www.iraqbodycount.org/about/",
+      "title": "About IBC :: Iraq Body Count"
+    },
+    {
+      "url": "https://digitallibrary.un.org/record/3965290?ln=en",
+      "checkedAt": "2026-11-11T19:57:05.692Z",
+      "http": 202,
+      "finalUrl": "https://digitallibrary.un.org/record/3965290?ln=en"
+    },
+    {
+      "url": "https://www.icj-cij.org/node/106135",
+      "checkedAt": "2026-11-11T19:57:06.372Z",
+      "http": 200,
+      "finalUrl": "https://www.icj-cij.org/node/106135",
+      "title": "Order of 16 March 2022 | INTERNATIONAL COURT OF JUSTICE"
+    },
+    {
+      "url": "https://treaties.un.org/doc/publication/ctc/uncharter.pdf",
+      "checkedAt": "2026-11-11T19:57:05.744Z",
+      "http": 200,
+      "finalUrl": "https://treaties.un.org/doc/publication/ctc/uncharter.pdf"
+    },
+    {
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2008/04/03/bucharest-summit-declaration",
+      "checkedAt": "2026-11-11T19:57:06.557Z",
+      "http": 200,
+      "finalUrl": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2008/04/03/bucharest-summit-declaration",
+      "title": "Bucharest Summit Declaration | NATO Official text"
+    },
+    {
+      "url": "https://www.nato.int/en/what-we-do/operations-and-missions/natos-role-in-kosovo",
+      "checkedAt": "2026-11-11T19:57:06.700Z",
+      "http": 200,
+      "finalUrl": "https://www.nato.int/en/what-we-do/operations-and-missions/natos-role-in-kosovo",
+      "title": "NATO&#39;s role in Kosovo  | NATO Topic"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/realism-intl-relations/",
+      "checkedAt": "2026-11-11T19:57:05.838Z",
+      "http": 200,
+      "finalUrl": "https://plato.stanford.edu/entries/realism-intl-relations/",
+      "title": "Political Realism in International Relations (Stanford Encyclopedia of Philosophy)"
+    },
+    {
+      "url": "https://www.icj-cij.org/node/203515",
+      "checkedAt": "2026-11-11T19:57:06.486Z",
+      "http": 200,
+      "finalUrl": "https://www.icj-cij.org/node/203515",
+      "title": "Summary of the Judgment of 2 February 2024 | INTERNATIONAL COURT OF JUSTICE"
+    },
+    {
+      "url": "https://www.osce.org/cio/140196",
+      "checkedAt": "2026-11-11T19:57:06.625Z",
+      "http": 200,
+      "finalUrl": "https://www.osce.org/cio/140196",
+      "title": "OSCE Chairperson-in-Office gives full backing to Minsk package | Organization for Security and Co-operation in Europe"
+    },
+    {
+      "url": "https://www.nato.int/en/news-and-events/articles/news/1999/02/19/statement",
+      "checkedAt": "2026-11-11T19:57:06.741Z",
+      "http": 403,
+      "finalUrl": "https://www.nato.int/en/news-and-events/articles/news/1999/02/19/statement",
+      "title": "403 Forbidden"
+    },
+    {
+      "url": "https://digitallibrary.un.org/record/779957?ln=en",
+      "checkedAt": "2026-11-11T19:57:06.884Z",
+      "http": 202,
+      "finalUrl": "https://digitallibrary.un.org/record/779957?ln=en"
+    },
+    {
+      "url": "https://digitallibrary.un.org/record/448051",
+      "checkedAt": "2026-11-11T19:57:06.887Z",
+      "http": 202,
+      "finalUrl": "https://digitallibrary.un.org/record/448051"
+    },
+    {
+      "url": "https://www.gov.uk/government/speeches/pm-statement-on-the-iraq-inquiry-6-july-2016",
+      "checkedAt": "2026-11-11T19:57:06.854Z",
+      "http": 200,
+      "finalUrl": "https://www.gov.uk/government/speeches/pm-statement-on-the-iraq-inquiry-6-july-2016",
+      "title": "PM statement on the Iraq Inquiry: 6 July 2016 - GOV.UK"
+    },
+    {
+      "url": "https://press.un.org/en/2011/sc10200.doc.htm",
+      "checkedAt": "2026-11-11T19:57:06.744Z",
+      "http": 200,
+      "finalUrl": "https://press.un.org/en/2011/sc10200.doc.htm",
+      "title": "Client Challenge"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/policies/ukraine-solidarity-financial-support/",
+      "checkedAt": "2026-11-11T19:57:07.037Z",
+      "http": 403,
+      "finalUrl": "https://www.consilium.europa.eu/en/policies/ukraine-solidarity-financial-support/",
+      "title": "Browser check - Consilium"
+    },
+    {
+      "url": "https://www.csis.org/analysis/russian-blood-and-treasure-ballooning-costs-putins-war",
+      "checkedAt": "2026-11-11T19:57:07.115Z",
+      "http": 200,
+      "finalUrl": "https://www.csis.org/analysis/russian-blood-and-treasure-ballooning-costs-putins-war",
+      "title": "Russian Blood and Treasure: The Ballooning Costs of Putin’s War"
+    },
+    {
+      "url": "https://economy-finance.ec.europa.eu/cost-eu-member-states-proximity-war_en",
+      "checkedAt": "2026-11-11T19:57:07.102Z",
+      "http": 200,
+      "finalUrl": "https://economy-finance.ec.europa.eu/cost-eu-member-states-proximity-war_en",
+      "title": "The cost of EU Member States’ proximity to the war - Economy and Finance"
+    },
+    {
+      "url": "https://www.archives.gov/milestone-documents/tonkin-gulf-resolution",
+      "checkedAt": "2026-11-11T19:57:06.938Z",
+      "http": 200,
+      "finalUrl": "https://www.archives.gov/milestone-documents/tonkin-gulf-resolution",
+      "title": "Tonkin Gulf Resolution (1964) | National Archives"
+    },
+    {
+      "url": "https://meduza.io/en/news/2026/08/13/russia-and-ukraine-exchange-bodies-of-fallen-soldiers",
+      "checkedAt": "2026-11-11T19:57:07.340Z",
+      "http": 200,
+      "finalUrl": "https://meduza.io/en/news/2026/08/13/russia-and-ukraine-exchange-bodies-of-fallen-soldiers",
+      "title": "Russia and Ukraine exchange bodies of fallen soldiers — Meduza"
+    },
+    {
+      "url": "https://airwars.org/conflicts/all-belligerents-in-libya-2011",
+      "checkedAt": "2026-11-11T19:57:06.304Z",
+      "http": 200,
+      "finalUrl": "https://airwars.org/conflicts/all-belligerents-in-libya-2011",
+      "title": "All Belligerents in Libya, 2011 - Airwars"
+    },
+    {
+      "url": "https://www.thenationalnews.com/news/uae/2026/08/19/russia-and-ukraine-exchange-206-prisoners-after-uae-mediation/",
+      "checkedAt": "2026-11-11T19:57:07.311Z",
+      "http": 200,
+      "finalUrl": "https://www.thenationalnews.com/news/uae/2026/08/19/russia-and-ukraine-exchange-206-prisoners-after-uae-mediation/",
+      "title": "Russia and Ukraine exchange 206 prisoners after UAE mediation | The National"
+    },
+    {
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty",
+      "checkedAt": "2026-11-11T19:57:07.737Z",
+      "http": 200,
+      "finalUrl": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty",
+      "title": "The North Atlantic Treaty | NATO Official text"
+    },
+    {
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-from-the-niemen-to-moscow/",
+      "checkedAt": "2026-11-11T19:57:07.775Z",
+      "http": 200,
+      "finalUrl": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-from-the-niemen-to-moscow/",
+      "title": "Napoleon&#039;s Russian campaign: From the Niemen to Moscow - napoleon.org"
+    },
+    {
+      "url": "https://www.nato.int/en/what-we-do/operations-and-missions/peace-support-operations-in-bosnia-and-herzegovina-1995-2004",
+      "checkedAt": "2026-11-11T19:57:08.048Z",
+      "http": 200,
+      "finalUrl": "https://www.nato.int/en/what-we-do/operations-and-missions/peace-support-operations-in-bosnia-and-herzegovina-1995-2004",
+      "title": "Peace support operations in Bosnia and Herzegovina (1995-2004) | NATO Topic"
+    },
+    {
+      "url": "https://nato.int/en/what-we-do/operations-and-missions/kosovo-air-campaign-march-june-1999",
+      "checkedAt": "2026-11-11T19:57:08.089Z",
+      "http": 403,
+      "finalUrl": "https://nato.int/en/what-we-do/operations-and-missions/kosovo-air-campaign-march-june-1999",
+      "title": "403 Forbidden"
+    },
+    {
+      "url": "https://www.nato.int/en/what-we-do/operations-and-missions/operation-active-endeavour-2001-2016",
+      "checkedAt": "2026-11-11T19:57:08.171Z",
+      "http": 403,
+      "finalUrl": "https://www.nato.int/en/what-we-do/operations-and-missions/operation-active-endeavour-2001-2016",
+      "title": "403 Forbidden"
+    },
+    {
+      "url": "https://www.nato.int/en/what-we-do/operations-and-missions/isafs-mission-in-afghanistan-2001-2014",
+      "checkedAt": "2026-11-11T19:57:08.264Z",
+      "http": 200,
+      "finalUrl": "https://www.nato.int/en/what-we-do/operations-and-missions/isafs-mission-in-afghanistan-2001-2014",
+      "title": "ISAF&#39;s mission in Afghanistan (2001-2014) | NATO Topic"
+    },
+    {
+      "url": "https://www.nato.int/en/what-we-do/operations-and-missions/nato-and-libya-february-october-2011",
+      "checkedAt": "2026-11-11T19:57:08.369Z",
+      "http": 200,
+      "finalUrl": "https://www.nato.int/en/what-we-do/operations-and-missions/nato-and-libya-february-october-2011",
+      "title": "NATO and Libya (February - October 2011) | NATO Topic"
+    },
+    {
+      "url": "https://nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-ukraine",
+      "checkedAt": "2026-11-11T19:57:08.409Z",
+      "http": 200,
+      "finalUrl": "https://nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-ukraine",
+      "title": "Relations with Ukraine | NATO Topic"
+    },
+    {
+      "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2022%2F154&t=pdf",
+      "checkedAt": "2026-11-11T19:57:06.306Z",
+      "http": 200,
+      "finalUrl": "https://documents.un.org/doc/undoc/gen/n22/268/16/pdf/n2226816.pdf"
+    },
+    {
+      "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-exchange-bodies-of-fallen-troops-in-latest-swap/4059965",
+      "checkedAt": "2026-11-11T19:57:07.605Z",
+      "http": 200,
+      "finalUrl": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-exchange-bodies-of-fallen-troops-in-latest-swap/4059965",
+      "title": "Russia, Ukraine exchange bodies of fallen troops in latest swap"
+    },
+    {
+      "url": "https://www.mofa.gov.ae/en/MediaHub/News/2026/2/5/UAE-Russia",
+      "checkedAt": "2026-11-11T19:57:07.162Z",
+      "http": 200,
+      "finalUrl": "https://www.mofa.gov.ae/en/MediaHub/News/2026/2/5/UAE-Russia",
+      "title": "Latest UAE Mediation Efforts Succeed with Exchange of 314 Captives Between Russia and Ukraine"
+    },
+    {
+      "url": "https://www.mofa.gov.ae/en/mediahub/news/2026/6/5/uae-russia",
+      "checkedAt": "2026-11-11T19:57:07.266Z",
+      "http": 200,
+      "finalUrl": "https://www.mofa.gov.ae/en/mediahub/news/2026/6/5/uae-russia",
+      "title": "Latest UAE Mediation Efforts Succeed in Exchange of 370 Captives Between Russia and Ukraine"
+    },
+    {
+      "url": "https://www.mofa.gov.ae/en/MediaHub/News/2026/9/30/Al-Hashimy-Toronto",
+      "checkedAt": "2026-11-11T19:57:07.704Z",
+      "http": 200,
+      "finalUrl": "https://www.mofa.gov.ae/en/MediaHub/News/2026/9/30/Al-Hashimy-Toronto",
+      "title": "Reem Al Hashimy Participates in &#39;Pathways to Peace&#39; International Conference in Toronto"
+    },
+    {
+      "url": "https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html",
+      "checkedAt": "2026-11-11T20:03:36.508Z",
+      "http": 200,
+      "finalUrl": "https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html",
+      "title": "Dhammacakkappavattana Sutta: Setting the Wheel of Dhamma in Motion"
+    },
+    {
+      "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_6_man.html",
+      "checkedAt": "2026-11-11T20:03:36.507Z",
+      "http": 200,
+      "finalUrl": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_6_man.html",
+      "title": "Paragraph 6. Man"
+    },
+    {
+      "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/ii_heaven.html",
+      "checkedAt": "2026-11-11T20:03:36.508Z",
+      "http": 200,
+      "finalUrl": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/ii_heaven.html",
+      "title": "II. Heaven"
+    },
+    {
+      "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/man",
+      "checkedAt": "2026-11-11T20:03:36.506Z",
+      "http": 200,
+      "finalUrl": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/man",
+      "title": "The Orthodox Faith - Volume I - Doctrine and Scripture - The Symbol of Faith - Man - Orthodox Church in America"
+    },
+    {
+      "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-holy-trinity/the-holy-trinity-in-eternal-life",
+      "checkedAt": "2026-11-11T20:03:36.495Z",
+      "http": 200,
+      "finalUrl": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-holy-trinity/the-holy-trinity-in-eternal-life",
+      "title": "The Orthodox Faith - Volume I - Doctrine and Scripture - The Holy Trinity - The Holy Trinity in Eternal Life - Orthodox Church in America"
+    },
+    {
+      "url": "https://accesstoinsight.org/tipitaka/sn/sn05/sn05.002.bodh.html",
+      "checkedAt": "2026-11-11T20:03:36.806Z",
+      "http": 200,
+      "finalUrl": "https://accesstoinsight.org/tipitaka/sn/sn05/sn05.002.bodh.html",
+      "title": "Soma Sutta: Soma"
+    },
+    {
+      "url": "https://accesstoinsight.org/lib/authors/nyanaponika/godidea.html",
+      "checkedAt": "2026-11-11T20:03:36.656Z",
+      "http": 200,
+      "finalUrl": "https://accesstoinsight.org/lib/authors/nyanaponika/godidea.html",
+      "title": "Buddhism and the God-idea"
+    },
+    {
+      "url": "https://accesstoinsight.org/lib/authors/thanissaro/selvesnotself.html",
+      "checkedAt": "2026-11-11T20:03:36.692Z",
+      "http": 200,
+      "finalUrl": "https://accesstoinsight.org/lib/authors/thanissaro/selvesnotself.html",
+      "title": "Selves &amp; Not-self: The Buddhist Teaching on Anatta"
+    },
+    {
+      "url": "https://www.jinjahoncho.or.jp/en/shinto/kami/",
+      "checkedAt": "2026-11-11T20:03:36.929Z",
+      "http": 200,
+      "finalUrl": "https://www.jinjahoncho.or.jp/en/shinto/kami/",
+      "title": "Kami│What is Shinto?│Jinja Honcho"
+    },
+    {
+      "url": "https://www.jinjahoncho.or.jp/en/shinto/about/",
+      "checkedAt": "2026-11-11T20:03:36.921Z",
+      "http": 200,
+      "finalUrl": "https://www.jinjahoncho.or.jp/en/shinto/about/",
+      "title": "The Heart of Shinto│What is Shinto?│Jinja Honcho"
+    }
+  ]
+}

@@ -12,11 +12,11 @@ Politics contains Russia vs Ukraine war and Gender war. Religion contains Easter
 
 ## Job observatory
 
-`data/rpa-vacancies.json` contains 64 sourced advertisements across 28 countries and six world regions, checked on 27 September 2026. The refresh rechecked all 59 previously active records: 40 remain open, 18 explicitly closed, and one could not be verified. It added 22 new verified roles and restored two older leads with current application routes. Older postings retain their original dates and warnings. Direct and plausible fits are shown by default; stretch and lower-priority roles remain available. Counts describe this research sample, not total market demand or guaranteed availability.
+`data/rpa-vacancies.json` contains 47 verified advertisements across 23 countries and six world regions, checked on 11 November 2026. The audit attempted all 62 previously active records and 37 historical Unknown records: 43 active listings were retained, 13 were closed, and six became Unknown. Four verified listings were added. Older postings retain their original dates and warnings. Direct and plausible fits are shown by default; stretch and lower-priority roles remain available. Counts describe this research sample, not total market demand or guaranteed availability.
 
-The current pool contains 37 developer, nine analyst, six team-lead, four manager and eight product-owner roles. The search ledger records 84 discovery queries, source checks and a country/territory follow-up register. No country is marked complete: internal board searches, local-language coverage, public employment services, partner directories and professional communities still have substantial gaps. The map counts each requisition once, including roles advertised in more than one country.
+The current pool contains 29 developer, six analyst, five team-lead, three manager and four product-owner roles. The search ledger preserves source checks, ten targeted discovery queries and the unfinished country/source register. No country is marked complete. The map counts each requisition once, including roles advertised in more than one country.
 
-Follow [the canonical worldwide search protocol](docs/job-search.md) on every refresh. It adapts the former Jobflow prompt to Mind's static publication and evidence-based profile matching. `data/search-runs.json` records actual coverage and unresolved lanes; `data/job-history.json` retains historical and unverified records outside active results. This run is bounded worldwide discovery, not an exhaustive employer or country census. Role-focus and region filters, map, pie chart and exports all use the same verified pool. Location is separate from work authorization and remote-residence eligibility.
+Follow [the canonical worldwide search protocol](docs/job-search.md) on every refresh. It adapts the former Jobflow prompt to Mind's static publication and evidence-based profile matching. `data/search-runs.json` records actual coverage and unresolved lanes; `data/job-history.json` retains historical and unverified records outside active results. The latest run is inventory maintenance with targeted follow-up, not a completed worldwide discovery search. Role-focus and region filters, map, pie chart and exports all use the same verified pool. Location is separate from work authorization and remote-residence eligibility.
 
 The profile assessment uses user-supplied professional screenshots and language/role clarifications. Target roles include developer, manager, team lead, analyst and product owner. Confirmed languages are Russian, English, Lithuanian and French, plus a little Japanese. Each listing distinguishes relevant experience from requirements still to confirm. See `AGENTS.md` for future research criteria.
 
@@ -43,6 +43,10 @@ Pending local `backlog/*.txt` inputs take priority under `AGENTS.md`. The entire
 The header's EN / FR / JP / RU slider switches the complete published library between English, French, Japanese and Russian. Language is stored in the URL, so links can be shared and reloaded in the selected language. Switching preserves the current page, filters and chart state. Transcript downloads follow the selected language; original source PDFs and research datasets remain unaltered.
 
 Publish all four versions together for every new or revised document. Follow [the translation workflow](docs/localization.md), including editorial review and `npm run test:i18n`. Dictionaries are self-hosted; visitors do not send content to a translation service. Translation coverage is tested separately from linguistic quality.
+
+## Latest audit
+
+See [the 11 November 2026 library audit](docs/library-audit-2026-11-11.md) for updated research, source checks, vacancy reconciliation and remaining verification work. All revised visitor-facing content ships in four languages.
 
 ## Development commands
 

@@ -15,13 +15,13 @@ const path=require('node:path');
     assert.equal(await root.locator('.wc-profile,.wc-rank,.wc-weight').count(),0);
     assert.equal(await root.locator('.wc-death').count(),4);
     assert.equal(await root.locator('.wc-legal-record').count(),7);
-    assert.ok((await root.innerText()).includes('17,257'));
+    assert.ok((await root.innerText()).includes('17,605'));
     assert.ok((await root.innerText()).includes('200,065–226,628'));
     assert.ok((await root.textContent()).includes('unsupported numerical ratings'));
     assert.equal(await root.locator('.wc-lenses article').count(),3);
     await root.locator('.wc-death summary').nth(2).focus();await page.keyboard.press('Enter');
     assert.ok(await root.locator('.wc-death').nth(2).evaluate(el=>el.open));
-    assert.ok((await root.locator('.wc-death').nth(2).innerText()).includes('31 Aug 2026'));
+    assert.ok((await root.locator('.wc-death').nth(2).innerText()).includes('30 Sep 2026'));
     await root.locator('.wc-death summary').nth(2).click();
     for(const width of [1536,1024,390,320]){
       await page.setViewportSize({width,height:1100});

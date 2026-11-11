@@ -32,36 +32,317 @@
     "site.careers.capgemini.com Blue Prism Lead"
   ],
   "sourceChecks": [
-    {"company":"Magnet Forensics","country":"Canada","region":"North America","roleFocus":"developer","url":"https://jobs.lever.co/magnetforensics/454d7903-cb1b-40ff-b7a8-5bc2e87e7329","status":"Newly found","evidence":"Full official ATS description and role-specific /apply form opened. Remote Canada; C#/JavaScript, SQL, APIs and business AI overlap; eligibility and particular enterprise systems unknown."},
-    {"company":"Metegrity","country":"Poland","region":"Europe","roleFocus":"developer","url":"https://metegrity.com/careers-senior-dotnet-developer/","status":"Newly found","evidence":"Official description and resume application form visible; Blazor/C#/.NET overlap. ASP.NET, EF, Azure and frontend depth unconfirmed."},
-    {"company":"innolevels","country":"Brazil","region":"South America","roleFocus":"developer","url":"https://www.innolevels.com.br/vagas-innolevels/desenvolvedor-de-automacao-rpa/","status":"Newly found","evidence":"Official Portuguese posting V2026-0193, opened 2026-07-24; employer form and recruitment email visible. Python and Oracle gaps. Two on-site days weekly."},
-    {"company":"CAKE.com","country":null,"region":null,"roleFocus":"developer","url":"https://jobs.cake.com/jobs/ai-systems-automation-engineer","status":"Newly found","evidence":"Official detailed role and application form visible. Country eligibility unspecified; do not assign headquarters country. Five years backend/DevOps/system design and 100+ engineer organisation experience not established."},
-    {"company":"Infosys","country":"Romania","region":"Europe","roleFocus":"teamlead","url":"https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/144113BR","status":"Newly found","evidence":"Official requisition 144113BR with role-specific Apply now links. Requirements benchmark only: ten years IT exceeds supplied career history at review date."},
-    {"company":"Salomon","country":"France","region":"Europe","roleFocus":"productowner","url":"https://jobs.smartrecruiters.com/Salomon/744000154035248-it-product-owner-ecom","status":"Newly found","evidence":"Official ATS description with application control. Benchmark only: five years PO/e-commerce not evidenced, English B2 and French thresholds need assessment."},
-    {"company":"Parallel Partners","country":"United States","region":"North America","roleFocus":"productowner","url":"https://jobs.smartrecruiters.com/parallelpartners1/744000154977749-product-owner-of-ai-internal-systems-artificial-intelligence-ai-required-work-from-home","status":"Newly found","evidence":"Recruiter ATS description/application control; unnamed client, US-oriented advert, cross-border eligibility unspecified. Sixty-minute coding assessment. Technical internal AI/product overlap."},
-    {"company":"EPAM","country":"India","region":"Asia","roleFocus":"developer","url":"https://jobs.welcome.epam.in/vacancy/rpa-architect-blth0y5k7qm91am6jl5","status":"Unknown","evidence":"Official requirements and Apply label visible; application destination not verified. Benchmark only: 18–22 years, Automation Anywhere and cloud-native architecture are substantial gaps."},
-    {"company":"Capitec","country":"South Africa","region":"Africa","roleFocus":"analyst","url":"https://careers.capitecbank.co.za/job/Johannesburg-Business-Analyst-%28Operations-Delivery%29-WC/1449844733/","status":"Unknown","evidence":"Official source indexed 21 October 2026. Direct page retrieval failed. Application not verified; formal BA qualification and 2–4 years of BA knowledge-area experience need checking."},
-    {"company":"RACQ","country":"Australia","region":"Oceania","roleFocus":"manager","url":"https://au.linkedin.com/jobs/view/manager-process-and-intelligent-automation-at-racq-4480964021","status":"Unknown","evidence":"Employer-attributed LinkedIn description readable, corroborated on SEEK and SimplyHired. Direct employer application not verified. People/budget/vendor/Copilot ownership not established."},
-    {"company":"BNP Paribas","country":"India","region":"Asia","roleFocus":"developer","url":"https://group.bnpparibas/en/careers/job-offer/blue-prism-developer","status":"Unknown","evidence":"Search result showed Blue Prism job, but opening redirected to the general IT vacancy list. Not treated as an active specific vacancy."},
-    {"company":"FDM","country":"United Kingdom","region":"Europe","roleFocus":"developer","url":"https://careers.fdmgroup.com/vacancies/3121/blue-prism-developers-remote.html","status":"Unknown","evidence":"Search described UK-remote Blue Prism with SC clearance. Opened result did not expose sufficient current application evidence; excluded from CV examples."},
-    {"company":"Reiz Tech","country":"Lithuania","region":"Europe","roleFocus":"productowner","url":"https://builtin.com/job/business-analyst-proxy-po/10765943","status":"Closed/Expired/No longer accepting applications","evidence":"Mirror explicitly says removed 3 September 2026; no fresh employer posting verified. Excluded."},
-    {"company":"Virtusa","country":null,"region":null,"roleFocus":"developer","url":"https://virtusapolaris.referrals.selectminds.com/jobs/rpa-developer-%E2%80%93-blue-prism-78160","status":"Closed/Expired/No longer accepting applications","evidence":"Search result explicitly closed; not reopened or promoted as active."},
-    {"company":"Swedbank","country":"Sweden","region":"Europe","roleFocus":"analyst","url":"https://jobs.swedbank.com/jobs/27417-automation-analyst","status":"Unknown","evidence":"Indexed source has July 31, 2026 deadline; new application window not established. Excluded pending fresh verification, not declared closed solely from elapsed date."},
-    {"company":"Assemblysoft","country":"United Kingdom","region":"Europe","roleFocus":"developer","url":"https://www.assemblysoft.com/careers/blazor-developer","status":"Unknown","evidence":"Search evidence for senior Blazor; AZ-204 mandatory and not evidenced. Direct page/application not separately verified; not promoted."},
-    {"company":"Luminor","country":"Lithuania","region":"Europe","roleFocus":"productowner","url":"https://echojobs.io/job/luminor-bank-ai-platform-product-owner-tnhyt","status":"Unknown","evidence":"Mirror deadline October 15, 2026; no current employer route established. Not promoted."}
+    {
+      "company": "Magnet Forensics",
+      "country": "Canada",
+      "region": "North America",
+      "roleFocus": "developer",
+      "url": "https://jobs.lever.co/magnetforensics/454d7903-cb1b-40ff-b7a8-5bc2e87e7329",
+      "status": "Newly found",
+      "evidence": "Full official ATS description and role-specific /apply form opened. Remote Canada; C#/JavaScript, SQL, APIs and business AI overlap; eligibility and particular enterprise systems unknown."
+    },
+    {
+      "company": "Metegrity",
+      "country": "Poland",
+      "region": "Europe",
+      "roleFocus": "developer",
+      "url": "https://metegrity.com/careers-senior-dotnet-developer/",
+      "status": "Newly found",
+      "evidence": "Official description and resume application form visible; Blazor/C#/.NET overlap. ASP.NET, EF, Azure and frontend depth unconfirmed."
+    },
+    {
+      "company": "innolevels",
+      "country": "Brazil",
+      "region": "South America",
+      "roleFocus": "developer",
+      "url": "https://www.innolevels.com.br/vagas-innolevels/desenvolvedor-de-automacao-rpa/",
+      "status": "Newly found",
+      "evidence": "Official Portuguese posting V2026-0193, opened 2026-07-24; employer form and recruitment email visible. Python and Oracle gaps. Two on-site days weekly."
+    },
+    {
+      "company": "CAKE.com",
+      "country": null,
+      "region": null,
+      "roleFocus": "developer",
+      "url": "https://jobs.cake.com/jobs/ai-systems-automation-engineer",
+      "status": "Newly found",
+      "evidence": "Official detailed role and application form visible. Country eligibility unspecified; do not assign headquarters country. Five years backend/DevOps/system design and 100+ engineer organisation experience not established."
+    },
+    {
+      "company": "Infosys",
+      "country": "Romania",
+      "region": "Europe",
+      "roleFocus": "teamlead",
+      "url": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/144113BR",
+      "status": "Newly found",
+      "evidence": "Official requisition 144113BR with role-specific Apply now links. Requirements benchmark only: ten years IT exceeds supplied career history at review date."
+    },
+    {
+      "company": "Salomon",
+      "country": "France",
+      "region": "Europe",
+      "roleFocus": "productowner",
+      "url": "https://jobs.smartrecruiters.com/Salomon/744000154035248-it-product-owner-ecom",
+      "status": "Newly found",
+      "evidence": "Official ATS description with application control. Benchmark only: five years PO/e-commerce not evidenced, English B2 and French thresholds need assessment."
+    },
+    {
+      "company": "Parallel Partners",
+      "country": "United States",
+      "region": "North America",
+      "roleFocus": "productowner",
+      "url": "https://jobs.smartrecruiters.com/parallelpartners1/744000154977749-product-owner-of-ai-internal-systems-artificial-intelligence-ai-required-work-from-home",
+      "status": "Newly found",
+      "evidence": "Recruiter ATS description/application control; unnamed client, US-oriented advert, cross-border eligibility unspecified. Sixty-minute coding assessment. Technical internal AI/product overlap."
+    },
+    {
+      "company": "EPAM",
+      "country": "India",
+      "region": "Asia",
+      "roleFocus": "developer",
+      "url": "https://jobs.welcome.epam.in/vacancy/rpa-architect-blth0y5k7qm91am6jl5",
+      "status": "Unknown",
+      "evidence": "Official requirements and Apply label visible; application destination not verified. Benchmark only: 18–22 years, Automation Anywhere and cloud-native architecture are substantial gaps."
+    },
+    {
+      "company": "Capitec",
+      "country": "South Africa",
+      "region": "Africa",
+      "roleFocus": "analyst",
+      "url": "https://careers.capitecbank.co.za/job/Johannesburg-Business-Analyst-%28Operations-Delivery%29-WC/1449844733/",
+      "status": "Unknown",
+      "evidence": "Official source indexed 21 October 2026. Direct page retrieval failed. Application not verified; formal BA qualification and 2–4 years of BA knowledge-area experience need checking."
+    },
+    {
+      "company": "RACQ",
+      "country": "Australia",
+      "region": "Oceania",
+      "roleFocus": "manager",
+      "url": "https://au.linkedin.com/jobs/view/manager-process-and-intelligent-automation-at-racq-4480964021",
+      "status": "Unknown",
+      "evidence": "Employer-attributed LinkedIn description readable, corroborated on SEEK and SimplyHired. Direct employer application not verified. People/budget/vendor/Copilot ownership not established."
+    },
+    {
+      "company": "BNP Paribas",
+      "country": "India",
+      "region": "Asia",
+      "roleFocus": "developer",
+      "url": "https://group.bnpparibas/en/careers/job-offer/blue-prism-developer",
+      "status": "Unknown",
+      "evidence": "Search result showed Blue Prism job, but opening redirected to the general IT vacancy list. Not treated as an active specific vacancy."
+    },
+    {
+      "company": "FDM",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "roleFocus": "developer",
+      "url": "https://careers.fdmgroup.com/vacancies/3121/blue-prism-developers-remote.html",
+      "status": "Unknown",
+      "evidence": "Search described UK-remote Blue Prism with SC clearance. Opened result did not expose sufficient current application evidence; excluded from CV examples."
+    },
+    {
+      "company": "Reiz Tech",
+      "country": "Lithuania",
+      "region": "Europe",
+      "roleFocus": "productowner",
+      "url": "https://builtin.com/job/business-analyst-proxy-po/10765943",
+      "status": "Closed/Expired/No longer accepting applications",
+      "evidence": "Mirror explicitly says removed 3 September 2026; no fresh employer posting verified. Excluded."
+    },
+    {
+      "company": "Virtusa",
+      "country": null,
+      "region": null,
+      "roleFocus": "developer",
+      "url": "https://virtusapolaris.referrals.selectminds.com/jobs/rpa-developer-%E2%80%93-blue-prism-78160",
+      "status": "Closed/Expired/No longer accepting applications",
+      "evidence": "Search result explicitly closed; not reopened or promoted as active."
+    },
+    {
+      "company": "Swedbank",
+      "country": "Sweden",
+      "region": "Europe",
+      "roleFocus": "analyst",
+      "url": "https://jobs.swedbank.com/jobs/27417-automation-analyst",
+      "status": "Unknown",
+      "evidence": "Indexed source has July 31, 2026 deadline; new application window not established. Excluded pending fresh verification, not declared closed solely from elapsed date."
+    },
+    {
+      "company": "Assemblysoft",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "roleFocus": "developer",
+      "url": "https://www.assemblysoft.com/careers/blazor-developer",
+      "status": "Unknown",
+      "evidence": "Search evidence for senior Blazor; AZ-204 mandatory and not evidenced. Direct page/application not separately verified; not promoted."
+    },
+    {
+      "company": "Luminor",
+      "country": "Lithuania",
+      "region": "Europe",
+      "roleFocus": "productowner",
+      "url": "https://echojobs.io/job/luminor-bank-ai-platform-product-owner-tnhyt",
+      "status": "Unknown",
+      "evidence": "Mirror deadline October 15, 2026; no current employer route established. Not promoted."
+    }
   ],
   "coverage": [
-    {"country":"Canada","region":"North America","checked":["Magnet Forensics official ATS"],"unsearched":["Job Bank","local boards","other employers","French-language lanes","manager/teamlead/analyst/product-owner depth"]},
-    {"country":"United States","region":"North America","checked":["Parallel Partners ATS"],"unsearched":["state employment services","specialist boards","other ATS sources","work-authorisation screening"]},
-    {"country":"Poland","region":"Europe","checked":["Metegrity employer site"],"unsearched":["Pracuj","Just Join IT","public employment service","Polish-language discovery","other role lanes"]},
-    {"country":"Romania","region":"Europe","checked":["Infosys official ATS"],"unsearched":["eJobs","BestJobs","ANOFM","Romanian-language discovery"]},
-    {"country":"France","region":"Europe","checked":["Salomon ATS"],"unsearched":["APEC","France Travail","Welcome to the Jungle","French-language discovery"]},
-    {"country":"United Kingdom","region":"Europe","checked":["FDM search and partial page","Assemblysoft search lead"],"unsearched":["Find a Job","Reed","CWJobs","employer and clearance checks"]},
-    {"country":"Lithuania","region":"Europe","checked":["Reiz Tech mirror","Luminor mirror"],"unsearched":["CVbankas","CV-Online","Užimtumo tarnyba","Lithuanian-language lanes","inherited employer register"]},
-    {"country":"Brazil","region":"South America","checked":["innolevels Portuguese employer posting"],"unsearched":["Gupy role rechecks","Vagas","public employment services","Portuguese searches across all five roles"]},
-    {"country":"India","region":"Asia","checked":["EPAM official site","BNP redirected source"],"unsearched":["National Career Service","Naukri","Foundit","other ATS and local-language lanes"]},
-    {"country":"South Africa","region":"Africa","checked":["Capitec indexed official advert"],"blocked":["Capitec direct retrieval"],"unsearched":["PNet","CareerJunction","public employment services","Momentum and Standard Bank primary-source verification"]},
-    {"country":"Australia","region":"Oceania","checked":["RACQ employer-attributed LinkedIn","SEEK and SimplyHired discovery"],"blocked":["direct employer application unresolved"],"unsearched":["Workforce Australia","other SEEK roles","APS Jobs","other employers and role focuses"]}
+    {
+      "country": "Canada",
+      "region": "North America",
+      "checked": [
+        "Magnet Forensics official ATS"
+      ],
+      "unsearched": [
+        "Job Bank",
+        "local boards",
+        "other employers",
+        "French-language lanes",
+        "manager/teamlead/analyst/product-owner depth"
+      ]
+    },
+    {
+      "country": "United States",
+      "region": "North America",
+      "checked": [
+        "Parallel Partners ATS"
+      ],
+      "unsearched": [
+        "state employment services",
+        "specialist boards",
+        "other ATS sources",
+        "work-authorisation screening"
+      ]
+    },
+    {
+      "country": "Poland",
+      "region": "Europe",
+      "checked": [
+        "Metegrity employer site"
+      ],
+      "unsearched": [
+        "Pracuj",
+        "Just Join IT",
+        "public employment service",
+        "Polish-language discovery",
+        "other role lanes"
+      ]
+    },
+    {
+      "country": "Romania",
+      "region": "Europe",
+      "checked": [
+        "Infosys official ATS"
+      ],
+      "unsearched": [
+        "eJobs",
+        "BestJobs",
+        "ANOFM",
+        "Romanian-language discovery"
+      ]
+    },
+    {
+      "country": "France",
+      "region": "Europe",
+      "checked": [
+        "Salomon ATS"
+      ],
+      "unsearched": [
+        "APEC",
+        "France Travail",
+        "Welcome to the Jungle",
+        "French-language discovery"
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "region": "Europe",
+      "checked": [
+        "FDM search and partial page",
+        "Assemblysoft search lead"
+      ],
+      "unsearched": [
+        "Find a Job",
+        "Reed",
+        "CWJobs",
+        "employer and clearance checks"
+      ]
+    },
+    {
+      "country": "Lithuania",
+      "region": "Europe",
+      "checked": [
+        "Reiz Tech mirror",
+        "Luminor mirror"
+      ],
+      "unsearched": [
+        "CVbankas",
+        "CV-Online",
+        "Užimtumo tarnyba",
+        "Lithuanian-language lanes",
+        "inherited employer register"
+      ]
+    },
+    {
+      "country": "Brazil",
+      "region": "South America",
+      "checked": [
+        "innolevels Portuguese employer posting"
+      ],
+      "unsearched": [
+        "Gupy role rechecks",
+        "Vagas",
+        "public employment services",
+        "Portuguese searches across all five roles"
+      ]
+    },
+    {
+      "country": "India",
+      "region": "Asia",
+      "checked": [
+        "EPAM official site",
+        "BNP redirected source"
+      ],
+      "unsearched": [
+        "National Career Service",
+        "Naukri",
+        "Foundit",
+        "other ATS and local-language lanes"
+      ]
+    },
+    {
+      "country": "South Africa",
+      "region": "Africa",
+      "checked": [
+        "Capitec indexed official advert"
+      ],
+      "blocked": [
+        "Capitec direct retrieval"
+      ],
+      "unsearched": [
+        "PNet",
+        "CareerJunction",
+        "public employment services",
+        "Momentum and Standard Bank primary-source verification"
+      ]
+    },
+    {
+      "country": "Australia",
+      "region": "Oceania",
+      "checked": [
+        "RACQ employer-attributed LinkedIn",
+        "SEEK and SimplyHired discovery"
+      ],
+      "blocked": [
+        "direct employer application unresolved"
+      ],
+      "unsearched": [
+        "Workforce Australia",
+        "other SEEK roles",
+        "APS Jobs",
+        "other employers and role focuses"
+      ]
+    }
   ],
   "remainingCoverage": [
     "Every listed country is partial. All other countries, including Japan, remain unsearched in this study; inherit the earlier country/source ledgers without advancing coverage.",
@@ -69,5 +350,170 @@
     "Existing active and historical observatory records were not reverified or modified. No saturation claim; independent searches still yield leads.",
     "Continue Cognizant Hyderabad Blue Prism/agentic AI, Daycoval Gupy, Sopra Steria Madrid Blazor, Momentum automation BA, Standard Bank process automation and Scotiabank Colombia QA automation primary checks. These discovery leads are not active recommendations."
   ],
-  "stoppingReason": "Completed a bounded requirements study for the requested CV generator. Deep country-by-country vacancy refresh remains a separate unfinished research lane."
+  "stoppingReason": "Completed a bounded requirements study for the requested CV generator. Deep country-by-country vacancy refresh remains a separate unfinished research lane.",
+  "followUpAudits": [
+    {
+      "date": "2026-11-11",
+      "searchRun": "2026-11-11-library-audit",
+      "sourceChecks": [
+        {
+          "id": "cv-0",
+          "url": "https://jobs.lever.co/magnetforensics/454d7903-cb1b-40ff-b7a8-5bc2e87e7329",
+          "checkedAt": "2026-11-11T19:50:37.079Z",
+          "http": 200,
+          "finalUrl": "https://jobs.lever.co/magnetforensics/454d7903-cb1b-40ff-b7a8-5bc2e87e7329",
+          "title": "Magnet Forensics - AI & Automation Engineer (Enterprise)",
+          "disposition": "Promoted to catalogue after current verification"
+        },
+        {
+          "id": "cv-3",
+          "url": "https://jobs.cake.com/jobs/ai-systems-automation-engineer",
+          "checkedAt": "2026-11-11T19:50:37.712Z",
+          "http": 200,
+          "finalUrl": "https://jobs.cake.com/jobs/ai-systems-automation-engineer",
+          "title": "AI Workflow & Automation Engineer (Remote - Balkans & Philippines only) - CAKE.com Careers",
+          "disposition": "Promoted to catalogue after current verification"
+        },
+        {
+          "id": "cv-1",
+          "url": "https://metegrity.com/careers-senior-dotnet-developer/",
+          "checkedAt": "2026-11-11T19:50:37.498Z",
+          "http": 200,
+          "finalUrl": "https://metegrity.com/careers-senior-dotnet-developer/",
+          "title": "Careers - Senior .Net Developer - Metegrity",
+          "disposition": "Promoted to catalogue after current verification"
+        },
+        {
+          "id": "cv-5",
+          "url": "https://jobs.smartrecruiters.com/Salomon/744000154035248-it-product-owner-ecom",
+          "checkedAt": "2026-11-11T19:50:38.883Z",
+          "http": 200,
+          "finalUrl": "https://jobs.smartrecruiters.com/Salomon/744000154035248-it-product-owner-ecom",
+          "title": "Salomon IT Product Owner, eCom | SmartRecruiters",
+          "disposition": "Duplicate, benchmark, blocked or unresolved; not newly published"
+        },
+        {
+          "id": "cv-6",
+          "url": "https://jobs.smartrecruiters.com/parallelpartners1/744000154977749-product-owner-of-ai-internal-systems-artificial-intelligence-ai-required-work-from-home",
+          "checkedAt": "2026-11-11T19:50:38.979Z",
+          "http": 200,
+          "finalUrl": "https://jobs.smartrecruiters.com/parallelpartners1/744000154977749-product-owner-of-ai-internal-systems-artificial-intelligence-ai-required-work-from-home",
+          "title": "Parallel Partners Product Owner of AI Internal Systems, Artificial Intelligence (AI) Required, Work From Home | SmartRecruiters",
+          "disposition": "Explicit closure; retain as historical requirements evidence"
+        },
+        {
+          "id": "cv-2",
+          "url": "https://www.innolevels.com.br/vagas-innolevels/desenvolvedor-de-automacao-rpa/",
+          "checkedAt": "2026-11-11T19:50:37.593Z",
+          "http": 200,
+          "finalUrl": "https://www.innolevels.com.br/vagas-innolevels/desenvolvedor-de-automacao-rpa/",
+          "title": "Desenvolvedor de Automação (RPA) - innolevels",
+          "disposition": "Duplicate, benchmark, blocked or unresolved; not newly published"
+        },
+        {
+          "id": "cv-9",
+          "url": "https://au.linkedin.com/jobs/view/manager-process-and-intelligent-automation-at-racq-4480964021",
+          "checkedAt": "2026-11-11T19:50:39.432Z",
+          "http": 429,
+          "finalUrl": "https://au.linkedin.com/jobs/view/manager-process-and-intelligent-automation-at-racq-4480964021",
+          "title": "",
+          "disposition": "Duplicate, benchmark, blocked or unresolved; not newly published"
+        },
+        {
+          "id": "cv-4",
+          "url": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/144113BR",
+          "checkedAt": "2026-11-11T19:50:38.536Z",
+          "http": 200,
+          "finalUrl": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/144113BR",
+          "title": "Blue Prism Lead - Bucharest Romania - Careers | Infosys",
+          "disposition": "Duplicate, benchmark, blocked or unresolved; not newly published"
+        },
+        {
+          "id": "cv-10",
+          "url": "https://group.bnpparibas/en/careers/job-offer/blue-prism-developer",
+          "checkedAt": "2026-11-11T19:50:39.676Z",
+          "http": 200,
+          "finalUrl": "https://group.bnpparibas/en/careers/job-offer/blue-prism-developer",
+          "title": "Job offer Blue Prism Developer - BNP Paribas",
+          "disposition": "Explicit closure; retain as historical requirements evidence"
+        },
+        {
+          "id": "cv-11",
+          "url": "https://careers.fdmgroup.com/vacancies/3121/blue-prism-developers-remote.html",
+          "checkedAt": "2026-11-11T19:50:39.705Z",
+          "http": 410,
+          "finalUrl": "https://careers.fdmgroup.com/vacancies/3121/blue-prism-developers-remote.html",
+          "title": "Vacancy Not Found - FDM Group",
+          "disposition": "Explicit closure; retain as historical requirements evidence"
+        },
+        {
+          "id": "cv-7",
+          "url": "https://jobs.welcome.epam.in/vacancy/rpa-architect-blth0y5k7qm91am6jl5",
+          "checkedAt": "2026-11-11T19:50:39.105Z",
+          "http": 200,
+          "finalUrl": "https://jobs.welcome.epam.in/vacancy/rpa-architect-blth0y5k7qm91am6jl5",
+          "title": "Vacancy in Tech for RPA Architect | EPAM India",
+          "disposition": "Duplicate, benchmark, blocked or unresolved; not newly published"
+        },
+        {
+          "id": "cv-14",
+          "url": "https://jobs.swedbank.com/jobs/27417-automation-analyst",
+          "checkedAt": "2026-11-11T19:50:40.468Z",
+          "http": 410,
+          "finalUrl": "https://jobs.swedbank.com/jobs/27417-automation-analyst",
+          "title": "Automation Analyst - Swedbank",
+          "disposition": "Explicit closure; retain as historical requirements evidence"
+        },
+        {
+          "id": "cv-13",
+          "url": "https://virtusapolaris.referrals.selectminds.com/jobs/rpa-developer-%E2%80%93-blue-prism-78160",
+          "checkedAt": "2026-11-11T19:50:40.364Z",
+          "http": 200,
+          "finalUrl": "https://virtusapolaris.referrals.selectminds.com/jobs/rpa-developer-%E2%80%93-blue-prism-78160",
+          "title": "RPA Developer – Blue Prism - Virtusa Careers",
+          "disposition": "Explicit closure; retain as historical requirements evidence"
+        },
+        {
+          "id": "cv-12",
+          "url": "https://builtin.com/job/business-analyst-proxy-po/10765943",
+          "checkedAt": "2026-11-11T19:50:40.061Z",
+          "http": 200,
+          "finalUrl": "https://builtin.com/job/business-analyst-proxy-po/10765943",
+          "title": "BUSINESS ANALYST / PROXY PO - REIZ TECH UAB | Built In",
+          "disposition": "Duplicate, benchmark, blocked or unresolved; not newly published"
+        },
+        {
+          "id": "cv-15",
+          "url": "https://www.assemblysoft.com/careers/blazor-developer",
+          "checkedAt": "2026-11-11T19:50:40.945Z",
+          "http": 200,
+          "finalUrl": "https://www.assemblysoft.com/careers/blazor-developer",
+          "title": "Senior Blazor Developer, .NET 10 & Azure (AZ-204 required) | Careers | Assemblysoft Bournemouth",
+          "disposition": "Duplicate, benchmark, blocked or unresolved; not newly published"
+        },
+        {
+          "id": "cv-16",
+          "url": "https://echojobs.io/job/luminor-bank-ai-platform-product-owner-tnhyt",
+          "checkedAt": "2026-11-11T19:50:41.252Z",
+          "http": 429,
+          "finalUrl": "https://echojobs.io/job/luminor-bank-ai-platform-product-owner-tnhyt",
+          "title": "Vercel Security Checkpoint",
+          "disposition": "Duplicate, benchmark, blocked or unresolved; not newly published"
+        },
+        {
+          "id": "cv-8",
+          "url": "https://careers.capitecbank.co.za/job/Johannesburg-Business-Analyst-%28Operations-Delivery%29-WC/1449844733/",
+          "checkedAt": "2026-11-11T19:50:39.200Z",
+          "http": 200,
+          "finalUrl": "https://careers.capitecbank.co.za/job/Johannesburg-Business-Analyst-%28Operations-Delivery%29-WC/1449844733/",
+          "title": "Business Analyst (Operations Delivery) Job Details | Capitec Bank Ltd",
+          "disposition": "Explicit closure; retain as historical requirements evidence"
+        }
+      ],
+      "changes": [
+        "CAKE.com now explicitly restricts residence and work eligibility to the Balkans or the Philippines.",
+        "Parallel Partners is expired; Capitec is filled. Both retained solely as historical requirements examples."
+      ]
+    }
+  ]
 }

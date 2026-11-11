@@ -85,6 +85,8 @@ Extend each record with one `roleFocus` (`developer`, `manager`, `teamlead`, `an
 
 In global dashboards, count one primary advertised country per distinct requisition and explain that limitation for multi-country/remote roles. Use a separate Unknown/Multiple countries bucket where necessary; never assign headquarters as job location. Worldwide search scope and actually represented countries are different measures. Regional counts must support all six regions.
 
+Normalize equivalent tool labels before aggregation: `API`, `API integration` and `APIs` use `APIs`; `LLM` and `LLMs` use `LLMs`. Deduplicate each vacancy's tools after normalization. Keep genuinely different tools and broader product families separate, such as SQL Server versus SQL and Power Platform versus Power Automate. Historical snapshots retain their recorded labels.
+
 ## Publish and report
 
 1. Merge reviewed active records into `data/rpa-vacancies.json`; archive Unknown/closed records with reasons in `data/job-history.json`.

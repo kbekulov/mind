@@ -71,7 +71,7 @@ const data=require('../data/rpa-vacancies.json');
     assert.equal(await page.locator('.vacancy-card').count(),data.jobs.filter(j=>j.fit.band==='Strong technical fit').length,'Career metrics clear unrelated filters');
     assert.equal(await page.locator('.vacancy-fit').count(),await page.locator('.vacancy-card').count());
     await page.getByLabel('Career tracks',{exact:true}).selectOption('C#/.NET desktop and internal platforms');
-    assert.equal(await page.locator('.vacancy-card').count(),1);
+    assert.equal(await page.locator('.vacancy-card').count(),data.jobs.filter(j=>j.fit.band==='Strong technical fit'&&j.fit.track==='C#/.NET desktop and internal platforms').length);
     await page.getByRole('button',{name:'Reset filters',exact:true}).click();
     await page.getByRole('tab',{name:'Overview',exact:true}).click();
     assert.equal(await page.locator('.market-kpis strong').first().textContent(),String(data.jobs.length));

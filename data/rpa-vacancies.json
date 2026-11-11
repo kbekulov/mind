@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "researchedAt": "2026-10-12",
+  "researchedAt": "2026-11-11",
   "scope": "Worldwide profile-led search. Current verified sample spans six world regions; geographic coverage is uneven and work eligibility is not implied.",
   "methodology": [
     "Purposive sample from employer careers pages and official ATS feeds, supplemented by named recruitment agencies. Not a census or statistically representative market estimate.",
@@ -48,7 +48,7 @@
         "basis": "gross"
       },
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://keskosenukailithuania.teamtailor.com/en/jobs/8244747-rpa-developer",
       "evidenceUrl": "https://keskosenukailithuania.teamtailor.com/en/jobs/8244747-rpa-developer",
       "sourceType": "Employer careers page",
@@ -71,9 +71,9 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:22.827Z",
-      "lastVerifiedAt": "2026-10-12T10:50:22.827Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:22.827Z",
+      "lastSeenAt": "2026-11-11T19:50:25.264Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.264Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.264Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.273Z",
@@ -102,90 +102,9 @@
           "at": "2026-10-12T10:50:22.827Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null
-    },
-    {
-      "id": "coherent",
-      "company": "Coherent Solutions",
-      "title": "RPA Engineer (Data Center)",
-      "country": "Lithuania",
-      "region": "Europe",
-      "location": "Lithuania",
-      "level": "Mid-level",
-      "experience": "3+ years",
-      "field": "RPA",
-      "tools": [
-        "UiPath",
-        "Automation Anywhere",
-        "Blue Prism",
-        "Power Automate",
-        "SQL",
-        "Azure"
-      ],
-      "mode": "Flexible options",
-      "employment": "Not stated",
-      "summary": "Automate data-center business processes and connect enterprise systems.",
-      "notes": "Four hours of daily EST overlap. Several platforms are alternatives; remote/hybrid options are benefits, not worldwide eligibility.",
-      "salary": null,
-      "postedAt": null,
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/coherentsolutions/jobs/4969509101",
-      "evidenceUrl": "https://job-boards.eu.greenhouse.io/coherentsolutions/jobs/4969509101",
-      "sourceType": "Employer careers page",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Strong technical fit",
-        "track": "Senior RPA / automation engineering",
-        "strengths": [
-          "Blue Prism is an accepted platform; C#/.NET, SQL, integrations and full-cycle automation are evidenced."
-        ],
-        "checks": [
-          "Confirm EST overlap, Azure/MuleSoft ecosystem requirements and location eligibility."
-        ],
-        "assessedAt": "2026-09-23",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "Senior RPA / automation engineering"
-      ],
-      "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:22.861Z",
-      "lastVerifiedAt": "2026-10-12T10:50:22.861Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:22.861Z",
-      "previousStatus": "Still open",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-09-23T16:31:31.080Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-23",
-          "status": "Listed at check",
-          "reason": "Preserved pre-migration snapshot; original discovery time was not recorded."
         },
         {
-          "at": "2026-09-23T16:31:31.080Z",
-          "status": "Still open",
-          "reason": "Role description and application route rechecked on employer or ATS source."
-        },
-        {
-          "at": "2026-09-26T22:48:51.137Z",
-          "status": "Still open",
-          "reason": "Role-specific source and application control rechecked; no closure notice observed."
-        },
-        {
-          "at": "2026-10-11T08:50:58.522Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:22.861Z",
+          "at": "2026-11-11T19:50:25.264Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -216,7 +135,7 @@
       "notes": "German and English; travel within Switzerland. UiPath AI Center is an additional skill.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://www.adesso.ch/de_ch/jobs-karriere/unsere-stellenangebote/UiPath-Automation-Consultant-all-genders-de-j2959.html",
       "evidenceUrl": "https://www.adesso.ch/de_ch/jobs-karriere/unsere-stellenangebote/UiPath-Automation-Consultant-all-genders-de-j2959.html",
       "sourceType": "Employer careers page",
@@ -239,9 +158,9 @@
         "Automation solution design / technical lead"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:22.862Z",
-      "lastVerifiedAt": "2026-10-12T10:50:22.862Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:22.862Z",
+      "lastSeenAt": "2026-11-11T19:50:25.276Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.276Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.276Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.172Z",
@@ -268,6 +187,11 @@
         },
         {
           "at": "2026-10-12T10:50:22.862Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:25.276Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -304,7 +228,7 @@
       "notes": "Excellent German and good English. Travel within German-speaking Switzerland.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://www.isolutions.ch/en/career/senior-power-platform-consultant/",
       "evidenceUrl": "https://www.isolutions.ch/en/career/senior-power-platform-consultant/",
       "sourceType": "Employer careers page",
@@ -327,9 +251,9 @@
         "Power Platform / integration consulting"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:22.863Z",
-      "lastVerifiedAt": "2026-10-12T10:50:22.863Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:22.863Z",
+      "lastSeenAt": "2026-11-11T19:50:25.280Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.280Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.280Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.117Z",
@@ -356,6 +280,11 @@
         },
         {
           "at": "2026-10-12T10:50:22.863Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:25.280Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -388,7 +317,7 @@
       "notes": "Fluent Polish and English B2. Python is an additional skill.",
       "salary": null,
       "postedAt": "2026-07-13",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/InPost/744000137441230-rpa-developer-m-f-n-",
       "evidenceUrl": "https://jobs.smartrecruiters.com/InPost/744000137441230-rpa-developer-m-f-n-",
       "sourceType": "Employer ATS",
@@ -411,9 +340,9 @@
         "Intelligent automation / AI integration"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:22.864Z",
-      "lastVerifiedAt": "2026-10-12T10:50:22.864Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:22.864Z",
+      "lastSeenAt": "2026-11-11T19:50:25.286Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.286Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.286Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.083Z",
@@ -442,96 +371,9 @@
           "at": "2026-10-12T10:50:22.864Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": "REF2317V"
-    },
-    {
-      "id": "tieto",
-      "company": "Tieto",
-      "title": "Microsoft Power Platform Developer (m/f/d)",
-      "country": "Austria",
-      "region": "Europe",
-      "location": "Graz / Vienna / Linz",
-      "level": "Mid-level",
-      "experience": "3+ years",
-      "field": "Power Platform",
-      "tools": [
-        "Power Apps",
-        "Power Automate",
-        "Power BI",
-        "Copilot Studio",
-        "Azure"
-      ],
-      "mode": "Hybrid",
-      "employment": "Full-time",
-      "summary": "Deliver low-code applications, workflows and Microsoft AI integrations.",
-      "notes": "German and English. Salary is a stated full-time minimum, not a range.",
-      "salary": {
-        "currency": "EUR",
-        "min": 3954,
-        "max": null,
-        "period": "month",
-        "basis": "gross"
-      },
-      "postedAt": "2026-08-07",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://jobs.smartrecruiters.com/Tieto2/744000142094669-microsoft-power-platform-developer-m-f-d-tieto-tech-consulting",
-      "evidenceUrl": "https://jobs.smartrecruiters.com/Tieto2/744000142094669-microsoft-power-platform-developer-m-f-d-tieto-tech-consulting",
-      "sourceType": "Employer ATS",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Stretch",
-        "track": "Power Platform / integration consulting",
-        "strengths": [
-          "Power Automate, C# and solution development provide a foundation."
-        ],
-        "checks": [
-          "Three years across Power Apps/Pages/BI and Azure are not established; German is not evidenced and the required English proficiency needs checking."
-        ],
-        "assessedAt": "2026-09-23",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "Power Platform / integration consulting"
-      ],
-      "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:22.864Z",
-      "lastVerifiedAt": "2026-10-12T10:50:22.864Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:22.864Z",
-      "previousStatus": "Still open",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-09-23T16:31:31.126Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-23",
-          "status": "Listed at check",
-          "reason": "Preserved pre-migration snapshot; original discovery time was not recorded."
         },
         {
-          "at": "2026-09-23T16:31:31.126Z",
-          "status": "Still open",
-          "reason": "Role description and application route rechecked on employer or ATS source."
-        },
-        {
-          "at": "2026-09-26T22:48:51.302Z",
-          "status": "Still open",
-          "reason": "Role-specific source and application control rechecked; no closure notice observed."
-        },
-        {
-          "at": "2026-10-11T08:50:58.525Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:22.864Z",
+          "at": "2026-11-11T19:50:25.286Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -541,7 +383,7 @@
       "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
       "sponsorship": "Unknown",
       "applicationDeadline": null,
-      "requisitionId": "R127437"
+      "requisitionId": "REF2317V"
     },
     {
       "id": "devoteam-pt",
@@ -564,7 +406,7 @@
       "notes": "Portuguese and English required; UiPath certification requested.",
       "salary": null,
       "postedAt": "2026-03-10",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/Devoteam/744000113688413-low-code-automation-unit-senior-rpa-consultant-uipath",
       "evidenceUrl": "https://jobs.smartrecruiters.com/Devoteam/744000113688413-low-code-automation-unit-senior-rpa-consultant-uipath",
       "sourceType": "Employer ATS",
@@ -587,9 +429,9 @@
         "Automation solution design / technical lead"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:22.865Z",
-      "lastVerifiedAt": "2026-10-12T10:50:22.865Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:22.865Z",
+      "lastSeenAt": "2026-11-11T19:50:25.556Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.556Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.556Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.048Z",
@@ -616,6 +458,11 @@
         },
         {
           "at": "2026-10-12T10:50:22.865Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:25.556Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -650,7 +497,7 @@
       "notes": "Copilot Studio is an additional skill. Older advertisement still published at check.",
       "salary": null,
       "postedAt": "2025-11-26",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/Devoteam/744000095703193-developpeur-power-platform-f-h",
       "evidenceUrl": "https://jobs.smartrecruiters.com/Devoteam/744000095703193-developpeur-power-platform-f-h",
       "sourceType": "Employer ATS",
@@ -673,9 +520,9 @@
         "Power Platform / integration consulting"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:22.866Z",
-      "lastVerifiedAt": "2026-10-12T10:50:22.866Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:22.866Z",
+      "lastSeenAt": "2026-11-11T19:50:25.565Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.565Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.565Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.051Z",
@@ -704,6 +551,11 @@
           "at": "2026-10-12T10:50:22.866Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:25.565Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
       ],
       "requiredLanguages": null,
@@ -712,94 +564,6 @@
       "sponsorship": "Unknown",
       "applicationDeadline": null,
       "requisitionId": "REF10686J"
-    },
-    {
-      "id": "conet",
-      "company": "conet",
-      "title": "Software Developer Microsoft Dynamics Senior (m/w/d)",
-      "country": "Germany",
-      "region": "Europe",
-      "location": "Multiple German offices / remote",
-      "level": "Senior",
-      "experience": "Not specified",
-      "field": "Dynamics & integration",
-      "tools": [
-        "Dynamics 365",
-        "Power Apps",
-        "Power Automate",
-        "C#",
-        "Azure"
-      ],
-      "mode": "Remote option",
-      "employment": "Not stated",
-      "summary": "Develop Dynamics and Power Platform solutions with enterprise integrations.",
-      "notes": "German C2 and good English. Remote option does not establish international work eligibility.",
-      "salary": null,
-      "postedAt": null,
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://www.conet.de/de/karriere/jobs/2024-196-software-developer-microsoft-dynamics-senior/",
-      "evidenceUrl": "https://www.conet.de/de/karriere/jobs/2024-196-software-developer-microsoft-dynamics-senior/",
-      "sourceType": "Employer careers page",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Stretch",
-        "track": "Power Platform / integration consulting",
-        "strengths": [
-          "C#/.NET, integrations and Power Automate are relevant."
-        ],
-        "checks": [
-          "Dynamics 365 depth and German C2 are not evidenced."
-        ],
-        "assessedAt": "2026-09-23",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "Power Platform / integration consulting"
-      ],
-      "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.116Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.116Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.116Z",
-      "previousStatus": "Still open",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-09-23T16:31:31.458Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-23",
-          "status": "Listed at check",
-          "reason": "Preserved pre-migration snapshot; original discovery time was not recorded."
-        },
-        {
-          "at": "2026-09-23T16:31:31.458Z",
-          "status": "Still open",
-          "reason": "Role description and application route rechecked on employer or ATS source."
-        },
-        {
-          "at": "2026-09-26T22:48:51.556Z",
-          "status": "Still open",
-          "reason": "Role-specific source and application control rechecked; no closure notice observed."
-        },
-        {
-          "at": "2026-10-11T08:50:58.730Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:23.116Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": [
-        "German: C2",
-        "English: good"
-      ],
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null
     },
     {
       "id": "bunge",
@@ -824,7 +588,7 @@
       "notes": "Seniority normalized from 1–2 years required despite Senior in the title. Python is an additional skill.",
       "salary": null,
       "postedAt": "2026-09-22",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.bunge.com/job/Bhurai-In-Senior-Process-Associate-RPA-Development-PB-160059/1429042233/",
       "evidenceUrl": "https://jobs.bunge.com/job/Bhurai-In-Senior-Process-Associate-RPA-Development-PB-160059/1429042233/",
       "sourceType": "Employer careers page",
@@ -847,9 +611,9 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.197Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.197Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.197Z",
+      "lastSeenAt": "2026-11-11T19:50:25.656Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.656Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.656Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.528Z",
@@ -878,89 +642,9 @@
           "at": "2026-10-12T10:50:23.197Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null
-    },
-    {
-      "id": "bosch-ai",
-      "company": "Bosch",
-      "title": "Senior Hyper Automation (RPA, AI, ML) Developer / Engineer",
-      "country": "India",
-      "region": "Asia",
-      "location": "Bangalore",
-      "level": "Senior",
-      "experience": "5+ years",
-      "field": "Intelligent automation",
-      "tools": [
-        "Automation Anywhere",
-        "Power Automate",
-        "Python",
-        "UiPath",
-        "SQL"
-      ],
-      "mode": "Not stated",
-      "employment": "Full-time",
-      "summary": "Build automation that combines RPA, machine learning and document extraction.",
-      "notes": "UiPath is an alternative platform. Qualifications specify at least five years.",
-      "salary": null,
-      "postedAt": "2026-07-21",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000138889069-senior-hyper-automation-rpa-ai-ml-developer-engineer",
-      "evidenceUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000138889069-senior-hyper-automation-rpa-ai-ml-developer-engineer",
-      "sourceType": "Employer ATS",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Stretch",
-        "track": "Intelligent automation / AI integration",
-        "strengths": [
-          "RPA, Power Automate, SQL and applied AI integration are relevant."
-        ],
-        "checks": [
-          "Python, Automation Anywhere A360 and hands-on ML/OCR depth are material unverified requirements."
-        ],
-        "assessedAt": "2026-09-23",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "Intelligent automation / AI integration"
-      ],
-      "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.208Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.208Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.208Z",
-      "previousStatus": "Still open",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-09-23T16:31:31.348Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-23",
-          "status": "Listed at check",
-          "reason": "Preserved pre-migration snapshot; original discovery time was not recorded."
         },
         {
-          "at": "2026-09-23T16:31:31.348Z",
-          "status": "Still open",
-          "reason": "Role description and application route rechecked on employer or ATS source."
-        },
-        {
-          "at": "2026-09-26T22:48:51.589Z",
-          "status": "Still open",
-          "reason": "Role-specific source and application control rechecked; no closure notice observed."
-        },
-        {
-          "at": "2026-10-11T08:50:58.828Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:23.208Z",
+          "at": "2026-11-11T19:50:25.656Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -969,8 +653,7 @@
       "workAuthorization": "Unknown — confirm with employer",
       "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
       "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": "REF291802N"
+      "applicationDeadline": null
     },
     {
       "id": "totalebiz",
@@ -993,7 +676,7 @@
       "notes": "Page says 1+ years in the header and 2+ in skills. Two openings advertised; counted once. Power Automate Desktop is desirable.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://www.totalebizsolutions.com/job/rpa-developer/",
       "evidenceUrl": "https://www.totalebizsolutions.com/job/rpa-developer/",
       "sourceType": "Employer careers page",
@@ -1016,9 +699,9 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.216Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.216Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.216Z",
+      "lastSeenAt": "2026-11-11T19:50:25.851Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.851Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.851Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:32.864Z",
@@ -1045,6 +728,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.216Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:25.851Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -1074,7 +762,7 @@
       "notes": "Recruitment agency; client undisclosed. Strong Thai required. Title spans junior to senior; requirements specify 2–5 years.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://job-boards.greenhouse.io/recruitis/jobs/8527819002",
       "evidenceUrl": "https://job-boards.greenhouse.io/recruitis/jobs/8527819002",
       "sourceType": "Recruitment agency ATS",
@@ -1097,9 +785,9 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.280Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.280Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.280Z",
+      "lastSeenAt": "2026-11-11T19:50:25.871Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.871Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.871Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.750Z",
@@ -1126,6 +814,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.280Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:25.871Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -1158,7 +851,7 @@
       "notes": "Recruitment agency; client undisclosed. Remote options mentioned, eligibility unspecified.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://www.careers-page.com/dautom/job/L57RRY95",
       "evidenceUrl": "https://www.careers-page.com/dautom/job/L57RRY95",
       "sourceType": "Recruitment agency ATS",
@@ -1181,9 +874,9 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.288Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.288Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.288Z",
+      "lastSeenAt": "2026-11-11T19:50:25.902Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.902Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.902Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.795Z",
@@ -1210,6 +903,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.288Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:25.902Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -1241,7 +939,7 @@
       "notes": "Adjacent role: RPA knowledge is beneficial, not a core platform requirement. Midshift.",
       "salary": null,
       "postedAt": "2026-05-15",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/ArchGlobalServicesPhilippinesInc/744000126730919-2026-7942-optimization-lead-managed-service-delivery-midshift-",
       "evidenceUrl": "https://jobs.smartrecruiters.com/ArchGlobalServicesPhilippinesInc/744000126730919-2026-7942-optimization-lead-managed-service-delivery-midshift-",
       "sourceType": "Employer ATS",
@@ -1264,9 +962,9 @@
         "Agile delivery / automation transformation"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.308Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.308Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.308Z",
+      "lastSeenAt": "2026-11-11T19:50:25.949Z",
+      "lastVerifiedAt": "2026-11-11T19:50:25.949Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:25.949Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.649Z",
@@ -1293,6 +991,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.308Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:25.949Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -1325,7 +1028,7 @@
       "notes": "Very good English and IT-related higher education requested. UiPath Document Understanding is an advantage.",
       "salary": null,
       "postedAt": "2026-09-07",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://careers.capgemini.com/job/Krak%C3%B3w-RPA-Senior-Automation-Developer-Blue-Prism-%26-UiPath/1111776601/",
       "evidenceUrl": "https://careers.capgemini.com/job/Krak%C3%B3w-RPA-Senior-Automation-Developer-Blue-Prism-%26-UiPath/1111776601/",
       "sourceType": "Employer careers page",
@@ -1348,9 +1051,9 @@
         "Automation solution design / technical lead"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.348Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.348Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.348Z",
+      "lastSeenAt": "2026-11-11T19:50:26.073Z",
+      "lastVerifiedAt": "2026-11-11T19:50:26.073Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:26.073Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:31.982Z",
@@ -1379,90 +1082,9 @@
           "at": "2026-10-12T10:50:23.348Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null
-    },
-    {
-      "id": "natixis-wpf",
-      "company": "Natixis in Portugal",
-      "title": "Senior WPF C# .NET Developer | IT CIB",
-      "country": "Portugal",
-      "region": "Europe",
-      "location": "Porto",
-      "level": "Senior",
-      "experience": "Not specified",
-      "field": "C#/.NET engineering",
-      "tools": [
-        "C#",
-        ".NET",
-        "WPF",
-        "Windows Forms",
-        "SQL Server",
-        "NUnit"
-      ],
-      "mode": "Hybrid",
-      "employment": "Full-time",
-      "summary": "Build banking applications with reusable C# code and desktop interfaces.",
-      "notes": "English B2 minimum. CI/CD, testing and code-quality tooling feature in the stack.",
-      "salary": null,
-      "postedAt": "2026-04-30",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000123882109-senior-wpf-c-net-developer-it-cib",
-      "evidenceUrl": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000123882109-senior-wpf-c-net-developer-it-cib",
-      "sourceType": "Employer ATS",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Strong technical fit",
-        "track": "C#/.NET desktop and internal platforms",
-        "strengths": [
-          "C#/.NET desktop tools, WPF/WinForms exposure, SQL and code-quality work align."
-        ],
-        "checks": [
-          "Confirm WPF production depth, NUnit/CI-CD tooling and English B2; finance experience is not necessarily capital-markets experience."
-        ],
-        "assessedAt": "2026-09-23",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "C#/.NET desktop and internal platforms"
-      ],
-      "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.363Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.363Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.363Z",
-      "previousStatus": "Still open",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-09-23T16:31:31.766Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-23",
-          "status": "Listed at check",
-          "reason": "Preserved pre-migration snapshot; original discovery time was not recorded."
         },
         {
-          "at": "2026-09-23T16:31:31.766Z",
-          "status": "Still open",
-          "reason": "Role description and application route rechecked on employer or ATS source."
-        },
-        {
-          "at": "2026-09-26T22:48:52.097Z",
-          "status": "Still open",
-          "reason": "Role-specific source and application control rechecked; no closure notice observed."
-        },
-        {
-          "at": "2026-10-11T08:50:59.040Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:23.363Z",
+          "at": "2026-11-11T19:50:26.073Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -1471,8 +1093,7 @@
       "workAuthorization": "Unknown — confirm with employer",
       "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
       "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": "REF4068N"
+      "applicationDeadline": null
     },
     {
       "id": "singtel-transform",
@@ -1495,7 +1116,7 @@
       "notes": "Vendor contracts, procurement and licence management are part of the role.",
       "salary": null,
       "postedAt": "2026-09-25",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://groupcareers.singtel.com/job/Business-and-Digital-Transformation-Mgr-Sing/1356769166/",
       "evidenceUrl": "https://groupcareers.singtel.com/job/Business-and-Digital-Transformation-Mgr-Sing/1356769166/",
       "sourceType": "Employer careers page",
@@ -1518,9 +1139,9 @@
         "Agile delivery / automation transformation"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.455Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.455Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.455Z",
+      "lastSeenAt": "2026-11-11T19:50:26.176Z",
+      "lastVerifiedAt": "2026-11-11T19:50:26.176Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:26.176Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:33.394Z",
@@ -1547,6 +1168,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.455Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:26.176Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -1579,7 +1205,7 @@
       "notes": "Requires technical-team or complex-workstream leadership and security/risk judgement. No particular programming language specified.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.eu.lever.co/sggc/fee02beb-cb97-454a-a439-4bc485cecf2a",
       "evidenceUrl": "https://jobs.eu.lever.co/sggc/fee02beb-cb97-454a-a439-4bc485cecf2a",
       "sourceType": "Employer careers page",
@@ -1602,9 +1228,9 @@
         "Automation solution design / technical lead"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.467Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.467Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.467Z",
+      "lastSeenAt": "2026-11-11T19:50:26.253Z",
+      "lastVerifiedAt": "2026-11-11T19:50:26.253Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:26.253Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:32.527Z",
@@ -1631,6 +1257,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.467Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:26.253Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -1664,7 +1295,7 @@
       "notes": "Cloud-native architecture, evaluation, fine-tuning, MLOps and cross-functional leadership feature in the requirements.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://job-boards.greenhouse.io/temus/jobs/5428034008",
       "evidenceUrl": "https://job-boards.greenhouse.io/temus/jobs/5428034008",
       "sourceType": "Employer careers page",
@@ -1687,9 +1318,9 @@
         "Intelligent automation / AI integration"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.513Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.513Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.513Z",
+      "lastSeenAt": "2026-11-11T19:50:26.395Z",
+      "lastVerifiedAt": "2026-11-11T19:50:26.395Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:26.395Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:32.177Z",
@@ -1716,6 +1347,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.513Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:26.395Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -1746,7 +1382,7 @@
       "notes": "Description says 2-year fixed-term and South West; page header says permanent and Fradley. Clarify both. Enhanced background-check eligibility required.",
       "salary": null,
       "postedAt": "2026-05-27",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://vacancies.datacareers.co.uk/job/53331/rpa-business-analyst",
       "evidenceUrl": "https://vacancies.datacareers.co.uk/job/53331/rpa-business-analyst",
       "sourceType": "Recruitment agency careers page",
@@ -1769,9 +1405,9 @@
         "Automation business analysis / process improvement"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.539Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.539Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.539Z",
+      "lastSeenAt": "2026-11-11T19:50:26.449Z",
+      "lastVerifiedAt": "2026-11-11T19:50:26.449Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:26.449Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:33.374Z",
@@ -1798,6 +1434,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.539Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:26.449Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -1832,7 +1473,7 @@
       "notes": "English required; role-specific UiPath depth, relevant degree and ERP integration requirements need checking. Blue Prism and Power Automate are additional platforms.",
       "salary": null,
       "postedAt": "2026-08-06",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://careers.te.com/job/AUTOMATION-DEVELOPER/156309-en_US/",
       "evidenceUrl": "https://careers.te.com/job/AUTOMATION-DEVELOPER/156309-en_US/",
       "sourceType": "Employer careers page",
@@ -1855,9 +1496,9 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.613Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.613Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.613Z",
+      "lastSeenAt": "2026-11-11T19:50:26.520Z",
+      "lastVerifiedAt": "2026-11-11T19:50:26.520Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:26.520Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:32.946Z",
@@ -1884,6 +1525,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.613Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:26.520Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -1915,7 +1561,7 @@
       "notes": "English B2 and good French requested.",
       "salary": null,
       "postedAt": "2026-09-18",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/Salomon/744000150300998-it-product-owner-ecom",
       "evidenceUrl": "https://jobs.smartrecruiters.com/Salomon/744000150300998-it-product-owner-ecom",
       "sourceType": "Employer ATS",
@@ -1939,9 +1585,9 @@
         "Product owner / technical product ownership"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.618Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.618Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.618Z",
+      "lastSeenAt": "2026-11-11T19:50:26.680Z",
+      "lastVerifiedAt": "2026-11-11T19:50:26.680Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:26.680Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:32.533Z",
@@ -1968,6 +1614,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.618Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:26.680Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -2003,7 +1654,7 @@
       "notes": "Mandatory A360 Advanced/Master and PL-500 certifications; inconsistent tenure thresholds require clarification.",
       "salary": null,
       "postedAt": "2026-07-23",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000139262030-team-lead-hyper-automation-rpa-ai-ml-",
       "evidenceUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000139262030-team-lead-hyper-automation-rpa-ai-ml-",
       "sourceType": "Employer ATS",
@@ -2027,9 +1678,9 @@
         "Automation solution design / technical lead"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.724Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.724Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.724Z",
+      "lastSeenAt": "2026-11-11T19:50:26.866Z",
+      "lastVerifiedAt": "2026-11-11T19:50:26.866Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:26.866Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:32.679Z",
@@ -2056,6 +1707,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.724Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:26.866Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -2088,7 +1744,7 @@
       "notes": "Three-year full-time contract with possible renewal; degree in any discipline accepted. Finance controls knowledge requested.",
       "salary": null,
       "postedAt": "2026-09-09",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.changiairport.com/cag/job/Assistant-Manager%2C-Digital-Finance-Business-Analyst-%28AI%2C-Automation%29/1367109166/",
       "evidenceUrl": "https://jobs.changiairport.com/cag/job/Assistant-Manager%2C-Digital-Finance-Business-Analyst-%28AI%2C-Automation%29/1367109166/",
       "sourceType": "Employer careers page",
@@ -2112,9 +1768,9 @@
         "Automation business analysis / process improvement"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.745Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.745Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.745Z",
+      "lastSeenAt": "2026-11-11T19:50:27.018Z",
+      "lastVerifiedAt": "2026-11-11T19:50:27.018Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:27.018Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:34.718Z",
@@ -2141,6 +1797,11 @@
         },
         {
           "at": "2026-10-12T10:50:23.745Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:27.018Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -2173,7 +1834,7 @@
       "notes": "Hybrid with 2–3 remote days/week. Optional mentoring, technical leadership and hiring duties depend on experience.",
       "salary": null,
       "postedAt": "2026-07-08",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/Devoteam/744000136415969-consultant-e-hyperautomation-rpa-engineer",
       "evidenceUrl": "https://jobs.smartrecruiters.com/Devoteam/744000136415969-consultant-e-hyperautomation-rpa-engineer",
       "sourceType": "Employer ATS",
@@ -2197,9 +1858,9 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.795Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.795Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.795Z",
+      "lastSeenAt": "2026-11-11T19:50:27.325Z",
+      "lastVerifiedAt": "2026-11-11T19:50:27.325Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:27.325Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-23T16:31:32.866Z",
@@ -2228,94 +1889,9 @@
           "at": "2026-10-12T10:50:23.795Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": "REF6902G"
-    },
-    {
-      "id": "oxylabs-commercial",
-      "company": "Oxylabs",
-      "title": "Commercial Product Owner",
-      "country": "Lithuania",
-      "region": "Europe",
-      "location": "Vilnius",
-      "level": "Mid-level",
-      "experience": "Commercial, pricing, product or strategy experience; years not stated",
-      "field": "Product ownership",
-      "tools": [
-        "Data analytics",
-        "Excel"
-      ],
-      "mode": "Hybrid",
-      "employment": "Full-time",
-      "summary": "Own pricing, packaging, commercial experiments and growth for proxy products.",
-      "notes": "Fluent English and Lithuanian required; salary EUR 3,200–5,000 gross/month.",
-      "salary": {
-        "currency": "EUR",
-        "min": 3200,
-        "max": 5000,
-        "period": "month",
-        "basis": "gross"
-      },
-      "postedAt": null,
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://jobs.lever.co/oxylabs/101803b6-94a0-4347-9ff1-d89ebabc1b5f",
-      "evidenceUrl": "https://jobs.lever.co/oxylabs/101803b6-94a0-4347-9ff1-d89ebabc1b5f",
-      "sourceType": "Employer ATS",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "researchBatch": "2026-09-23-expanded-roles",
-      "fit": {
-        "band": "Stretch",
-        "track": "Product owner / technical product ownership",
-        "strengths": [
-          "Confirmed English/Lithuanian and analytical/stakeholder experience offer some overlap."
-        ],
-        "checks": [
-          "Pricing strategy, revenue ownership and commercial experimentation are not established; confirm required language fluency."
-        ],
-        "assessedAt": "2026-09-23",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "productowner",
-      "roleFamilies": [
-        "Product owner / technical product ownership"
-      ],
-      "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:23.892Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.892Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.892Z",
-      "previousStatus": "Still open",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-09-23T16:31:35.080Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-23",
-          "status": "Listed at check",
-          "reason": "Preserved pre-migration snapshot; original discovery time was not recorded."
         },
         {
-          "at": "2026-09-23T16:31:35.080Z",
-          "status": "Still open",
-          "reason": "Role description and application route rechecked on employer or ATS source."
-        },
-        {
-          "at": "2026-09-26T22:48:54.831Z",
-          "status": "Still open",
-          "reason": "Role-specific source and application control rechecked; no closure notice observed."
-        },
-        {
-          "at": "2026-10-11T08:51:00.072Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:23.892Z",
+          "at": "2026-11-11T19:50:27.325Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -2324,7 +1900,8 @@
       "workAuthorization": "Unknown — confirm with employer",
       "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
       "sponsorship": "Unknown",
-      "applicationDeadline": null
+      "applicationDeadline": null,
+      "requisitionId": "REF6902G"
     },
     {
       "id": "wns-za",
@@ -2350,7 +1927,7 @@
       "notes": "Formal direct-report management and the requested NQF Level 5 RPA qualification are unverified; cloud and enterprise-platform breadth require review. Work authorization and relocation suitability are not established.",
       "salary": null,
       "postedAt": "2026-04-24",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/WNSGlobalServices144/744000122618974-deputy-manager-rpa",
       "evidenceUrl": "https://jobs.smartrecruiters.com/WNSGlobalServices144/744000122618974-deputy-manager-rpa",
       "sourceType": "Official ATS",
@@ -2376,9 +1953,9 @@
       "requisitionId": "REF100261K_2026247814",
       "researchBatch": "2026-09-23-global",
       "firstSeenAt": "2026-09-23T16:39:18.865Z",
-      "lastSeenAt": "2026-10-12T10:50:23.903Z",
-      "lastVerifiedAt": "2026-10-12T10:50:23.903Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:23.903Z",
+      "lastSeenAt": "2026-11-11T19:50:27.751Z",
+      "lastVerifiedAt": "2026-11-11T19:50:27.751Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:27.751Z",
       "statusHistory": [
         {
           "at": "2026-09-23T16:39:18.865Z",
@@ -2399,85 +1976,9 @@
           "at": "2026-10-12T10:50:23.903Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown",
-      "remoteEligibility": "Unknown",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "previousStatus": "Still open",
-      "statusChangedAt": "2026-09-26T22:48:53.516Z",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-    },
-    {
-      "id": "experian-ai",
-      "company": "Experian",
-      "title": "AI & Automation Solution Consultant",
-      "country": "United Kingdom",
-      "region": "Europe",
-      "location": "London",
-      "level": "Not specified",
-      "experience": "See requirements and fit checks",
-      "field": "AI / automation",
-      "tools": [
-        "Generative AI",
-        "Low-code",
-        "Automation"
-      ],
-      "mode": "Hybrid",
-      "employment": "Full-time",
-      "summary": "Shape AI opportunities and build prototypes that translate operational needs into workable solutions.",
-      "notes": "Confirm product discovery, MVP prioritization and customer-facing consulting evidence; UK work rights and sponsorship are unspecified. Work authorization and relocation suitability are not established.",
-      "salary": null,
-      "postedAt": "2026-09-22",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://jobs.smartrecruiters.com/Experian/744000151088864-ai-automation-solution-consultant",
-      "evidenceUrl": "https://jobs.smartrecruiters.com/Experian/744000151088864-ai-automation-solution-consultant",
-      "sourceType": "Official ATS",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Potential fit",
-        "track": "AI / automation",
-        "strengths": [
-          "LLM integration, proof-of-concept development and business analysis align closely."
-        ],
-        "checks": [
-          "Confirm product discovery, MVP prioritization and customer-facing consulting evidence; UK work rights and sponsorship are unspecified.",
-          "Confirm local work authorization, any sponsorship and exact language requirements before applying."
-        ],
-        "assessedAt": "2026-09-23",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "analyst",
-      "roleFamilies": [
-        "AI / automation"
-      ],
-      "requisitionId": "REF31723G",
-      "researchBatch": "2026-09-23-global",
-      "firstSeenAt": "2026-09-23T16:39:18.865Z",
-      "lastSeenAt": "2026-10-12T10:50:24.012Z",
-      "lastVerifiedAt": "2026-10-12T10:50:24.012Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:24.012Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-23T16:39:18.865Z",
-          "status": "Newly found",
-          "reason": "Discovered and checked official ATS description and application route."
         },
         {
-          "at": "2026-09-26T22:48:53.800Z",
-          "status": "Still open",
-          "reason": "Role-specific source and application control rechecked; no closure notice observed."
-        },
-        {
-          "at": "2026-10-11T08:51:00.264Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:24.012Z",
+          "at": "2026-11-11T19:50:27.751Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -2488,7 +1989,7 @@
       "sponsorship": "Unknown",
       "applicationDeadline": null,
       "previousStatus": "Still open",
-      "statusChangedAt": "2026-09-26T22:48:53.800Z",
+      "statusChangedAt": "2026-09-26T22:48:53.516Z",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
     },
     {
@@ -2512,7 +2013,7 @@
       "notes": "US citizenship is mandatory and visa sponsorship is unavailable; citizenship is unknown. Bachelor degree in IT requested differs from the documented degree. Confirm five years of RPA development. Work authorization and relocation suitability are not established.",
       "salary": null,
       "postedAt": "2026-04-07",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/prosidianconsulting/744000119029377-rpa-developer",
       "evidenceUrl": "https://jobs.smartrecruiters.com/prosidianconsulting/744000119029377-rpa-developer",
       "sourceType": "Official ATS",
@@ -2538,9 +2039,9 @@
       "requisitionId": "REF3957M",
       "researchBatch": "2026-09-23-global",
       "firstSeenAt": "2026-09-23T16:39:18.865Z",
-      "lastSeenAt": "2026-10-12T10:50:24.057Z",
-      "lastVerifiedAt": "2026-10-12T10:50:24.057Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:24.057Z",
+      "lastSeenAt": "2026-11-11T19:50:27.937Z",
+      "lastVerifiedAt": "2026-11-11T19:50:27.937Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:27.937Z",
       "statusHistory": [
         {
           "at": "2026-09-23T16:39:18.865Z",
@@ -2559,6 +2060,11 @@
         },
         {
           "at": "2026-10-12T10:50:24.057Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:27.937Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -2594,7 +2100,7 @@
       "notes": "Confirm required AI-project depth and two years of RPA work; Lisbon attendance required, especially during onboarding. Older posting remains published with an application route. Work authorization and relocation suitability are not established.",
       "salary": null,
       "postedAt": "2025-04-15",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/AlterSolutions/744000053982207-rpa-analyst-developer",
       "evidenceUrl": "https://jobs.smartrecruiters.com/AlterSolutions/744000053982207-rpa-analyst-developer",
       "sourceType": "Official ATS",
@@ -2620,9 +2126,9 @@
       "requisitionId": "REF10511P",
       "researchBatch": "2026-09-23-global",
       "firstSeenAt": "2026-09-23T16:39:18.865Z",
-      "lastSeenAt": "2026-10-12T10:50:24.138Z",
-      "lastVerifiedAt": "2026-10-12T10:50:24.138Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:24.138Z",
+      "lastSeenAt": "2026-11-11T19:50:27.995Z",
+      "lastVerifiedAt": "2026-11-11T19:50:27.995Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:27.995Z",
       "statusHistory": [
         {
           "at": "2026-09-23T16:39:18.865Z",
@@ -2643,6 +2149,11 @@
           "at": "2026-10-12T10:50:24.138Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:27.995Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
       ],
       "requiredLanguages": null,
@@ -2653,241 +2164,6 @@
       "previousStatus": "Still open",
       "statusChangedAt": "2026-09-26T22:48:54.258Z",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-    },
-    {
-      "id": "telekom-process",
-      "company": "Deutsche Telekom IT Solutions",
-      "title": "Technical Process Manager (AI Driven BCM & Security Process Optimization & Automation)",
-      "country": "Hungary",
-      "region": "Europe",
-      "location": "Budapest,Debrecen,Pécs,Szeged",
-      "level": "Not specified",
-      "experience": "See requirements and fit checks",
-      "field": "Process management",
-      "tools": [
-        "AI",
-        "LLMs",
-        "Automation"
-      ],
-      "mode": "Hybrid",
-      "employment": "Full-time",
-      "summary": "Lead modernization of business-continuity and security workflows through AI and automation.",
-      "notes": "Confirm business-continuity fundamentals, enterprise rollout ownership, degree equivalence and excellent English; formal people management is not assumed. Work authorization and relocation suitability are not established.",
-      "salary": null,
-      "postedAt": "2026-07-17",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://jobs.smartrecruiters.com/DeutscheTelekomITSolutions/744000138251095-technical-process-manager-ai-driven-bcm-security-process-optimization-automation-",
-      "evidenceUrl": "https://jobs.smartrecruiters.com/DeutscheTelekomITSolutions/744000138251095-technical-process-manager-ai-driven-bcm-security-process-optimization-automation-",
-      "sourceType": "Official ATS",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Potential fit",
-        "track": "Process management",
-        "strengths": [
-          "LLM-enabled automation, solution design and process improvement are supported."
-        ],
-        "checks": [
-          "Confirm business-continuity fundamentals, enterprise rollout ownership, degree equivalence and excellent English; formal people management is not assumed.",
-          "Confirm local work authorization, any sponsorship and exact language requirements before applying."
-        ],
-        "assessedAt": "2026-09-23",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "manager",
-      "roleFamilies": [
-        "Process management"
-      ],
-      "requisitionId": "REF5290O",
-      "researchBatch": "2026-09-23-global",
-      "firstSeenAt": "2026-09-23T16:39:18.865Z",
-      "lastSeenAt": "2026-10-12T10:50:24.226Z",
-      "lastVerifiedAt": "2026-10-12T10:50:24.226Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:24.226Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-23T16:39:18.865Z",
-          "status": "Newly found",
-          "reason": "Discovered and checked official ATS description and application route."
-        },
-        {
-          "at": "2026-09-26T22:48:54.325Z",
-          "status": "Still open",
-          "reason": "Role-specific source and application control rechecked; no closure notice observed."
-        },
-        {
-          "at": "2026-10-11T08:51:00.605Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:24.226Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown",
-      "remoteEligibility": "Unknown",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "previousStatus": "Still open",
-      "statusChangedAt": "2026-09-26T22:48:54.325Z",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-    },
-    {
-      "id": "scotia",
-      "company": "Scotiabank",
-      "title": "Senior Developer - Uipath",
-      "country": "Canada",
-      "region": "North America",
-      "location": "Toronto, Ontario",
-      "level": "Senior",
-      "experience": "7+ years software development",
-      "field": "Intelligent automation",
-      "tools": [
-        "UiPath",
-        "C#",
-        ".NET",
-        "JavaScript",
-        "Pega"
-      ],
-      "mode": "Not stated",
-      "employment": "Not stated",
-      "summary": "Build and support enterprise automation with incident investigation and reusable software components.",
-      "notes": "Confirm work authorization, sponsorship and any language requirements with the employer.",
-      "salary": null,
-      "postedAt": "2026-09-05",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://jobs.scotiabank.com/job/Toronto-Senior-Developer-Uipath-ON-M1K5L1/604199117/",
-      "evidenceUrl": "https://jobs.scotiabank.com/job/Toronto-Senior-Developer-Uipath-ON-M1K5L1/604199117/",
-      "sourceType": "Employer careers page",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Potential fit",
-        "track": "Senior RPA / automation engineering",
-        "strengths": [
-          "C#/.NET, RPA, JavaScript, fintech operations and production troubleshooting overlap."
-        ],
-        "checks": [
-          "Confirm seven years of relevant software development, deep UiPath, Pega/AI operations and the requested technical degree or acceptable equivalent.",
-          "Work rights and any sponsorship remain unconfirmed."
-        ],
-        "assessedAt": "2026-09-27",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "Senior RPA / automation engineering"
-      ],
-      "firstSeenAt": "2026-09-26T22:51:27.383Z",
-      "lastSeenAt": "2026-10-12T10:50:24.266Z",
-      "lastVerifiedAt": "2026-10-12T10:50:24.266Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:24.266Z",
-      "previousStatus": "Still open",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-11T08:51:00.733Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-26T22:51:27.383Z",
-          "status": "Newly found",
-          "reason": "Specific role and application route verified."
-        },
-        {
-          "at": "2026-10-11T08:51:00.733Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:24.266Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": "267041",
-      "researchBatch": "2026-09-27-worldwide"
-    },
-    {
-      "id": "stefanini",
-      "company": "Stefanini",
-      "title": "ANALISTA DESENVOLVEDOR RPA SR",
-      "country": "Brazil",
-      "region": "South America",
-      "location": "Remote — Brazil",
-      "level": "Senior",
-      "experience": "3–4 years RPA / Blue Prism",
-      "field": "Intelligent automation",
-      "tools": [
-        "Blue Prism",
-        "API integration",
-        "Power Automate"
-      ],
-      "mode": "Remote",
-      "employment": "Permanent",
-      "summary": "Design and maintain Blue Prism bots, reusable components, exception handling and integrations.",
-      "notes": "Gupy status is published. Registration end is 8 November; separate page-expiry metadata says 30 November. Use the earlier date and confirm with the employer.",
-      "salary": null,
-      "postedAt": "2026-09-15",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://stefanini.gupy.io/jobs/12450623",
-      "evidenceUrl": "https://stefanini.gupy.io/jobs/12450623",
-      "sourceType": "Employer ATS",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Strong technical fit",
-        "track": "Senior RPA / automation engineering",
-        "strengths": [
-          "Extensive Blue Prism development, reusable components, API integration, standards and process analysis closely match."
-        ],
-        "checks": [
-          "Confirm the technical-education requirement, language expectations and residence eligibility; Portuguese is not evidenced in the supplied profile.",
-          "Work rights and any sponsorship remain unconfirmed."
-        ],
-        "assessedAt": "2026-09-27",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "Senior RPA / automation engineering"
-      ],
-      "firstSeenAt": "2026-09-26T22:51:27.144Z",
-      "lastSeenAt": "2026-10-12T10:50:24.358Z",
-      "lastVerifiedAt": "2026-10-12T10:50:24.358Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:24.358Z",
-      "previousStatus": "Still open",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-11T08:51:00.736Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-26T22:51:27.144Z",
-          "status": "Newly found",
-          "reason": "Gupy published status, detailed role and Candidatar-se route checked; registration and page-expiry dates recorded separately."
-        },
-        {
-          "at": "2026-10-11T08:51:00.736Z",
-          "status": "Still open",
-          "reason": "Gupy description and Candidatar-se route present; rendered job state is published (not frozen)."
-        },
-        {
-          "at": "2026-10-12T10:50:24.358Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Advertised in Brazil; permission to work from another country is not stated.",
-      "sponsorship": "Unknown",
-      "applicationDeadline": "2026-11-08",
-      "requisitionId": "676eb0154271",
-      "researchBatch": "2026-09-27-worldwide"
     },
     {
       "id": "elf-po",
@@ -2917,7 +2193,7 @@
         "basis": "base; bonus/equity separate"
       },
       "postedAt": "2026-08-31",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.lever.co/elfbeauty/a750ff48-953c-4618-b39f-433431e5468d",
       "evidenceUrl": "https://jobs.lever.co/elfbeauty/a750ff48-953c-4618-b39f-433431e5468d",
       "sourceType": "Employer ATS",
@@ -2941,9 +2217,9 @@
         "Product owner / technical product ownership"
       ],
       "firstSeenAt": "2026-09-26T22:51:26.997Z",
-      "lastSeenAt": "2026-10-12T10:50:24.745Z",
-      "lastVerifiedAt": "2026-10-12T10:50:24.745Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:24.745Z",
+      "lastSeenAt": "2026-11-11T19:50:28.280Z",
+      "lastVerifiedAt": "2026-11-11T19:50:28.280Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:28.280Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-11T08:51:00.742Z",
@@ -2960,6 +2236,11 @@
         },
         {
           "at": "2026-10-12T10:50:24.745Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:28.280Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -2992,7 +2273,7 @@
       "notes": "Confirm work authorization, sponsorship and any language requirements with the employer.",
       "salary": null,
       "postedAt": "2026-09-14",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://careers.capgemini.com/job/Krak%C3%B3w-Automation-RPA-Developer-Blue-Prism/1010485801/",
       "evidenceUrl": "https://careers.capgemini.com/job/Krak%C3%B3w-Automation-RPA-Developer-Blue-Prism/1010485801/",
       "sourceType": "Employer careers page",
@@ -3016,9 +2297,9 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": "2026-09-26T22:51:27.232Z",
-      "lastSeenAt": "2026-10-12T10:50:24.767Z",
-      "lastVerifiedAt": "2026-10-12T10:50:24.767Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:24.767Z",
+      "lastSeenAt": "2026-11-11T19:50:28.613Z",
+      "lastVerifiedAt": "2026-11-11T19:50:28.613Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:28.613Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-11T08:51:00.745Z",
@@ -3035,6 +2316,11 @@
         },
         {
           "at": "2026-10-12T10:50:24.767Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:28.613Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -3074,7 +2360,7 @@
       "notes": "Four days per week in office. This is infrastructure leadership rather than principally bot development.",
       "salary": null,
       "postedAt": "2026-08-10",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://japan-job-en.rakuten.careers/job/tokyo/rpa-server-architect-technical-lead-business-it-platform-section-corporate-it-service-department-ci/32045/99003853936",
       "evidenceUrl": "https://japan-job-en.rakuten.careers/job/tokyo/rpa-server-architect-technical-lead-business-it-platform-section-corporate-it-service-department-ci/32045/99003853936",
       "sourceType": "Employer careers page",
@@ -3098,9 +2384,9 @@
         "Automation solution design / technical lead"
       ],
       "firstSeenAt": "2026-09-26T22:54:17.858Z",
-      "lastSeenAt": "2026-10-12T10:50:24.859Z",
-      "lastVerifiedAt": "2026-10-12T10:50:24.859Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:24.859Z",
+      "lastSeenAt": "2026-11-11T19:50:28.838Z",
+      "lastVerifiedAt": "2026-11-11T19:50:28.838Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:28.838Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-11T08:51:01.246Z",
@@ -3117,6 +2403,11 @@
         },
         {
           "at": "2026-10-12T10:50:24.859Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:28.838Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -3153,7 +2444,7 @@
       "notes": "Confirm work authorization, sponsorship and any language requirements with the employer.",
       "salary": null,
       "postedAt": "2026-08-27",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://amethystasiapartners.com/jobs/2477_product-owner-insurance-technology-kuala-lumpur/",
       "evidenceUrl": "https://amethystasiapartners.com/jobs/2477_product-owner-insurance-technology-kuala-lumpur/",
       "sourceType": "Recruiter vacancy",
@@ -3177,9 +2468,9 @@
         "Product owner / technical product ownership"
       ],
       "firstSeenAt": "2026-09-26T22:54:19.004Z",
-      "lastSeenAt": "2026-10-12T10:50:25.135Z",
-      "lastVerifiedAt": "2026-10-12T10:50:25.135Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:25.135Z",
+      "lastSeenAt": "2026-11-11T19:50:28.860Z",
+      "lastVerifiedAt": "2026-11-11T19:50:28.860Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:28.860Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-11T08:51:01.624Z",
@@ -3198,6 +2489,11 @@
           "at": "2026-10-12T10:50:25.135Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:28.860Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
       ],
       "requiredLanguages": [
@@ -3210,91 +2506,6 @@
       "applicationDeadline": null,
       "requisitionId": null,
       "researchBatch": "2026-09-27-worldwide"
-    },
-    {
-      "id": "spreetail",
-      "company": "Spreetail",
-      "title": "RPA & AI Automation Engineer",
-      "country": "Philippines",
-      "region": "Asia",
-      "location": "Manila / Bogotá",
-      "level": "Not specified",
-      "experience": "Full-stack and agentic development; years not stated",
-      "field": "Intelligent automation",
-      "tools": [
-        "LLMs",
-        "JavaScript",
-        "TypeScript",
-        "Python",
-        "SQL",
-        "API integration",
-        "AWS Bedrock",
-        "n8n"
-      ],
-      "mode": "Remote",
-      "employment": "Contract",
-      "summary": "Build internal fulfilment applications and AI workflows from operational requirements through production.",
-      "notes": "One requisition advertised in two countries. Counted once under the first visible location, Manila.",
-      "salary": null,
-      "postedAt": "2026-08-17",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://jobs.lever.co/spreetail/f9f06e90-b991-4cff-92b9-5fb28b8919e6",
-      "evidenceUrl": "https://jobs.lever.co/spreetail/f9f06e90-b991-4cff-92b9-5fb28b8919e6",
-      "sourceType": "Employer ATS",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Potential fit",
-        "track": "Intelligent automation / AI integration",
-        "strengths": [
-          "Internal platforms, JavaScript/SQL, APIs, applied LLM integration and business-process delivery overlap."
-        ],
-        "checks": [
-          "Confirm Python/TypeScript full-stack depth, AWS Bedrock, agent evaluation/observability and permitted residence; none follows automatically from LLM integration.",
-          "Work rights and any sponsorship remain unconfirmed."
-        ],
-        "assessedAt": "2026-09-27",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "Intelligent automation / AI integration"
-      ],
-      "firstSeenAt": "2026-09-26T23:00:36.118Z",
-      "lastSeenAt": "2026-10-12T10:50:25.162Z",
-      "lastVerifiedAt": "2026-10-12T10:50:25.162Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:25.162Z",
-      "previousStatus": "Still open",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-11T08:51:01.628Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-26T23:00:36.118Z",
-          "status": "Newly found",
-          "reason": "Specific role and application route verified."
-        },
-        {
-          "at": "2026-10-11T08:51:01.628Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:25.162Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Advertised for Manila and Bogotá; no evidence of unrestricted worldwide remote work.",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": null,
-      "researchBatch": "2026-09-27-worldwide",
-      "advertisedCountries": [
-        "Philippines",
-        "Colombia"
-      ]
     },
     {
       "id": "dautom-ba",
@@ -3319,7 +2530,7 @@
       "notes": "Flexible/remote options are mentioned, but permitted residence and office expectations are not specified.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://www.careers-page.com/dautom/job/L9V44RX4",
       "evidenceUrl": "https://www.careers-page.com/dautom/job/L9V44RX4",
       "sourceType": "Recruiter ATS",
@@ -3343,9 +2554,9 @@
         "Automation business analysis / process improvement"
       ],
       "firstSeenAt": "2026-09-26T23:00:36.153Z",
-      "lastSeenAt": "2026-10-12T10:50:25.248Z",
-      "lastVerifiedAt": "2026-10-12T10:50:25.248Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:25.248Z",
+      "lastSeenAt": "2026-11-11T19:50:29.189Z",
+      "lastVerifiedAt": "2026-11-11T19:50:29.189Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:29.189Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-11T08:51:01.735Z",
@@ -3362,6 +2573,11 @@
         },
         {
           "at": "2026-10-12T10:50:25.248Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:29.189Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -3389,7 +2605,7 @@
         "Power Automate",
         "Power Apps",
         "JavaScript",
-        "API integration",
+        "APIs",
         "AI agents"
       ],
       "mode": "Hybrid",
@@ -3404,7 +2620,7 @@
         "basis": "basis not stated"
       },
       "postedAt": "2026-05-20",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/Inetum2/744000127519159-automation-strategy-innovation-specialist",
       "evidenceUrl": "https://jobs.smartrecruiters.com/Inetum2/744000127519159-automation-strategy-innovation-specialist",
       "sourceType": "Employer ATS",
@@ -3428,9 +2644,9 @@
         "Automation business analysis / process improvement"
       ],
       "firstSeenAt": "2026-09-26T23:00:36.154Z",
-      "lastSeenAt": "2026-10-12T10:50:25.302Z",
-      "lastVerifiedAt": "2026-10-12T10:50:25.302Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:25.302Z",
+      "lastSeenAt": "2026-11-11T19:50:29.717Z",
+      "lastVerifiedAt": "2026-11-11T19:50:29.717Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:29.717Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-11T08:51:01.845Z",
@@ -3449,91 +2665,14 @@
           "at": "2026-10-12T10:50:25.302Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": null,
-      "researchBatch": "2026-09-27-worldwide"
-    },
-    {
-      "id": "sgs-manager",
-      "company": "SGS",
-      "title": "AI & Automation Solutions Manager",
-      "country": "Malaysia",
-      "region": "Asia",
-      "location": "Shah Alam, Selangor",
-      "level": "Lead / management",
-      "experience": "8–10 years relevant delivery; cross-function leadership",
-      "field": "Intelligent automation",
-      "tools": [
-        "Power Automate",
-        "Power BI",
-        "Copilot Studio",
-        "Microsoft 365",
-        "LLMs"
-      ],
-      "mode": "Hybrid",
-      "employment": "Permanent full-time",
-      "summary": "Lead an AI/automation portfolio, delivery governance, adoption and a small delivery team.",
-      "notes": "Up to 20% travel. Candidate language profile does not establish Bahasa Malaysia.",
-      "salary": null,
-      "postedAt": "2026-08-17",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://jobs.smartrecruiters.com/SGS/744000143766570-ai-automation-solutions-manager",
-      "evidenceUrl": "https://jobs.smartrecruiters.com/SGS/744000143766570-ai-automation-solutions-manager",
-      "sourceType": "Employer ATS",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Lower priority",
-        "track": "Engineering / automation manager",
-        "strengths": [
-          "Automation standards, applied LLMs, training and requirements translation overlap with parts of the remit."
-        ],
-        "checks": [
-          "Strong Bahasa Malaysia is required and not evidenced. Formal portfolio/team management, the full Microsoft stack and technical degree requirements also need confirmation.",
-          "Work rights and any sponsorship remain unconfirmed."
-        ],
-        "assessedAt": "2026-09-27",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "manager",
-      "roleFamilies": [
-        "Engineering / automation manager"
-      ],
-      "firstSeenAt": "2026-09-26T23:00:36.155Z",
-      "lastSeenAt": "2026-10-12T10:50:25.523Z",
-      "lastVerifiedAt": "2026-10-12T10:50:25.523Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:25.523Z",
-      "previousStatus": "Still open",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-11T08:51:01.928Z",
-      "statusHistory": [
-        {
-          "at": "2026-09-26T23:00:36.155Z",
-          "status": "Newly found",
-          "reason": "Specific role and application route verified."
         },
         {
-          "at": "2026-10-11T08:51:01.928Z",
-          "status": "Still open",
-          "reason": "Current role-specific description and application control are present on the source; no closure notice observed."
-        },
-        {
-          "at": "2026-10-12T10:50:25.523Z",
+          "at": "2026-11-11T19:50:29.717Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
       ],
-      "requiredLanguages": [
-        "English: strong",
-        "Bahasa Malaysia: strong",
-        "Mandarin: advantage"
-      ],
+      "requiredLanguages": null,
       "workAuthorization": "Unknown — confirm with employer",
       "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
       "sponsorship": "Unknown",
@@ -3556,7 +2695,7 @@
         "Power Apps",
         "Azure Logic Apps",
         "Copilot Studio",
-        "API integration"
+        "APIs"
       ],
       "mode": "Hybrid",
       "employment": "Permanent full-time",
@@ -3564,7 +2703,7 @@
       "notes": "Description specifies at least three days in the Auckland office; this takes precedence over the generic onsite metadata.",
       "salary": null,
       "postedAt": "2026-09-21",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/AbanoHealthcare/6000000001425137-automation-ai-engineer-",
       "evidenceUrl": "https://jobs.smartrecruiters.com/AbanoHealthcare/6000000001425137-automation-ai-engineer-",
       "sourceType": "Employer ATS",
@@ -3588,9 +2727,9 @@
         "Power Platform / integration consulting"
       ],
       "firstSeenAt": "2026-09-26T23:00:36.156Z",
-      "lastSeenAt": "2026-10-12T10:50:25.699Z",
-      "lastVerifiedAt": "2026-10-12T10:50:25.699Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:25.699Z",
+      "lastSeenAt": "2026-11-11T19:50:29.915Z",
+      "lastVerifiedAt": "2026-11-11T19:50:29.915Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:29.915Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-11T08:51:01.931Z",
@@ -3607,6 +2746,11 @@
         },
         {
           "at": "2026-10-12T10:50:25.699Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:29.915Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -3636,7 +2780,7 @@
         "JavaScript",
         "TypeScript",
         "React",
-        "API integration"
+        "APIs"
       ],
       "mode": "Remote",
       "employment": "Full-time",
@@ -3644,7 +2788,7 @@
       "notes": "Older ad previously excluded only because Colombia was outside the original geographic scope. Current worldwide scope includes it; confirm the hiring window.",
       "salary": null,
       "postedAt": "2025-09-08",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/Inetum2/744000080646350-low-code-apps-developer",
       "evidenceUrl": "https://jobs.smartrecruiters.com/Inetum2/744000080646350-low-code-apps-developer",
       "sourceType": "Employer ATS",
@@ -3668,9 +2812,9 @@
         "Power Platform / integration consulting"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:25.790Z",
-      "lastVerifiedAt": "2026-10-12T10:50:25.790Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:25.790Z",
+      "lastSeenAt": "2026-11-11T19:50:30.066Z",
+      "lastVerifiedAt": "2026-11-11T19:50:30.066Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:30.066Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-26T23:01:56.504Z",
@@ -3692,6 +2836,11 @@
         },
         {
           "at": "2026-10-12T10:50:25.790Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:30.066Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -3727,7 +2876,7 @@
       "notes": "Published in 2018. Included under the current protocol because the official role and application route remain available; age is prominently flagged.",
       "salary": null,
       "postedAt": "2018-10-04",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/EEUSoftware/743999677507297-rpa-developer",
       "evidenceUrl": "https://jobs.smartrecruiters.com/EEUSoftware/743999677507297-rpa-developer",
       "sourceType": "Employer ATS",
@@ -3751,9 +2900,9 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": null,
-      "lastSeenAt": "2026-10-12T10:50:25.984Z",
-      "lastVerifiedAt": "2026-10-12T10:50:25.984Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:25.984Z",
+      "lastSeenAt": "2026-11-11T19:50:30.087Z",
+      "lastVerifiedAt": "2026-11-11T19:50:30.087Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:30.087Z",
       "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-09-26T23:01:56.505Z",
@@ -3775,6 +2924,11 @@
         },
         {
           "at": "2026-10-12T10:50:25.984Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:30.087Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -3815,7 +2969,7 @@
       "notes": "Two office days weekly in Interlagos. Portuguese is the posting language, not a stated proficiency requirement; confirm working language and Brazilian eligibility.",
       "salary": null,
       "postedAt": "2026-07-24",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://www.innolevels.com.br/vagas-innolevels/desenvolvedor-de-automacao-rpa/",
       "evidenceUrl": "https://www.innolevels.com.br/vagas-innolevels/desenvolvedor-de-automacao-rpa/",
       "sourceType": "Employer careers page",
@@ -3841,9 +2995,9 @@
       "requisitionId": "V2026-0193",
       "researchBatch": "2026-09-23-global",
       "firstSeenAt": "2026-09-23T16:39:18.865Z",
-      "lastSeenAt": "2026-10-12T10:50:26.059Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.059Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.059Z",
+      "lastSeenAt": "2026-11-11T19:50:30.162Z",
+      "lastVerifiedAt": "2026-11-11T19:50:30.162Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:30.162Z",
       "statusHistory": [
         {
           "at": "2026-09-23T16:39:18.865Z",
@@ -3864,6 +3018,11 @@
           "at": "2026-10-12T10:50:26.059Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:30.162Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
       ],
       "requiredLanguages": null,
@@ -3874,83 +3033,6 @@
       "previousStatus": "Still open",
       "statusChangedAt": "2026-10-11T08:51:02.617Z",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-    },
-    {
-      "id": "2026-10-11-worldwide-vodacom",
-      "company": "Vodacom",
-      "title": "Senior IA Developer",
-      "country": "South Africa",
-      "region": "Africa",
-      "location": "Midrand, Vodacom Campus",
-      "level": "Senior",
-      "experience": "Relevant experience; years not specified",
-      "field": "RPA",
-      "tools": [
-        "UiPath",
-        "C#",
-        "VB.NET",
-        "Python",
-        "JavaScript",
-        "SQL",
-        "APIs",
-        "OCR"
-      ],
-      "mode": "Not stated",
-      "employment": "Not stated",
-      "summary": "Build enterprise automations combining RPA, APIs and document processing, with governed AI integration and reusable components.",
-      "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
-      "salary": null,
-      "postedAt": "2026-10-09",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://opportunities.vodafone.com/Vodacom/job/Midrand-Senior-IA-Developer/1445909833/",
-      "evidenceUrl": "https://opportunities.vodafone.com/Vodacom/job/Midrand-Senior-IA-Developer/1445909833/",
-      "sourceType": "Employer careers page",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Potential fit",
-        "track": "Senior RPA / automation engineering",
-        "strengths": [
-          "Enterprise RPA, C#/SQL/API delivery, applied LLM integration and mentoring overlap."
-        ],
-        "checks": [
-          "Confirm UiPath Orchestrator/REFramework depth, OCR and the specified technical tertiary qualification.",
-          "Work authorization, sponsorship and exact language proficiency are not established."
-        ],
-        "assessedAt": "2026-10-11",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "Senior RPA / automation engineering"
-      ],
-      "firstSeenAt": "2026-10-11T08:55:14.688Z",
-      "lastSeenAt": "2026-10-12T10:50:26.060Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.060Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.060Z",
-      "previousStatus": "Newly found",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-12T10:50:26.060Z",
-      "statusHistory": [
-        {
-          "at": "2026-10-11T08:55:14.688Z",
-          "status": "Newly found",
-          "reason": "Current employer description, Apply now route and future 16 October application deadline checked."
-        },
-        {
-          "at": "2026-10-12T10:50:26.060Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": "2026-10-16",
-      "requisitionId": "1445909833",
-      "researchBatch": "2026-10-11-worldwide",
-      "applicationUrl": "https://opportunities.vodafone.com/talentcommunity/apply/1445909833/?locale=en_GB"
     },
     {
       "id": "2026-10-11-worldwide-inbigdata",
@@ -3982,7 +3064,7 @@
         "basis": "gross"
       },
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://in-bigdata.com/en/job/rpa-automation-specialist/",
       "evidenceUrl": "https://in-bigdata.com/en/job/rpa-automation-specialist/",
       "sourceType": "Employer careers page",
@@ -4006,10 +3088,10 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": "2026-10-11T08:55:14.825Z",
-      "lastSeenAt": "2026-10-12T10:50:26.181Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.181Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.181Z",
-      "previousStatus": "Newly found",
+      "lastSeenAt": "2026-11-11T19:50:30.219Z",
+      "lastVerifiedAt": "2026-11-11T19:50:30.219Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:30.219Z",
+      "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-12T10:50:26.181Z",
       "statusHistory": [
@@ -4020,6 +3102,11 @@
         },
         {
           "at": "2026-10-12T10:50:26.181Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:30.219Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -4057,7 +3144,7 @@
       "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://www.nazaret.sk/career/rpa-architect-developer",
       "evidenceUrl": "https://www.nazaret.sk/career/rpa-architect-developer",
       "sourceType": "Employer careers page",
@@ -4081,10 +3168,10 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": "2026-10-11T08:56:46.360Z",
-      "lastSeenAt": "2026-10-12T10:50:26.283Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.283Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.283Z",
-      "previousStatus": "Newly found",
+      "lastSeenAt": "2026-11-11T19:50:30.535Z",
+      "lastVerifiedAt": "2026-11-11T19:50:30.535Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:30.535Z",
+      "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-12T10:50:26.283Z",
       "statusHistory": [
@@ -4095,6 +3182,11 @@
         },
         {
           "at": "2026-10-12T10:50:26.283Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:30.535Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -4108,88 +3200,6 @@
       "applicationDeadline": null,
       "requisitionId": null,
       "researchBatch": "2026-10-11-worldwide"
-    },
-    {
-      "id": "2026-10-11-worldwide-citco-manager",
-      "company": "Citco",
-      "title": "Manager - Intelligent Automation",
-      "country": "Lithuania",
-      "region": "Europe",
-      "location": "Vilnius",
-      "level": "Manager",
-      "experience": "Over 5 years Agile project management; 3–5 years managing multidisciplinary teams",
-      "field": "Automation management",
-      "tools": [
-        "UiPath",
-        "Blue Prism",
-        "Automation Anywhere",
-        "Jira",
-        "Confluence"
-      ],
-      "mode": "Hybrid",
-      "employment": "Full-time",
-      "summary": "Manage automation delivery, solution reviews, stakeholder priorities and team development.",
-      "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
-      "salary": {
-        "currency": "EUR",
-        "min": 4000,
-        "max": 5000,
-        "period": "month",
-        "basis": "gross"
-      },
-      "postedAt": "2026-09-28",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://www.cv.lt/manager-intelligent-automation-vilnius-citco-mercator-uab-428803368",
-      "evidenceUrl": "https://www.cv.lt/manager-intelligent-automation-vilnius-citco-mercator-uab-428803368",
-      "sourceType": "Local job board — CV.lt; official Oracle ATS corroboration",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Stretch",
-        "track": "Engineering / automation manager",
-        "strengths": [
-          "Automation solution design, code reviews, Agile ceremonies and mentoring overlap."
-        ],
-        "checks": [
-          "Formal management of developers/BAs/testers and 5+ years project ownership are unverified; technical/business degree requirements need review.",
-          "Work authorization, sponsorship and exact language proficiency are not established."
-        ],
-        "assessedAt": "2026-10-11",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "manager",
-      "roleFamilies": [
-        "Engineering / automation manager"
-      ],
-      "firstSeenAt": "2026-10-11T08:56:46.524Z",
-      "lastSeenAt": "2026-10-12T10:50:26.597Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.597Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.597Z",
-      "previousStatus": "Newly found",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-12T10:50:26.597Z",
-      "statusHistory": [
-        {
-          "at": "2026-10-11T08:56:46.524Z",
-          "status": "Newly found",
-          "reason": "CV.lt has an application redirect and a 30 October listing deadline; linked Oracle requisition 19537 independently returns the same title, Vilnius location and September posting date. Board deadline is not an independently confirmed employer deadline."
-        },
-        {
-          "at": "2026-10-12T10:50:26.597Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": "2026-10-30",
-      "requisitionId": "19537",
-      "researchBatch": "2026-10-11-worldwide",
-      "supportingSources": [
-        "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2219537%22,siteNumber=CX_1"
-      ]
     },
     {
       "id": "2026-10-11-worldwide-pasona",
@@ -4216,7 +3226,7 @@
         "basis": "base; allowances extra"
       },
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://x-tech.pasona.co.jp/recruit/career/jobs/list/?p=2854",
       "evidenceUrl": "https://x-tech.pasona.co.jp/recruit/career/jobs/list/?p=2854",
       "sourceType": "Employer careers page",
@@ -4240,10 +3250,10 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": "2026-10-11T08:56:47.798Z",
-      "lastSeenAt": "2026-10-12T10:50:26.648Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.648Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.648Z",
-      "previousStatus": "Newly found",
+      "lastSeenAt": "2026-11-11T19:50:30.909Z",
+      "lastVerifiedAt": "2026-11-11T19:50:30.909Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:30.909Z",
+      "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-12T10:50:26.648Z",
       "statusHistory": [
@@ -4256,6 +3266,11 @@
           "at": "2026-10-12T10:50:26.648Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:30.909Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
       ],
       "requiredLanguages": null,
@@ -4266,78 +3281,6 @@
       "requisitionId": null,
       "researchBatch": "2026-10-11-worldwide",
       "applicationUrl": "https://krs.bz/pasona/m?f=2499&e_30754=RPAエンジニア"
-    },
-    {
-      "id": "2026-10-11-worldwide-virgin-lead",
-      "company": "Virgin Australia",
-      "title": "Engineering Lead (Automation)",
-      "country": "Australia",
-      "region": "Oceania",
-      "location": "Brisbane / Sydney / Australia wide",
-      "level": "Lead",
-      "experience": "Relevant experience; years not specified",
-      "field": "Automation architecture",
-      "tools": [
-        "UiPath",
-        "AWS",
-        "APIs",
-        "Generative AI"
-      ],
-      "mode": "Hybrid",
-      "employment": "Permanent full-time",
-      "summary": "Lead hands-on engineering for cloud-hosted UiPath, reusable automation and governed AI adoption.",
-      "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
-      "salary": null,
-      "postedAt": null,
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://careers.virginaustralia.com/jobs/engineering-lead-automation-brisbane-qld-australia-sydney-nsw-australia-wide",
-      "evidenceUrl": "https://careers.virginaustralia.com/jobs/engineering-lead-automation-brisbane-qld-australia-sydney-nsw-australia-wide",
-      "sourceType": "Employer careers page",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Stretch",
-        "track": "Automation solution design / technical lead",
-        "strengths": [
-          "Automation architecture, standards, code reviews, incident resolution and mentoring overlap."
-        ],
-        "checks": [
-          "AWS-native engineering, broader UiPath ecosystem, technical degree and leadership scope require evidence.",
-          "Work authorization, sponsorship and exact language proficiency are not established."
-        ],
-        "assessedAt": "2026-10-11",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "teamlead",
-      "roleFamilies": [
-        "Automation solution design / technical lead"
-      ],
-      "firstSeenAt": "2026-10-11T08:57:31.634Z",
-      "lastSeenAt": "2026-10-12T10:50:26.650Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.650Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.650Z",
-      "previousStatus": "Newly found",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-12T10:50:26.650Z",
-      "statusHistory": [
-        {
-          "at": "2026-10-11T08:57:31.634Z",
-          "status": "Newly found",
-          "reason": "Current employer jobs index links this exact role; full description and Apply now invitation remain present."
-        },
-        {
-          "at": "2026-10-12T10:50:26.650Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Australia-wide advertised; hybrid arrangement, not worldwide remote",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": "510160",
-      "researchBatch": "2026-10-11-worldwide"
     },
     {
       "id": "2026-10-11-worldwide-inetum-rpa",
@@ -4365,7 +3308,7 @@
       "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://jobs.smartrecruiters.com/Inetum2/744000129502124-rpa-automation-developer",
       "evidenceUrl": "https://jobs.smartrecruiters.com/Inetum2/744000129502124-rpa-automation-developer",
       "sourceType": "Official ATS — SmartRecruiters",
@@ -4389,10 +3332,10 @@
         "Senior RPA / automation engineering"
       ],
       "firstSeenAt": "2026-10-11T08:57:30.754Z",
-      "lastSeenAt": "2026-10-12T10:50:26.761Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.761Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.761Z",
-      "previousStatus": "Newly found",
+      "lastSeenAt": "2026-11-11T19:50:32.091Z",
+      "lastVerifiedAt": "2026-11-11T19:50:32.091Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:32.091Z",
+      "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-12T10:50:26.761Z",
       "statusHistory": [
@@ -4403,6 +3346,11 @@
         },
         {
           "at": "2026-10-12T10:50:26.761Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:32.091Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -4417,231 +3365,6 @@
       "supportingSources": [
         "https://www.inetum.com/global/en/careers/041bfaed-66a8-4a44-9609-ace7363b67cc.html"
       ]
-    },
-    {
-      "id": "2026-10-11-worldwide-ba-de-6",
-      "company": "RPA-Factory GmbH",
-      "title": "RPA-Entwickler / UiPath Developer (m/w/d)",
-      "country": "Germany",
-      "region": "Europe",
-      "location": "Berlin-Mitte",
-      "level": "Experienced",
-      "experience": "Around 5 years relevant software development / automation / process optimization",
-      "field": "RPA",
-      "tools": [
-        "UiPath",
-        "SQL",
-        "APIs",
-        "GitLab",
-        "AI"
-      ],
-      "mode": "Hybrid",
-      "employment": "Permanent full-time",
-      "summary": "Build UiPath solutions while analyzing processes and integrating business systems in a growing team.",
-      "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
-      "salary": null,
-      "postedAt": null,
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003745585-S",
-      "evidenceUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003745585-S",
-      "sourceType": "Public employment service — Bundesagentur für Arbeit",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Stretch",
-        "track": "Senior RPA / automation engineering",
-        "strengths": [
-          "RPA, APIs, SQL, Agile processes and reusable components align."
-        ],
-        "checks": [
-          "Good German is required and unconfirmed; UiPath depth, server administration and GitLab also need review.",
-          "Work authorization, sponsorship and exact language proficiency are not established."
-        ],
-        "assessedAt": "2026-10-11",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "Senior RPA / automation engineering"
-      ],
-      "firstSeenAt": "2026-10-11T08:57:30.084Z",
-      "lastSeenAt": "2026-10-12T10:50:26.941Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.941Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.941Z",
-      "previousStatus": "Newly found",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-12T10:50:26.941Z",
-      "statusHistory": [
-        {
-          "at": "2026-10-11T08:57:30.084Z",
-          "status": "Newly found",
-          "reason": "Role appears in current federal RPA search results with full employer description and application instructions; contact access requires the board security question. No application submitted."
-        },
-        {
-          "at": "2026-10-12T10:50:26.941Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": [
-        "German: good",
-        "English: good"
-      ],
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Up to 80% home office; Berlin assignment. Residence eligibility unspecified.",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": "10001-1003745585-S",
-      "researchBatch": "2026-10-11-worldwide"
-    },
-    {
-      "id": "2026-10-11-worldwide-ba-de-7",
-      "company": "Deutsche Rentenversicherung Bayern Süd",
-      "title": "Senior-Entwicklerin oder Senior-Entwickler für RPA und Prozessautomatisierung (m/w/d)",
-      "country": "Germany",
-      "region": "Europe",
-      "location": "Landshut or Munich",
-      "level": "Senior",
-      "experience": "Relevant experience; years not specified",
-      "field": "RPA",
-      "tools": [
-        "UiPath",
-        "C#",
-        ".NET",
-        "Python",
-        "VB.NET",
-        "Java",
-        "APIs"
-      ],
-      "mode": "Hybrid",
-      "employment": "Permanent full-time",
-      "summary": "Develop RPA solutions, shape architecture and mentor developers through code reviews and standards.",
-      "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
-      "salary": null,
-      "postedAt": null,
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003778612-S",
-      "evidenceUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003778612-S",
-      "sourceType": "Public employment service — Bundesagentur für Arbeit",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Potential fit",
-        "track": "Senior RPA / automation engineering",
-        "strengths": [
-          "C#/.NET, RPA architecture, reusable engineering practices and mentoring overlap."
-        ],
-        "checks": [
-          "Confirm UiPath depth and working German; posting accepts substantial relevant experience instead of a technical degree, with a lower pay grade.",
-          "Work authorization, sponsorship and exact language proficiency are not established."
-        ],
-        "assessedAt": "2026-10-11",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "Senior RPA / automation engineering"
-      ],
-      "firstSeenAt": "2026-10-11T08:57:30.090Z",
-      "lastSeenAt": "2026-10-12T10:50:26.942Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.942Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.942Z",
-      "previousStatus": "Newly found",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-12T10:50:26.942Z",
-      "statusHistory": [
-        {
-          "at": "2026-10-11T08:57:30.090Z",
-          "status": "Newly found",
-          "reason": "Current federal employment result has complete requirements, future 18 October deadline and instructions to apply via the employer portal. Employer careers overview also checked; application form not submitted."
-        },
-        {
-          "at": "2026-10-12T10:50:26.942Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": "2026-10-18",
-      "requisitionId": "10001-1003778612-S",
-      "researchBatch": "2026-10-11-worldwide"
-    },
-    {
-      "id": "2026-10-11-worldwide-celad",
-      "company": "CELAD",
-      "title": "Chef de Projet Technique RPA UiPath",
-      "country": "France",
-      "region": "Europe",
-      "location": "Paris",
-      "level": "Experienced",
-      "experience": "Relevant experience; years not specified",
-      "field": "Automation delivery",
-      "tools": [
-        "UiPath",
-        "OpenShift",
-        "Citrix",
-        "VMware",
-        "Kibana",
-        "Jira"
-      ],
-      "mode": "Not stated",
-      "employment": "Freelance contract",
-      "summary": "Coordinate technical UiPath projects, infrastructure migrations and production-supervision work.",
-      "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
-      "salary": null,
-      "postedAt": "2026-09-08",
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://www.hellowork.com/fr-fr/emplois/83141460.html",
-      "evidenceUrl": "https://www.hellowork.com/fr-fr/emplois/83141460.html",
-      "sourceType": "Local job board — HelloWork",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Stretch",
-        "track": "Agile delivery / automation transformation",
-        "strengths": [
-          "RPA delivery, stakeholder coordination and Agile practices overlap."
-        ],
-        "checks": [
-          "UiPath infrastructure migrations, OpenShift/VMware, budgets and formal project leadership are not demonstrated.",
-          "Work authorization, sponsorship and exact language proficiency are not established."
-        ],
-        "assessedAt": "2026-10-11",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "manager",
-      "roleFamilies": [
-        "Agile delivery / automation transformation"
-      ],
-      "firstSeenAt": "2026-10-11T08:58:28.681Z",
-      "lastSeenAt": "2026-10-12T10:50:26.949Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.949Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.949Z",
-      "previousStatus": "Newly found",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-12T10:50:26.949Z",
-      "statusHistory": [
-        {
-          "at": "2026-10-11T08:58:28.681Z",
-          "status": "Newly found",
-          "reason": "Specific recruiter ad contains detailed requirements and Postuler controls with no closure notice. The related Veilos posting is explicitly unavailable and excluded."
-        },
-        {
-          "at": "2026-10-12T10:50:26.949Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": "83141460",
-      "researchBatch": "2026-10-11-worldwide"
     },
     {
       "id": "2026-10-11-worldwide-abno",
@@ -4665,7 +3388,7 @@
       "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
       "salary": null,
       "postedAt": "2026-01-26",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://www.abnosoftwares.com/career-detail-ba.php",
       "evidenceUrl": "https://www.abnosoftwares.com/career-detail-ba.php",
       "sourceType": "Employer careers page",
@@ -4689,10 +3412,10 @@
         "Automation business analysis / process improvement"
       ],
       "firstSeenAt": "2026-10-11T08:59:38.145Z",
-      "lastSeenAt": "2026-10-12T10:50:26.953Z",
-      "lastVerifiedAt": "2026-10-12T10:50:26.953Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:26.953Z",
-      "previousStatus": "Newly found",
+      "lastSeenAt": "2026-11-11T19:50:32.463Z",
+      "lastVerifiedAt": "2026-11-11T19:50:32.463Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:32.463Z",
+      "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-12T10:50:26.953Z",
       "statusHistory": [
@@ -4703,6 +3426,11 @@
         },
         {
           "at": "2026-10-12T10:50:26.953Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:32.463Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -4740,7 +3468,7 @@
       "notes": "Three office days weekly. Salary display R$5K–8K omits a period/basis, so it is not normalized into salary filters. Community post led to this specific source.",
       "salary": null,
       "postedAt": "2026-05-08",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://app.lovel.dev/jobs/analista-de-automacao-rpa-295",
       "evidenceUrl": "https://app.lovel.dev/jobs/analista-de-automacao-rpa-295",
       "sourceType": "Specialist job board — Lovel.dev",
@@ -4764,10 +3492,10 @@
         "Automation business analysis / process improvement"
       ],
       "firstSeenAt": "2026-10-11T08:59:43.450Z",
-      "lastSeenAt": "2026-10-12T10:50:27.088Z",
-      "lastVerifiedAt": "2026-10-12T10:50:27.088Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:27.088Z",
-      "previousStatus": "Newly found",
+      "lastSeenAt": "2026-11-11T19:50:32.543Z",
+      "lastVerifiedAt": "2026-11-11T19:50:32.543Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:32.543Z",
+      "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-12T10:50:27.088Z",
       "statusHistory": [
@@ -4778,6 +3506,11 @@
         },
         {
           "at": "2026-10-12T10:50:27.088Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:32.543Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -4792,86 +3525,6 @@
       "supportingSources": [
         "https://forum.uipath.com/t/rpa-automation-analyst-uipath-power-automate/5747603?tl=es"
       ]
-    },
-    {
-      "id": "2026-10-11-worldwide-skuba-current",
-      "company": "UAB Skuba",
-      "title": ".NET PROGRAMUOTOJAS (-A)",
-      "country": "Lithuania",
-      "region": "Europe",
-      "location": "V. A. Graičiūno g. 36, Vilnius",
-      "level": "Experienced",
-      "experience": "At least 3 years C#/.NET application development",
-      "field": "C#/.NET development",
-      "tools": [
-        "C#",
-        ".NET",
-        "WPF",
-        "Windows Forms",
-        "SQL Server",
-        "Entity Framework"
-      ],
-      "mode": "Not stated",
-      "employment": "Full-time",
-      "summary": "Develop C# business information systems and desktop interfaces using WPF and Windows Forms.",
-      "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
-      "salary": {
-        "currency": "EUR",
-        "min": 4800,
-        "max": 5600,
-        "period": "month",
-        "basis": "gross"
-      },
-      "postedAt": null,
-      "checkedAt": "2026-10-12",
-      "sourceUrl": "https://www.cvbankas.lt/net-programuotojas-a-vilniuje/1-14123216",
-      "evidenceUrl": "https://www.cvbankas.lt/net-programuotojas-a-vilniuje/1-14123216",
-      "sourceType": "Local job board — CVbankas",
-      "status": "Still open",
-      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "fit": {
-        "band": "Potential fit",
-        "track": "C#/.NET desktop and internal platforms",
-        "strengths": [
-          "Internal C#/.NET platforms, WPF/desktop development and SQL overlap closely."
-        ],
-        "checks": [
-          "Confirm 3 years specifically in .NET, Entity Framework and the advertised office schedule; Kubernetes/OpenTelemetry are advantages, not proven skills.",
-          "Work authorization, sponsorship and exact language proficiency are not established."
-        ],
-        "assessedAt": "2026-10-11",
-        "profileId": "kiril711"
-      },
-      "roleFocus": "developer",
-      "roleFamilies": [
-        "C#/.NET desktop and internal platforms"
-      ],
-      "firstSeenAt": "2026-10-11T09:01:46.474Z",
-      "lastSeenAt": "2026-10-12T10:50:27.175Z",
-      "lastVerifiedAt": "2026-10-12T10:50:27.175Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:27.175Z",
-      "previousStatus": "Newly found",
-      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
-      "statusChangedAt": "2026-10-12T10:50:27.175Z",
-      "statusHistory": [
-        {
-          "at": "2026-10-11T09:01:46.474Z",
-          "status": "Newly found",
-          "reason": "Current listing 14123216 shows full requirements, 19 days remaining and Send CV control. Old 14102639 redirects here; only this new listing is counted."
-        },
-        {
-          "at": "2026-10-12T10:50:27.175Z",
-          "status": "Still open",
-          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
-        }
-      ],
-      "requiredLanguages": null,
-      "workAuthorization": "Unknown — confirm with employer",
-      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
-      "sponsorship": "Unknown",
-      "applicationDeadline": null,
-      "requisitionId": "14123216",
-      "researchBatch": "2026-10-11-worldwide"
     },
     {
       "id": "2026-10-11-worldwide-ey-workflow",
@@ -4898,7 +3551,7 @@
       "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
       "salary": null,
       "postedAt": "2026-10-10",
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://careers.ey.com/ey/job/Alpharetta-Service-Delivery-Center%2C-Workflow-Platform-Engineer-%C2%A0Manager-GA-30009/1436334233/",
       "evidenceUrl": "https://careers.ey.com/ey/job/Alpharetta-Service-Delivery-Center%2C-Workflow-Platform-Engineer-%C2%A0Manager-GA-30009/1436334233/",
       "sourceType": "Employer careers page",
@@ -4922,10 +3575,10 @@
         "Engineering / automation manager"
       ],
       "firstSeenAt": "2026-10-11T09:00:40.386Z",
-      "lastSeenAt": "2026-10-12T10:50:27.198Z",
-      "lastVerifiedAt": "2026-10-12T10:50:27.198Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:27.198Z",
-      "previousStatus": "Newly found",
+      "lastSeenAt": "2026-11-11T19:50:32.735Z",
+      "lastVerifiedAt": "2026-11-11T19:50:32.735Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:32.735Z",
+      "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-12T10:50:27.198Z",
       "statusHistory": [
@@ -4936,6 +3589,11 @@
         },
         {
           "at": "2026-10-12T10:50:27.198Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:32.735Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -4970,7 +3628,7 @@
       "notes": "Confirm local work rights and sponsorship. Posting language alone does not establish a language requirement.",
       "salary": null,
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://my.linkedin.com/jobs/view/product-manager-product-engineer-%E2%80%93-ai-assisted-development-remote-at-automation-consulting-4474220893",
       "evidenceUrl": "https://my.linkedin.com/jobs/view/product-manager-product-engineer-%E2%80%93-ai-assisted-development-remote-at-automation-consulting-4474220893",
       "sourceType": "Direct LinkedIn vacancy",
@@ -4994,10 +3652,10 @@
         "Product owner / technical product ownership"
       ],
       "firstSeenAt": "2026-10-11T09:01:46.744Z",
-      "lastSeenAt": "2026-10-12T10:50:27.215Z",
-      "lastVerifiedAt": "2026-10-12T10:50:27.215Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:27.215Z",
-      "previousStatus": "Newly found",
+      "lastSeenAt": "2026-11-11T19:50:32.942Z",
+      "lastVerifiedAt": "2026-11-11T19:50:32.942Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:32.942Z",
+      "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-12T10:50:27.215Z",
       "statusHistory": [
@@ -5008,6 +3666,11 @@
         },
         {
           "at": "2026-10-12T10:50:27.215Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:32.942Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -5040,7 +3703,7 @@
         "Power Automate",
         "Power Apps",
         "Azure",
-        "API integration",
+        "APIs",
         "UiPath"
       ],
       "mode": "Remote option",
@@ -5055,7 +3718,7 @@
         "basis": "gross"
       },
       "postedAt": null,
-      "checkedAt": "2026-10-12",
+      "checkedAt": "2026-11-11",
       "sourceUrl": "https://ua.cvbankas.lt/automatizavimo-sprendimu-programuotojas-a-siauliuose/1-14126606?from=archived_ad_redirect_404",
       "evidenceUrl": "https://ua.cvbankas.lt/automatizavimo-sprendimu-programuotojas-a-siauliuose/1-14126606?from=archived_ad_redirect_404",
       "sourceType": "Local job board — CVbankas",
@@ -5079,10 +3742,10 @@
         "Power Platform / integration consulting"
       ],
       "firstSeenAt": "2026-10-11T09:02:02.613Z",
-      "lastSeenAt": "2026-10-12T10:50:27.238Z",
-      "lastVerifiedAt": "2026-10-12T10:50:27.238Z",
-      "sourceLastCheckedAt": "2026-10-12T10:50:27.238Z",
-      "previousStatus": "Newly found",
+      "lastSeenAt": "2026-11-11T19:50:33.156Z",
+      "lastVerifiedAt": "2026-11-11T19:50:33.156Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:33.156Z",
+      "previousStatus": "Still open",
       "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
       "statusChangedAt": "2026-10-12T10:50:27.238Z",
       "statusHistory": [
@@ -5093,6 +3756,11 @@
         },
         {
           "at": "2026-10-12T10:50:27.238Z",
+          "status": "Still open",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        },
+        {
+          "at": "2026-11-11T19:50:33.156Z",
           "status": "Still open",
           "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
         }
@@ -5108,6 +3776,286 @@
       "requisitionId": "14126606",
       "researchBatch": "2026-10-11-worldwide",
       "predecessorId": "atea"
+    },
+    {
+      "checkedAt": "2026-11-11",
+      "sourceType": "Employer ATS",
+      "status": "Newly found",
+      "notes": "",
+      "salary": null,
+      "postedAt": "2026-09-16",
+      "experience": "4+ years",
+      "employment": "Full-time",
+      "requiredLanguages": null,
+      "workAuthorization": "Unknown — confirm with employer",
+      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
+      "sponsorship": "Unknown",
+      "applicationDeadline": null,
+      "id": "2026-11-11-library-audit-magnet",
+      "company": "Magnet Forensics",
+      "title": "AI & Automation Engineer (Enterprise)",
+      "country": "Canada",
+      "region": "North America",
+      "location": "Waterloo / Ottawa / Toronto / Canada",
+      "level": "Mid–Senior",
+      "field": "Intelligent automation",
+      "tools": [
+        "Claude",
+        "C#",
+        "JavaScript",
+        "SQL",
+        "APIs"
+      ],
+      "mode": "Remote",
+      "summary": "Build enterprise AI and automation integrations across business applications, data and IT.",
+      "sourceUrl": "https://jobs.lever.co/magnetforensics/454d7903-cb1b-40ff-b7a8-5bc2e87e7329",
+      "evidenceUrl": "https://jobs.lever.co/magnetforensics/454d7903-cb1b-40ff-b7a8-5bc2e87e7329",
+      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
+      "fit": {
+        "band": "Strong technical fit",
+        "track": "Intelligent automation / AI integration",
+        "strengths": [
+          "A particularly relevant technical overlap: Claude, business-process automation, APIs, C# or JavaScript, and SQL. The role asks for 4+ years delivering enterprise automation, integration or AI-enabled solutions."
+        ],
+        "checks": [
+          "Confirm Canadian hiring eligibility and experience with the employer’s business systems, production monitoring and AI risk controls. Remote does not mean worldwide."
+        ],
+        "profileId": "kiril711",
+        "assessedAt": "2026-11-11"
+      },
+      "roleFocus": "developer",
+      "roleFamilies": [
+        "Intelligent automation / AI integration"
+      ],
+      "firstSeenAt": null,
+      "addedToCatalogueAt": "2026-11-11T19:50:37.079Z",
+      "lastSeenAt": "2026-11-11T19:50:37.079Z",
+      "lastVerifiedAt": "2026-11-11T19:50:37.079Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:37.079Z",
+      "previousStatus": null,
+      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
+      "statusChangedAt": "2026-11-11T19:50:37.079Z",
+      "statusHistory": [
+        {
+          "at": "2026-11-11T19:50:37.079Z",
+          "status": "Newly found",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        }
+      ],
+      "priorDiscoveryRun": "2026-10-23-cv-tailoring",
+      "researchBatch": "2026-11-11-library-audit",
+      "applicationUrl": "https://jobs.lever.co/magnetforensics/454d7903-cb1b-40ff-b7a8-5bc2e87e7329/apply"
+    },
+    {
+      "checkedAt": "2026-11-11",
+      "sourceType": "Employer careers page",
+      "status": "Newly found",
+      "notes": "",
+      "salary": null,
+      "postedAt": null,
+      "experience": "Not specified",
+      "employment": "Full-time",
+      "requiredLanguages": null,
+      "workAuthorization": "Unknown — confirm with employer",
+      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
+      "sponsorship": "Unknown",
+      "applicationDeadline": null,
+      "id": "2026-11-11-library-audit-metegrity",
+      "company": "Metegrity",
+      "title": "Senior .NET / Blazor Developer (Frontend & Full-Stack)",
+      "country": "Poland",
+      "region": "Europe",
+      "location": "Wrocław",
+      "level": "Senior",
+      "field": "C#/.NET development",
+      "tools": [
+        "C#",
+        ".NET",
+        "Blazor",
+        "SQL",
+        "Azure",
+        "JavaScript"
+      ],
+      "mode": "Not stated",
+      "summary": "Develop Blazor interfaces and .NET applications for industrial asset integrity.",
+      "sourceUrl": "https://metegrity.com/careers-senior-dotnet-developer/",
+      "evidenceUrl": "https://metegrity.com/careers-senior-dotnet-developer/",
+      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
+      "fit": {
+        "band": "Potential fit",
+        "track": "C#/.NET desktop and internal platforms",
+        "strengths": [
+          "C#/.NET, Blazor dashboards, SQL, code standards and mentoring provide a credible starting point. The employer accepts equivalent professional experience instead of a computing degree."
+        ],
+        "checks": [
+          "ASP.NET Core, Entity Framework, Azure, frontend accessibility/performance and depth of commercial Blazor work need confirmation."
+        ],
+        "profileId": "kiril711",
+        "assessedAt": "2026-11-11"
+      },
+      "roleFocus": "developer",
+      "roleFamilies": [
+        "C#/.NET desktop and internal platforms"
+      ],
+      "firstSeenAt": null,
+      "addedToCatalogueAt": "2026-11-11T19:50:37.498Z",
+      "lastSeenAt": "2026-11-11T19:50:37.498Z",
+      "lastVerifiedAt": "2026-11-11T19:50:37.498Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:37.498Z",
+      "previousStatus": null,
+      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
+      "statusChangedAt": "2026-11-11T19:50:37.498Z",
+      "statusHistory": [
+        {
+          "at": "2026-11-11T19:50:37.498Z",
+          "status": "Newly found",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        }
+      ],
+      "priorDiscoveryRun": "2026-10-23-cv-tailoring",
+      "researchBatch": "2026-11-11-library-audit",
+      "applicationUrl": "https://metegrity.com/careers-senior-dotnet-developer/"
+    },
+    {
+      "checkedAt": "2026-11-11",
+      "sourceType": "Employer careers page",
+      "status": "Newly found",
+      "notes": "Applicants must already be based in and legally eligible to work from the Balkans or the Philippines. The map counts this requisition once, under the Philippines.",
+      "salary": null,
+      "postedAt": null,
+      "experience": "5+ years",
+      "employment": "Contract",
+      "requiredLanguages": null,
+      "workAuthorization": "Unknown — confirm with employer",
+      "remoteEligibility": "Balkans or Philippines only",
+      "sponsorship": "Unknown",
+      "applicationDeadline": null,
+      "id": "2026-11-11-library-audit-cake",
+      "company": "CAKE.com",
+      "title": "AI Workflow & Automation Engineer (Remote - Balkans & Philippines only)",
+      "country": "Philippines",
+      "region": "Asia",
+      "location": "Philippines / Balkan region",
+      "level": "Senior",
+      "field": "Intelligent automation",
+      "tools": [
+        "LLMs",
+        "APIs",
+        "CI/CD"
+      ],
+      "mode": "Remote",
+      "summary": "Build internal AI workflows and integrations for engineering teams.",
+      "sourceUrl": "https://jobs.cake.com/jobs/ai-systems-automation-engineer",
+      "evidenceUrl": "https://jobs.cake.com/jobs/ai-systems-automation-engineer",
+      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
+      "fit": {
+        "band": "Stretch",
+        "track": "Intelligent automation / AI integration",
+        "strengths": [
+          "Applied AI integration, internal tools, APIs and process improvement match the direction of your work. This role focuses on integrating AI into engineering workflows."
+        ],
+        "checks": [
+          "Requires 5+ years in backend/DevOps/system design and experience in organisations with 100+ engineers. Those specifics are not established. Applicants must already live in and be legally eligible to work from the Balkans or the Philippines. Frameworks and infrastructure experience still need confirmation."
+        ],
+        "profileId": "kiril711",
+        "assessedAt": "2026-11-11"
+      },
+      "roleFocus": "developer",
+      "roleFamilies": [
+        "Intelligent automation / AI integration"
+      ],
+      "firstSeenAt": null,
+      "addedToCatalogueAt": "2026-11-11T19:50:37.712Z",
+      "lastSeenAt": "2026-11-11T19:50:37.712Z",
+      "lastVerifiedAt": "2026-11-11T19:50:37.712Z",
+      "sourceLastCheckedAt": "2026-11-11T19:50:37.712Z",
+      "previousStatus": null,
+      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
+      "statusChangedAt": "2026-11-11T19:50:37.712Z",
+      "statusHistory": [
+        {
+          "at": "2026-11-11T19:50:37.712Z",
+          "status": "Newly found",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        }
+      ],
+      "priorDiscoveryRun": "2026-10-23-cv-tailoring",
+      "researchBatch": "2026-11-11-library-audit",
+      "applicationUrl": "https://jobs.cake.com/jobs/ai-systems-automation-engineer"
+    },
+    {
+      "checkedAt": "2026-11-11",
+      "sourceType": "Local job board",
+      "status": "Newly found",
+      "notes": "Lithuanian and English communication required. Hybrid office/home arrangement: 3:2.",
+      "salary": {
+        "min": 3000,
+        "max": 3300,
+        "currency": "EUR",
+        "period": "month",
+        "basis": "gross"
+      },
+      "postedAt": null,
+      "experience": "Not specified",
+      "employment": "Full-time",
+      "requiredLanguages": [
+        "Lithuanian",
+        "English"
+      ],
+      "workAuthorization": "Unknown — confirm with employer",
+      "remoteEligibility": "Unknown — remote does not imply worldwide eligibility",
+      "sponsorship": "Unknown",
+      "applicationDeadline": null,
+      "id": "2026-11-11-library-audit-elektrum",
+      "company": "Elektrum Lietuva",
+      "title": "Automation Solutions Developer (RPA)",
+      "country": "Lithuania",
+      "region": "Europe",
+      "location": "Vilnius",
+      "level": "Not specified",
+      "field": "RPA",
+      "tools": [
+        "UiPath",
+        "Jira"
+      ],
+      "mode": "Hybrid",
+      "summary": "Develop UiPath automations, analyse processes and coordinate delivery in the energy sector.",
+      "sourceUrl": "https://www.cvbankas.lt/automatizavimo-sprendimu-rpa-programuotojas-a-vilniuje/1-14158352",
+      "evidenceUrl": "https://www.cvbankas.lt/automatizavimo-sprendimu-rpa-programuotojas-a-vilniuje/1-14158352",
+      "verification": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
+      "fit": {
+        "band": "Potential fit",
+        "track": "Senior RPA / automation engineering",
+        "strengths": [
+          "RPA delivery, process analysis and coordination overlap with the supplied experience."
+        ],
+        "checks": [
+          "Confirm UiPath depth, Jira experience and responsibility for project budgets and schedules. Exact language levels and work rights remain unspecified."
+        ],
+        "profileId": "kiril711",
+        "assessedAt": "2026-11-11"
+      },
+      "roleFocus": "developer",
+      "roleFamilies": [
+        "Senior RPA / automation engineering"
+      ],
+      "firstSeenAt": "2026-11-11T19:57:10.185Z",
+      "addedToCatalogueAt": "2026-11-11T19:57:10.185Z",
+      "lastSeenAt": "2026-11-11T19:57:10.185Z",
+      "lastVerifiedAt": "2026-11-11T19:57:10.185Z",
+      "sourceLastCheckedAt": "2026-11-11T19:57:10.185Z",
+      "previousStatus": null,
+      "statusReason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed.",
+      "statusChangedAt": "2026-11-11T19:57:10.185Z",
+      "statusHistory": [
+        {
+          "at": "2026-11-11T19:57:10.185Z",
+          "status": "Newly found",
+          "reason": "Role-specific description and application route rechecked during the library maintenance audit; no closure notice observed."
+        }
+      ],
+      "researchBatch": "2026-11-11-library-audit",
+      "applicationUrl": "https://www.cvbankas.lt/kandidatuoti-neuzsiregistravus-14158352"
     }
   ],
   "profile": {
@@ -5176,9 +4124,9 @@
     ],
     "education": [
       {
-        "title": "Bachelor’s degree, International Relations and Politics",
-        "detail": "Cardiff University, 2014–2017. The visible excerpt mentions International Security & Law; the remaining description is collapsed.",
-        "source": "Screenshot 5"
+        "title": "BScEcon in Politics and International Relations",
+        "detail": "Cardiff University, 2014–2017. Exact award title confirmed by the user on 23 October 2026.",
+        "source": "User confirmation and supplied CV"
       },
       {
         "title": "French language coursework",
@@ -5300,18 +4248,32 @@
       "Analyst",
       "Product owner"
     ],
-    "targetRolesSource": "User-stated job-search preferences, 23 September 2026. Target roles express interest; they do not establish prior experience in every role."
+    "targetRolesSource": "User-stated job-search preferences, 23 September 2026. Target roles express interest; they do not establish prior experience in every role.",
+    "evidenceSupplement": {
+      "reviewedAt": "2026-10-23",
+      "source": "User-supplied Automation Developer CV and screenshots; data/cv.js",
+      "professional": [
+        "C# bots",
+        "Blazor dashboards",
+        "Departmental GenAI and Claude integration"
+      ],
+      "personal": [
+        "Codex and agentic AI projects"
+      ],
+      "degree": "BScEcon in Politics and International Relations, Cardiff University, 2014–2017",
+      "qualification": "Self-reported experience; no independent credential verification."
+    }
   },
   "refresh": {
-    "id": "2026-10-12-library-audit",
-    "checkedAt": "2026-10-12",
-    "previousRecordsRechecked": 67,
-    "retainedRecords": 62,
-    "newRecords": 0,
+    "id": "2026-11-11-library-audit",
+    "checkedAt": "2026-11-11",
+    "previousRecordsRechecked": 62,
+    "retainedRecords": 43,
+    "newRecords": 4,
     "restoredRecords": 0,
-    "closedPreviousRecords": 0,
-    "unknownPreviousRecords": 5,
-    "summary": "Maintenance audit: rechecked all 67 active vacancies and 32 unresolved historical records. 62 active listings retained; five inaccessible listings moved to Unknown. No new discovery or historical restorations.",
-    "limitations": "This is a source-verification maintenance pass, not a new worldwide discovery search. Country, language, role-family and source-inventory gaps from the 11 October deep-search run remain unfinished and are carried forward in the ledger."
+    "closedPreviousRecords": 13,
+    "unknownPreviousRecords": 6,
+    "summary": "Rechecked 62 active vacancies and 37 unresolved records. Retained 43, removed 13 closed listings and moved six to Unknown. Added four verified vacancies, including three carried over from the CV requirements study.",
+    "limitations": "Inventory maintenance with targeted discovery, not a completed worldwide search. All unfinished country, source, language and role-family work remains in the search ledger."
   }
 }

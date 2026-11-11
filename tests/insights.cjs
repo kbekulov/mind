@@ -21,8 +21,9 @@ const path=require('node:path');
         await scroller.evaluate(el=>el.scrollTop=0);
         if(topic==='russia-ukraine-war'){
           assert.equal(await page.locator('.war-insights .insight-card').count(),6);
-          assert.equal(await page.locator('.exchange-event').count(),6);
-          assert.ok(await page.locator('.war-insights').innerText().then(t=>t.includes('525,000–625,000')&&t.includes('€16.9bn')));
+          assert.equal(await page.locator('.exchange-event').count(),7);
+          assert.ok(await page.locator('.war-insights').innerText().then(t=>t.includes('525,000–625,000')&&t.includes('€24.1bn')));
+          assert.deepEqual(await page.locator('.research-chart').first().locator(':scope > .visual-bars .visual-bar > strong').allTextContents(),['8,371','11,176','17,781']);
           await page.locator('.exchange-chart').first().scrollIntoViewIfNeeded();
           await page.screenshot({path:`test-results/war-${width}.png`});
         }
