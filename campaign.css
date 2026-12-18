@@ -35,3 +35,12 @@
 #campaign .frame.expanded .datebox{font-size:clamp(12px,1.3vw,18px)}
 #campaign .frame.expanded .tools{top:16px;left:16px}
 #campaign .filters:has(#reference){display:flex;flex-wrap:wrap}
+#campaign .route-tip{position:absolute;z-index:15;pointer-events:none;width:min(298px,calc(100% - 16px));background:#15171bf7;border:1px solid #52545b;border-left:3px solid #ff625e;box-shadow:0 6px 26px #0007;border-radius:8px;padding:12px 14px;font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+#campaign .route-tip small{color:#ffa7a3;font-size:12px;letter-spacing:.04em}
+#campaign .route-tip strong{display:block;color:white;font-size:16px;margin:3px 0 6px}
+#campaign .route-tip div{color:#d8e2eb}
+#campaign .route-tip p{font-size:13px;margin:8px 0 0;color:#bdc5cc}
+#campaign .hover-hint{margin:0 0 10px;color:#c3ccd7;font-size:13px}
+#campaign .campaign-route.lit .route-line{stroke:#ffe09b;stroke-opacity:1;opacity:1;stroke-width:4.5px;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 3px #ef633e)}
+#campaign .campaign-route.lit path[fill]:not([fill="none"]){fill:#ffe09b;stroke:#ffe09b}
+#campaign .campaign-route:focus-visible{outline:1px dotted #ffe09b}

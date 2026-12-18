@@ -10,7 +10,7 @@ window.mountCampaigns=async function(){
  const tr=s=>s.split('|')[['en','fr','ja','ru'].indexOf(MindI18n.language)],t=k=>tr(words[k]);
  root.innerHTML=`<small>1026 &nbsp; / &nbsp; 2026</small><h1></h1><p class="sub"></p>
  <div class="filters"><button id="reference" aria-pressed="true"></button><button id="catalog"></button></div><div class="filters"><select id="ep"></select><select id="force"></select><input id="from" type="number" min="1026" max="2026" value="1026"> – <input id="to" type="number" min="1026" max="2026" value="2026"><button id="reset"></button><button id="save">↓ SVG</button></div>
- <div class="layout"><div class="frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 680" role="img"></svg><div class="datebox"><strong></strong><label><input id="showDates" type="checkbox"><span></span></label></div><div class="tools"><button id="plus">＋</button><button id="minus">−</button><button id="back"></button><button id="expand">⛶</button></div></div>
+ <div class="hover-hint"></div><div class="layout"><div class="frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 680" role="img"></svg><div class="datebox"><strong></strong><label><input id="showDates" type="checkbox"><span></span></label></div><div class="tools"><button id="plus">＋</button><button id="minus">−</button><button id="back"></button><button id="expand">⛶</button></div></div>
  <div class="index"><div class="summary" aria-live="polite"></div><div class="items"></div></div></div><div class="key"></div><p class="note"></p>
  <a href="https://github.com/topojson/world-atlas">Natural Earth 1:50m · World Atlas</a> · <a href="vendor/atlas-LICENSE.txt">D3 / TopoJSON</a>`;
  try{world??=await fetch('data/europe.json?v=3').then(r=>r.json())}catch{root.innerHTML='<button>'+t('error')+'</button>';$('button').onclick=mountCampaigns;return}
@@ -80,14 +80,87 @@ const reference={
  rings:[[594,646],[661,608]],
  labels:[['Kaunas',258,394],['Vilnius',305,460],['Hlybokaye',409,383],['Beshankovichy',490,439],['Babinavichy',516,485],['Rasasna',514,380],['Ostrovno (Astrouna)',527,351],['Dorogobuzh',617,390],['Vyazma',634,419],['Gagarin',654,314],['Moscow',746,323]]
 };
+// These hypotheses are indexed by the traced strokes, not by catalogue order.
+ const titles='nov neva psk alg astr gir bat klush ing coss nap sol tag faust north fox fin len mos south kursk'.split(' ');
+ const matches=[
+ [null,'Vyborg Bay'],[null,'Tallinn → Neva → Ladoga'],[17,'Daugavpils → Pskov → Leningrad'],
+ [null,'Minsk → Orsha → Vitebsk'],[10,'Kaunas → Vilnius → Smolensk → Moscow'],[10,'Dorogobuzh → Mozhaysk → Moscow'],
+ [5,'Oryol → Oka → Moscow'],['trail','Kursk → Tula'],[9,'Livny → Yelets → Moscow'],
+ [9,'Dnieper → Sumy'],['trail','Melitopol → Kursk'],[null,'Gulf of Finland'],[10,'Mozhaysk → Moscow'],
+ ['south','Volhynia → Dnipro'],['south','Rivne → Dnipro'],[19,'Dnipro → Donbas → Rostov'],[19,'Dnipro → Taganrog → Rostov'],
+ ['trail','Crimea → Perekop → Melitopol'],[null,'Kerch → Taganrog → Rostov'],[19,'Donbas → Rostov'],
+ ['blue','Kharkiv → Don → Stalingrad'],[null,'Donbas → Rostov'],['blue','Rostov → Don → Stalingrad'],
+ ['blue','Don → Volga · Stalingrad'],['edel','Rostov → Novorossiysk'],['edel','Rostov → Mozdok']
+ ];
+ const extras={blue:['1942',13,'blueNote'],edel:['1942',13,'edelNote'],trail:['≈ 1500–1650',5,'trailNote'],south:['1941',13,'campaignSouth']};
+ function info(i){
+ const [id,route]=tracing?matches[i]:[i,anchors(rows[i]).join(' → ')];
+ if(id===null)return [t('unconfirmed'),route,'',t('traceOnly')];
+ const r=rows[id], [year,actor,note]=r?[dates(r),r[2],null]:extras[id];
+ return [(tracing?t('possible')+' · ':'')+year,t(r?titles[id]:id),tr(actors[actor])+' · '+route,r?tr(r[4]):t(note)]
+ }
+ const tip=document.createElement('div');
+ tip.className='route-tip';tip.hidden=true;tip.setAttribute('role','tooltip');
+ frame.append(tip);
+ let hovered=null,targets=[];
+ function clearTip(){
+ hovered?.el.classList.remove('lit');hovered=null;tip.hidden=true;svg.style('cursor','grab')
+ }
+ function reveal(item,x,y){
+ if(!item){clearTip();return}
+ if(hovered!==item){
+ clearTip();hovered=item;item.el.classList.add('lit');svg.style('cursor','pointer');
+ tip.replaceChildren();
+ item.text.forEach((value,i)=>{if(!value)return;const tag=document.createElement(['small','strong','div','p'][i]);tag.textContent=value;tip.append(tag)});
+ tip.hidden=false
+ }
+ const box=frame.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+ x-=box.left;y-=box.top;
+ const left=x+w+20<box.width?x+16:x-w-16;
+ const top=y+h+20<box.height?y+16:y-h-16;
+ tip.style.left=Math.max(6,Math.min(box.width-w-8,left))+'px';
+ tip.style.top=Math.max(6,Math.min(box.height-h-8,top))+'px';
+ }
+ function register(group,shaft,i){
+ const el=group.node(),text=info(i),item={el,i,text,segments:[]};
+ // Cache line segments in local SVG coordinates, including gaps in dashed strokes.
+ let prev;
+ for(const [,cmd,x,y] of shaft.attr('d').matchAll(/([ML])(-?[\d.]+)[, ](-?[\d.]+)/g)){
+ const next=[+x,+y];if(prev&&cmd==='L')item.segments.push([...prev,...next]);prev=next
+ }
+ targets.push(item);
+ group.attr('class','campaign-route').attr('tabindex',0).attr('role','img').attr('aria-label',text.filter(Boolean).join('. '))
+ .on('focus',()=>{const b=el.getBoundingClientRect();reveal(item,b.left+b.width/2,b.top+b.height/2)})
+ .on('blur',clearTip)
+ .on('keydown',e=>{if(e.key==='Escape'){clearTip();e.stopPropagation()}if(!tracing&&e.key==='Enter')pick(rows[i])});
+ shaft.attr('class','route-line')
+ }
+ function inspect(e){
+ if(!targets.length||e.buttons&&e.pointerType!=='touch')return;
+ const m=targets[0].el.getScreenCTM();if(!m)return;
+ const x=(e.clientX-m.e)/m.a,y=(e.clientY-m.f)/m.d;
+ let closest=null,best=((e.pointerType==='touch'?17:10)/m.a)**2;
+ for(const item of targets)for(const [ax,ay,bx,by] of item.segments){
+ const dx=bx-ax,dy=by-ay,f=Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/(dx*dx+dy*dy||1)));
+ const dist=(x-ax-f*dx)**2+(y-ay-f*dy)**2;
+ if(dist<best){best=dist;closest=item}
+ }
+ reveal(closest,e.clientX,e.clientY)
+ }
+ svg.attr('role','group').on('pointermove.inspect',inspect).on('pointerleave.inspect',e=>{if(e.pointerType!=='touch')clearTip()})
+ .on('pointerdown.inspect',e=>{if(e.pointerType==='touch')inspect(e)})
+ .on('click.inspect',e=>{if(!tracing&&hovered&&e.pointerType!=='touch')pick(rows[hovered.i])});
+
 function drawReference(){
  const layer=arrows.append('g').attr('class','trace').attr('transform','translate(300 204.375) scale(.25)');
  const red='#f64d50';
  for(const [dash,gap,tip,route] of reference.lines){
- const l=layer.append('path').attr('d',route).attr('fill','none').attr('stroke',red).attr('stroke-width',dash===14&&gap===8&&route.startsWith('M214')?5:3.2).attr('stroke-dasharray',dash+' '+gap).attr('stroke-linecap','round').attr('opacity',route.startsWith('M214')?.97:.82);
+ const group=layer.append('g');
+ const l=group.append('path').attr('d',route).attr('fill','none').attr('stroke',red).attr('stroke-width',dash===14&&gap===8&&route.startsWith('M214')?5:3.2).attr('stroke-dasharray',dash+' '+gap).attr('stroke-linecap','round').attr('opacity',route.startsWith('M214')?.97:.82);
+ register(group,l,targets.length);
  if(tip){
  const n=l.node(),len=n.getTotalLength(),a=n.getPointAtLength(len),b=n.getPointAtLength(len-12);
- layer.append('path').attr('d','M0 0L-15 -6L-14 6Z').attr('fill',red).attr('opacity',.92).attr('transform','translate('+a.x+' '+a.y+') rotate('+Math.atan2(a.y-b.y,a.x-b.x)*180/Math.PI+')');
+ group.append('path').attr('d','M0 0L-15 -6L-14 6Z').attr('fill',red).attr('opacity',.92).attr('transform','translate('+a.x+' '+a.y+') rotate('+Math.atan2(a.y-b.y,a.x-b.x)*180/Math.PI+')');
  }}
  for(const [x,y] of reference.dots)layer.append('circle').attr('cx',x).attr('cy',y).attr('r',6).attr('fill',red).attr('stroke','#131313').attr('stroke-width',2);
  for(const [x,y] of reference.diamonds)layer.append('path').attr('transform','translate('+x+' '+y+')').attr('d','M0 -8L8 0L0 8L-8 0Z').attr('stroke',red).attr('stroke-width',2.7).attr('fill','#181818');
@@ -96,6 +169,7 @@ function drawReference(){
 }
 
  function draw(){
+ clearTip();targets=[];
  svg.attr('viewBox',tracing?'58.894 0 802.212 680':'0 0 920 680');
  const k=z.k,boxes=[],factor=Math.min(2.2,Math.max(1,850/$('svg').clientWidth));
  labels.selectAll('*').remove();arrows.selectAll('*').remove();cities.selectAll('*').remove();
@@ -129,8 +203,8 @@ function drawReference(){
  for(const [code,x,y] of [['RU',47,58],['UA',33.1,48.1],['PL',18,51.3],['BY',28.5,53],['DE',10,51],['GB',-3,54],['FR',2,46.6],['IT',12,43],['ES',-4,40],['FI',26,64],['SE',16,61.8],['NO',8,62],['RO',25,45.7],['TR',34,39],['KZ',56,48],['EE',25,58.7],['LV',25,56.7],['LT',23.1,55.8]])mark(names.of(code).toLocaleUpperCase(MindI18n.language),[x,y],true);
  if(tracing){drawReference();return}
  for(const r of routes){
- const shape={type:'LineString',coordinates:coords(r)},c=red,a=arrows.append('g').attr('cursor','pointer').on('click',()=>pick(r));
- a.append('title').text(dates(r)+' · '+tr(actors[r[2]])+' · '+r[3]);
+ const shape={type:'LineString',coordinates:coords(r)},c=red,a=arrows.append('g').attr('cursor','pointer');
+
  const under=line(a,shape,'none',6/k),l=under.node().getTotalLength(),s=Math.min(factor/k,l/22);
  const pt=v=>under.node().getPointAtLength(v);
  under.attr('stroke-width',6*s);
@@ -138,7 +212,7 @@ function drawReference(){
  shaft.attr('stroke-dasharray',r[6]?2*s+' '+5*s:11*s+' '+6*s).attr('stroke-linecap','round').attr('opacity',active?1:.86);
  const tip=pt(Math.max(0,l-5*factor/k)),prev=pt(Math.max(0,l-16*factor/k));
  a.append('path').attr('d','M0,0L-16,-7L-12,0L-16,7Z').attr('transform','translate('+tip.x+','+tip.y+') rotate('+Math.atan2(tip.y-prev.y,tip.x-prev.x)*180/Math.PI+') scale('+s+')').attr('fill',c).attr('stroke',red).attr('stroke-width',1);
- line(a,shape,'transparent',13/k)
+ register(a,shaft,rows.indexOf(r))
  }
  }
  function fit(full=false){
@@ -166,7 +240,7 @@ function drawReference(){
  for(const [sel,key] of [['svg','title'],['#from','from'],['#to','to'],['#force','who'],['#ep','all'],['#plus','plus'],['#minus','minus']])$(sel).setAttribute('aria-label',t(key));
  for(const [sel,first,opts] of [['#ep','all',periods.map(e=>e.slice(0,2).join('–'))],['#force','who',actors.map(tr)]]){
  const el=$(sel),value=el.value;el.innerHTML='<option value="">'+t(first)+'</option>'+opts.map((a,i)=>'<option value="'+i+'">'+a+'</option>').join('');el.value=value}
- expand(frame.classList.contains('expanded'));$('.datebox span').textContent=t('showDates');
+ expand(frame.classList.contains('expanded'));$('.datebox span').textContent=t('showDates');$('.hover-hint').textContent=t('hoverHint');
  $('.key').innerHTML='<span style="color:#ff6969">– – – ➤</span>'+t('land')+'<span style="color:#ff6969">····· ➤</span>'+t('sea');
  panel();draw()
  }
@@ -179,7 +253,7 @@ function drawReference(){
  $('#reset').onclick=$('#reference').onclick;
  $('#back').onclick=()=>{active=null;panel();fit(true)};$('#showDates').onchange=()=>{if(tracing)$('#catalog').click();else draw()};
  $('#save').onclick=()=>{
- const clone=$('svg').cloneNode(true);clone.setAttribute('width',920);clone.setAttribute('height',680);
+ const clone=$('svg').cloneNode(true);clone.querySelectorAll('.campaign-route').forEach(el=>{el.classList.remove('lit');el.removeAttribute('tabindex')});clone.setAttribute('width',920);clone.setAttribute('height',680);
  clone.insertAdjacentHTML('afterbegin','<rect width="920" height="680" fill="#181818"/>');
  const caption=tracing?t('reference'):active?dates(active)+' · '+tr(actors[active[2]]):t('title')+' · '+$('#from').value+'–'+$('#to').value;
  if(tracing){clone.setAttribute('viewBox','58.894 0 802.212 720');clone.setAttribute('width',1280);clone.setAttribute('height',1149)}
