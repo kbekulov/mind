@@ -44,3 +44,4 @@
 #campaign .campaign-route.lit .route-line{stroke:#ffe09b;stroke-opacity:1;opacity:1;stroke-width:4.5px;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 3px #ef633e)}
 #campaign .campaign-route.lit path[fill]:not([fill="none"]){fill:#ffe09b;stroke:#ffe09b}
 #campaign .campaign-route:focus-visible{outline:1px dotted #ffe09b}
+@media(max-width:520px){#campaign #kind{grid-column:1/-1;width:100%;max-width:100%}}

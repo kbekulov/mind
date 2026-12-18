@@ -3,13 +3,19 @@ const d=AtlasGeo,{words,actors,places,rows}=Campaigns;
 const periods=[[1026,1499,'#ffb961'],[1500,1799,'#e79cfa'],[1800,1899,'#59e2d4'],[1900,1938,'#94baff'],[1939,1945,'#ff7b71'],[1946,2026,'#ebdf75']];
 const era=r=>periods.find(p=>p[1]>=r[0]),dates=r=>r[0]+(r[1]===r[0]?'':'–'+r[1]);
 const anchors=r=>r[3].split('/'),coords=r=>anchors(r).map(k=>places[k]);
+// Keep the first 21 source indexes stable for the traced route associations.
+const kinds=['I','R','S','N','A','C','V'];
+const legacy='R N I I I R S V V I I N N I V I I I I I C'.split(' ');
+const kind=r=>r[7]||legacy[rows.indexOf(r)];
+const ordered=[...rows].sort((a,b)=>a[0]-b[0]);
+const single=r=>!r[3].includes('/');
 let world,refresh;
 document.addEventListener('mind-language-change',()=>refresh?.());
 window.mountCampaigns=async function(){
  const root=document.querySelector('#campaign'),$=s=>root.querySelector(s);
  const tr=s=>s.split('|')[['en','fr','ja','ru'].indexOf(MindI18n.language)],t=k=>tr(words[k]);
  root.innerHTML=`<small>1026 &nbsp; / &nbsp; 2026</small><h1></h1><p class="sub"></p>
- <div class="filters"><button id="reference" aria-pressed="true"></button><button id="catalog"></button></div><div class="filters"><select id="ep"></select><select id="force"></select><input id="from" type="number" min="1026" max="2026" value="1026"> – <input id="to" type="number" min="1026" max="2026" value="2026"><button id="reset"></button><button id="save">↓ SVG</button></div>
+ <div class="filters"><button id="reference" aria-pressed="true"></button><button id="catalog"></button></div><div class="filters"><select id="ep"></select><select id="force"></select><select id="kind"></select><input id="from" type="number" min="1026" max="2026" value="1026"> – <input id="to" type="number" min="1026" max="2026" value="2026"><button id="reset"></button><button id="save">↓ SVG</button></div>
  <div class="hover-hint"></div><div class="layout"><div class="frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 680" role="img"></svg><div class="datebox"><strong></strong><label><input id="showDates" type="checkbox"><span></span></label></div><div class="tools"><button id="plus">＋</button><button id="minus">−</button><button id="back"></button><button id="expand">⛶</button></div></div>
  <div class="index"><div class="summary" aria-live="polite"></div><div class="items"></div></div></div><div class="key"></div><p class="note"></p>
  <a href="https://github.com/topojson/world-atlas">Natural Earth 1:50m · World Atlas</a> · <a href="vendor/atlas-LICENSE.txt">D3 / TopoJSON</a>`;
@@ -37,7 +43,7 @@ window.mountCampaigns=async function(){
  root.addEventListener('keydown',e=>{if(e.key==='Escape')expand(false)});
  const home=d.zoomIdentity.translate(460,340).scale(680*4/1085).translate(-460,-340);
  const labels=g.append('g'),arrows=g.append('g'),cities=g.append('g').attr('pointer-events','none');
- let tracing=true,active=null,visible=rows,z=d.zoomIdentity;
+ let tracing=new URLSearchParams(location.hash.slice(1)).get('layer')!=='dated',active=null,visible=ordered,z=d.zoomIdentity;
  const zoom=d.zoom().extent([[0,0],[920,680]]).scaleExtent([.7,22]).translateExtent([[-790,-590],[1710,1270]]).on('zoom',e=>{z=e.transform;g.attr('transform',z);draw()});
  svg.call(zoom).on('dblclick.zoom',null);
  function label(parent,xy,str,size,fill){
@@ -96,7 +102,9 @@ const reference={
  function info(i){
  const [id,route]=tracing?matches[i]:[i,anchors(rows[i]).join(' → ')];
  if(id===null)return [t('unconfirmed'),route,'',t('traceOnly')];
- const r=rows[id], [year,actor,note]=r?[dates(r),r[2],null]:extras[id];
+ const r=rows[id];
+ if(r&&!titles[id])return [dates(r)+' · '+t(kind(r)),tr(actors[r[2]]),route,tr(r[4])];
+ const [year,actor,note]=r?[dates(r),r[2],null]:extras[id];
  return [(tracing?t('possible')+' · ':'')+year,t(r?titles[id]:id),tr(actors[actor])+' · '+route,r?tr(r[4]):t(note)]
  }
  const tip=document.createElement('div');
@@ -177,7 +185,7 @@ function drawReference(){
  const routes=tracing?[]:active?[active]:visible,red='#ff5858';
  $('#reference').setAttribute('aria-pressed',String(tracing));$('#catalog').setAttribute('aria-pressed',String(!tracing));
  $('.key').hidden=tracing;$('.key').style.display=tracing?'none':'flex';
- $('.sub').textContent=t(tracing?'traceNote':'sub');
+ $('.sub').textContent=t(tracing?'traceNote':'guide');
  $('.datebox strong').textContent=tracing?t('allSites'):active?dates(active):visible.length===rows.length?t('allSites'):t('list')+' · '+visible.length;
  function mark(name,xy,capital=false,date=false){
  const [x,y]=p(xy),[u,v]=z.apply([x,y]),size=(capital?12:date?13:14)*factor,w=size*(name.length*.58+1)+(capital?name.length*2:0);
@@ -188,6 +196,7 @@ function drawReference(){
  boxes.push([u,b,w]);label(capital?labels:cities,[x,y+offset*factor/k],name,size,capital?'#bbb':date?'#ff9292':'#fafafa').attr('letter-spacing',capital?2/k:0).attr('font-weight',date?700:400);break
  }}
  if($('#showDates').checked)for(const r of routes){
+ if(single(r)){mark(dates(r),places[r[3]],false,true);continue}
  const l=line(arrows,{type:'LineString',coordinates:coords(r)},'none',0),n=l.node(),mid=n.getPointAtLength(n.getTotalLength()*.45);
  mark(dates(r),p.invert([mid.x,mid.y]),false,true);l.remove()
  }
@@ -203,7 +212,15 @@ function drawReference(){
  for(const [code,x,y] of [['RU',47,58],['UA',33.1,48.1],['PL',18,51.3],['BY',28.5,53],['DE',10,51],['GB',-3,54],['FR',2,46.6],['IT',12,43],['ES',-4,40],['FI',26,64],['SE',16,61.8],['NO',8,62],['RO',25,45.7],['TR',34,39],['KZ',56,48],['EE',25,58.7],['LV',25,56.7],['LT',23.1,55.8]])mark(names.of(code).toLocaleUpperCase(MindI18n.language),[x,y],true);
  if(tracing){drawReference();return}
  for(const r of routes){
- const shape={type:'LineString',coordinates:coords(r)},c=red,a=arrows.append('g').attr('cursor','pointer');
+ const c=red,a=arrows.append('g').attr('cursor','pointer');
+ if(single(r)){
+ const [x,y]=p(places[r[3]]),rank=routes.filter(v=>v[3]===r[3]).indexOf(r);
+ const radius=(8+rank*4)*factor/k;
+ const ring=Array.from({length:33},(_,i)=>[x+radius*Math.cos(i*Math.PI/16),y+radius*Math.sin(i*Math.PI/16)]);
+ const outline=a.append('path').attr('d','M'+ring.join('L')).attr('fill','none').attr('stroke',era(r)[2]).attr('stroke-width',2*factor/k);
+ register(a,outline,rows.indexOf(r));continue
+ }
+ const shape={type:'LineString',coordinates:coords(r)};
 
  const under=line(a,shape,'none',6/k),l=under.node().getTotalLength(),s=Math.min(factor/k,l/22);
  const pt=v=>under.node().getPointAtLength(v);
@@ -217,45 +234,45 @@ function drawReference(){
  }
  function fit(full=false){
  let m=full?d.zoomIdentity.translate(90,35).scale(1.05):home;
- if(!tracing&&!active&&!full&&visible.length&&visible.length<rows.length){
- const [[x,y],[X,Y]]=path.bounds({type:'MultiLineString',coordinates:visible.map(coords)}),k=Math.min(14,720/(X-x),470/(Y-y));m=d.zoomIdentity.translate(460,340).scale(k).translate(-(X+x)/2,-(Y+y)/2)
+ if(!tracing&&!active&&!full&&visible.length){
+ const [[x,y],[X,Y]]=path.bounds({type:'MultiPoint',coordinates:visible.flatMap(coords)}),k=Math.min(14,720/(X-x),470/(Y-y));m=d.zoomIdentity.translate(460,340).scale(k).translate(-(X+x)/2,-(Y+y)/2)
  }
- if(active){const [[x,y],[X,Y]]=path.bounds({type:'LineString',coordinates:coords(active)}),k=Math.min(19,680/(X-x),425/(Y-y));m=d.zoomIdentity.translate(460,340).scale(k).translate(-(X+x)/2,-(Y+y)/2)}
+ if(active){const [[x,y],[X,Y]]=path.bounds({type:'MultiPoint',coordinates:coords(active)}),k=Math.min(19,680/(X-x),425/(Y-y));m=d.zoomIdentity.translate(460,340).scale(k).translate(-(X+x)/2,-(Y+y)/2)}
  svg.call(zoom.transform,m)
  }
  function pick(r){tracing=false;active=active===r?null:r;panel();fit()}
  function panel(){
  const a=active,box=$('.items'),scroll=box.scrollTop,focus=document.activeElement?.dataset.row;
- $('.summary').innerHTML=a?`<small>${dates(a)}</small><br><strong>${tr(actors[a[2]])}</strong><p>${tr(a[4])}</p><a href="${a[5]}" target="_blank" rel="noopener">${t('source')} · ${new URL(a[5]).hostname} ↗</a>`:`<small>${t('list')} &nbsp; ${visible.length} / ${rows.length}</small>`;
- box.innerHTML=visible.map(r=>`<button data-row="${rows.indexOf(r)}" aria-pressed="${r===a}"><strong style="color:${era(r)[2]}">${dates(r)}</strong><b>${tr(actors[r[2]])}</b><span>${anchors(r).join(' → ')}</span></button>`).join('')||t('none');
+ $('.summary').innerHTML=a?`<small>${dates(a)} · ${t(kind(a))}</small><br><strong>${tr(actors[a[2]])}</strong><p>${tr(a[4])}</p><a href="${a[5]}" target="_blank" rel="noopener">${t('source')} · ${new URL(a[5]).hostname} ↗</a>`:`<small>${t('list')} &nbsp; ${visible.length} / ${rows.length}</small>`;
+ box.innerHTML=visible.map(r=>`<button data-row="${rows.indexOf(r)}" aria-pressed="${r===a}"><strong style="color:${era(r)[2]}">${dates(r)} · ${t(kind(r))}</strong><b>${tr(actors[r[2]])}</b><span>${anchors(r).join(' → ')}</span></button>`).join('')||t('none');
  box.querySelectorAll('button').forEach(b=>b.onclick=()=>pick(rows[b.dataset.row]));
  box.scrollTop=scroll;if(focus)box.querySelector('[data-row="'+focus+'"]')?.focus({preventScroll:true});
  }
  function filter(){tracing=false;
- visible=rows.filter(r=>r[1]>=($('#from').value||1026)&&r[0]<=($('#to').value||2026)&&(!$('#force').value||r[2]===+$('#force').value));active=null;panel();fit()
+ visible=ordered.filter(r=>($('#kind').value===''||kind(r)===kinds[+$('#kind').value])&&r[1]>=($('#from').value||1026)&&r[0]<=($('#to').value||2026)&&(!$('#force').value||r[2]===+$('#force').value));active=null;panel();fit()
  }
  function localize(){
  if(!root.isConnected)return;
  for(const [sel,key] of [['#reference','reference'],['#catalog','catalog'],['h1','title'],['.sub','sub'],['.note','note'],['#back','back'],['#reset','reset']])$(sel).textContent=t(key);
- for(const [sel,key] of [['svg','title'],['#from','from'],['#to','to'],['#force','who'],['#ep','all'],['#plus','plus'],['#minus','minus']])$(sel).setAttribute('aria-label',t(key));
- for(const [sel,first,opts] of [['#ep','all',periods.map(e=>e.slice(0,2).join('–'))],['#force','who',actors.map(tr)]]){
+ for(const [sel,key] of [['svg','title'],['#from','from'],['#to','to'],['#force','who'],['#kind','kinds'],['#ep','all'],['#plus','plus'],['#minus','minus']])$(sel).setAttribute('aria-label',t(key));
+ for(const [sel,first,opts] of [['#ep','all',periods.map(e=>e.slice(0,2).join('–'))],['#force','who',actors.map(tr)],['#kind','kinds',kinds.map(t)]]){
  const el=$(sel),value=el.value;el.innerHTML='<option value="">'+t(first)+'</option>'+opts.map((a,i)=>'<option value="'+i+'">'+a+'</option>').join('');el.value=value}
- expand(frame.classList.contains('expanded'));$('.datebox span').textContent=t('showDates');$('.hover-hint').textContent=t('hoverHint');
- $('.key').innerHTML='<span style="color:#ff6969">– – – ➤</span>'+t('land')+'<span style="color:#ff6969">····· ➤</span>'+t('sea');
+ $('#catalog').textContent=t('catalog')+' · '+rows.length;expand(frame.classList.contains('expanded'));$('.datebox span').textContent=t('showDates');$('.hover-hint').textContent=t('hoverHint');
+ $('.key').innerHTML='<span style="color:#ff6969">– – – ➤</span>'+t('land')+'<span style="color:#ff6969">····· ➤</span>'+t('sea')+'<span>◯ '+t('site')+'</span>';
  panel();draw()
  }
  $('#ep').onchange=()=>{const [a,b]=periods[$('#ep').value]||[1026,2026];$('#from').value=a;$('#to').value=b;filter()};
- $('#force').onchange=filter;$('#from').oninput=$('#to').oninput=()=>{$('#ep').value='';filter()};
+ $('#kind').onchange=$('#force').onchange=filter;$('#from').oninput=$('#to').oninput=()=>{$('#ep').value='';filter()};
  
  $('#plus').onclick=()=>svg.call(zoom.scaleBy,1.5);$('#minus').onclick=()=>svg.call(zoom.scaleBy,1/1.5);
  $('#catalog').onclick=()=>{tracing=false;active=null;panel();fit()};
- $('#reference').onclick=()=>{$('#showDates').checked=false;$('#force').value=$('#ep').value='';$('#from').value=1026;$('#to').value=2026;active=null;visible=rows;tracing=true;panel();fit()};
+ $('#reference').onclick=()=>{$('#showDates').checked=false;$('#kind').value=$('#force').value=$('#ep').value='';$('#from').value=1026;$('#to').value=2026;active=null;visible=ordered;tracing=true;panel();fit()};
  $('#reset').onclick=$('#reference').onclick;
  $('#back').onclick=()=>{active=null;panel();fit(true)};$('#showDates').onchange=()=>{if(tracing)$('#catalog').click();else draw()};
  $('#save').onclick=()=>{
  const clone=$('svg').cloneNode(true);clone.querySelectorAll('.campaign-route').forEach(el=>{el.classList.remove('lit');el.removeAttribute('tabindex')});clone.setAttribute('width',920);clone.setAttribute('height',680);
  clone.insertAdjacentHTML('afterbegin','<rect width="920" height="680" fill="#181818"/>');
- const caption=tracing?t('reference'):active?dates(active)+' · '+tr(actors[active[2]]):t('title')+' · '+$('#from').value+'–'+$('#to').value;
+ const caption=tracing?t('reference'):active?dates(active)+' · '+tr(actors[active[2]])+' · '+active[3].split('/').at(-1):t('title')+' · '+$('#from').value+'–'+$('#to').value;
  if(tracing){clone.setAttribute('viewBox','58.894 0 802.212 720');clone.setAttribute('width',1280);clone.setAttribute('height',1149)}
  clone.insertAdjacentHTML('beforeend','<rect y="642" width="920" height="38" fill="#181818"/><text x="16" y="667" fill="white" font-size="16"></text>');clone.lastChild.textContent=caption;if(tracing){clone.lastChild.setAttribute('x',75);clone.lastChild.setAttribute('y',706);clone.lastChild.previousSibling.setAttribute('y',680)}
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone)],{type:'image/svg+xml'}));a.download='atlas.svg';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
