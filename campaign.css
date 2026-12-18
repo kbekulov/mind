@@ -25,3 +25,12 @@
 @media(max-width:1050px){#campaign .layout{grid-template-columns:1fr}#campaign .index{height:420px}#campaign .frame{height:55vh;min-height:360px}#campaign .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}}
 @media(max-width:520px){#campaign select{max-width:48%}#campaign .filters{gap:4px}#campaign .tools button{padding:6px 9px}#campaign p{font-size:13px}}
 @media(max-width:520px){#campaign #ep{flex:1}#campaign #force{flex:1;max-width:60%}#campaign .filters{display:grid;grid-template-columns:1fr auto 1fr 1fr 1fr}#campaign #ep{grid-column:1/4;max-width:100%;width:100%}#campaign #force{grid-column:4/6;max-width:100%;width:100%}#campaign input{width:100%;min-width:0}}
+#campaign .datebox{position:absolute;top:14px;right:14px;background:#1a1a1aed;border:1px solid #494949;border-radius:5px;padding:12px 14px;font-size:13px;color:#eee}
+#campaign .datebox label{display:flex;align-items:center;gap:8px;margin-top:8px;color:#ccc;cursor:pointer}
+#campaign #showDates{margin:0;width:15px;height:15px;min-height:0;accent-color:#e65353;color-scheme:dark}
+#campaign .tools button{background:#202020e8;border-color:#505050}
+#campaign .frame{background:#181818}
+@media(max-width:680px){#campaign .datebox{top:auto;bottom:6px;right:6px;font-size:11px;padding:6px 9px}#campaign .datebox label{margin-top:3px}}
+#campaign .frame.expanded{position:fixed;inset:0;z-index:10000;height:100dvh;width:100vw;border:0;border-radius:0}
+#campaign .frame.expanded .datebox{font-size:clamp(12px,1.3vw,18px)}
+#campaign .frame.expanded .tools{top:16px;left:16px}
