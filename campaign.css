@@ -34,3 +34,4 @@
 #campaign .frame.expanded{position:fixed;inset:0;z-index:10000;height:100dvh;width:100vw;border:0;border-radius:0}
 #campaign .frame.expanded .datebox{font-size:clamp(12px,1.3vw,18px)}
 #campaign .frame.expanded .tools{top:16px;left:16px}
+#campaign .filters:has(#reference){display:flex;flex-wrap:wrap}

@@ -1,5 +1,8 @@
 window.Campaigns={
 words:{
+reference:"Original map · traced routes|Carte originale · tracé reproduit|元の地図のトレース|Исходная карта · обводка маршрутов",
+catalog:"Dated campaigns|Campagnes datées|年代別の戦役|Походы по датам",
+traceNote:"The arrows and symbols reproduce the supplied image. Some routes have no identified date or attribution. Select a campaign, filter or date labels to switch to the separately researched map.|Les flèches et les symboles reprennent l’image fournie. Certaines dates ou attributions restent inconnues. Sélectionnez une campagne, un filtre ou les dates pour consulter la carte documentée séparément.|矢印と記号は提供された画像をトレースしたものです。年代や勢力が不明な経路もあります。戦役、フィルター、年代表示のいずれかを選ぶと、別途調査した地図に切り替わります。|Стрелки и знаки воспроизводят предоставленное изображение. Для части маршрутов неизвестны даты или участники. Выберите поход, фильтр или показ дат, чтобы открыть отдельную карту по историческим источникам.",
 expand:"Full screen|Plein écran|全画面|На весь экран",closeMap:"Exit full screen|Quitter le plein écran|全画面表示を終了|Выйти из полноэкранного режима",
 showDates:"Campaign date labels|Dates des campagnes|戦役の年代を表示|Даты походов",allSites:"All corridors & sites visible|Tous les itinéraires et sites affichés|すべての経路と地点を表示中|Показаны все маршруты и места",baltic:"Baltic Sea|Mer Baltique|バルト海|Балтийское море",crimea:"Crimea, Ukraine|Crimée, Ukraine|クリミア（ウクライナ）|Крым, Украина",
 nav:"Campaign atlas|Atlas des campagnes|戦役地図|Атлас походов",
