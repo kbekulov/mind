@@ -3,6 +3,7 @@ const fs=require('node:fs');
 const crypto=require('node:crypto');
 require('node:child_process').execFileSync(process.execPath,['scripts/cv-locales.cjs'],{stdio:'inherit',windowsHide:true});
 require('node:child_process').execFileSync(process.execPath,['scripts/gender-locales.cjs'],{stdio:'inherit',windowsHide:true});
+require('node:child_process').execFileSync(process.execPath,['scripts/campaign-locales.cjs'],{stdio:'inherit'});
 const languages=['en','fr','ja','ru'];
 const source=JSON.parse(fs.readFileSync('locales/source.json','utf8'));
 const overrides=JSON.parse(fs.readFileSync('locales/overrides.json','utf8'));

@@ -12,7 +12,7 @@ for(const lang of langs){
  assert.equal(transcript.trim().split(/\n\s*\n/).length,91);
  assert.equal((transcript.match(/^## /gm)||[]).length,8);
 }
-const routes=['market','market&topic=cv','politics','philosophy','religion',...['my-political-profile','russia-ukraine-war','wars-by-duration','wars-by-outcome','nato-and-invasions','gender-war','dating-speech-ru'].map(t=>'politics&topic='+t),...['realism-ir','idealism-ir'].map(t=>'philosophy&topic='+t),...['eastern-orthodoxy','catholicism','orthodoxy-vs-catholicism','islam','buddhism','shinto'].map(t=>'religion&topic='+t)];
+const routes=['market','market&topic=cv','politics','philosophy','religion',...['my-political-profile','russia-ukraine-war','wars-by-duration','wars-by-outcome','campaign-atlas','nato-and-invasions','gender-war','dating-speech-ru'].map(t=>'politics&topic='+t),...['realism-ir','idealism-ir'].map(t=>'philosophy&topic='+t),...['eastern-orthodoxy','catholicism','orthodoxy-vs-catholicism','islam','buddhism','shinto'].map(t=>'religion&topic='+t)];
 (async()=>{
  fs.mkdirSync('test-results/localization',{recursive:true});
  const server=spawn(process.execPath,['scripts/serve.cjs'],{env:{...process.env,PORT:'4191'},windowsHide:true});

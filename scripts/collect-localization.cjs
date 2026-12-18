@@ -3,7 +3,7 @@ const {chromium}=require('playwright');
 const {spawn}=require('node:child_process');
 const fs=require('node:fs');
 const path=require('node:path');
-const routes=['market','market&topic=cv','politics','philosophy','religion',...['my-political-profile','russia-ukraine-war','wars-by-duration','wars-by-outcome','nato-and-invasions','gender-war','dating-speech-ru'].map(t=>'politics&topic='+t),...['realism-ir','idealism-ir'].map(t=>'philosophy&topic='+t),...['eastern-orthodoxy','catholicism','orthodoxy-vs-catholicism','islam','buddhism','shinto'].map(t=>'religion&topic='+t)];
+const routes=['market','market&topic=cv','politics','philosophy','religion',...['my-political-profile','russia-ukraine-war','wars-by-duration','wars-by-outcome','campaign-atlas','nato-and-invasions','gender-war','dating-speech-ru'].map(t=>'politics&topic='+t),...['realism-ir','idealism-ir'].map(t=>'philosophy&topic='+t),...['eastern-orthodoxy','catholicism','orthodoxy-vs-catholicism','islam','buddhism','shinto'].map(t=>'religion&topic='+t)];
 (async()=>{
  const server=spawn(process.execPath,[path.join(__dirname,'serve.cjs')],{env:{...process.env,PORT:'4190'},windowsHide:true});
  await new Promise((r,j)=>{server.stdout.once('data',r);server.once('error',j)});
@@ -68,6 +68,7 @@ const routes=['market','market&topic=cv','politics','philosophy','religion',...[
   fs.writeFileSync('locales/source.json',JSON.stringify([...corpus].sort(),null,2)+'\n');
   require('node:child_process').execFileSync(process.execPath,['scripts/cv-locales.cjs'],{stdio:'inherit',windowsHide:true});
   require('node:child_process').execFileSync(process.execPath,['scripts/gender-locales.cjs'],{stdio:'inherit',windowsHide:true});
+require('node:child_process').execFileSync(process.execPath,['scripts/campaign-locales.cjs'],{stdio:'inherit'});
   console.log('Collected '+corpus.size+' strings / '+[...corpus].join('').length+' characters');
  }finally{await browser.close();server.kill()}
 })().catch(e=>{console.error(e);process.exitCode=1});
